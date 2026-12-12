@@ -1,0 +1,44 @@
+# ---- everything private, in one place
+/.local/
+CLAUDE.md
+.claude/
+GEMINI.md
+/.githooks/
+.obsidian/
+
+# ---- secrets and signing keys
+.env
+.env.local
+*.key
+*.sec
+*.minisig.key
+
+# ---- private datasets and per-machine dumps (NEVER commit user telemetry or local scans)
+/data/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.parquet
+*.jsonl
+*.csv.gz
+
+# ---- local Windows/SSH test helpers and archives
+/build_win_ssh.bat
+/run_win_eval_ssh.bat
+/colab/hoard_colab_bundle.zip
+*.zip
+
+# ---- build artefacts and Python env
+/rust/target/
+.venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- drafts at the root
+/notes*.md
+/draft*.md
+/scratch*.md
+/*.local.md
