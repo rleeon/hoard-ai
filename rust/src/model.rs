@@ -404,13 +404,33 @@ impl TriageModel {
                     notes,
                 };
             }
-            // Dedicated foreign content dirs (Mods, Workshop, Replays, Videos, Minimap) are not
-            // saves unless explicitly marked as catalog_exact.
+            // Dedicated foreign content dirs (Mods, Workshop, Replays, Videos, Minimap,
+            // resource/shader packs, browser storage) are not saves unless catalog_exact.
+            let parent_is_minecraft = cp.segments.len() >= 2
+                && cp.segments[cp.segments.len() - 2] == ".minecraft";
             if ctx.is_catalog_exact != 1.0
-                && matches!(
+                && (matches!(
                     leaf_low.as_str(),
-                    "mods" | "mod" | "workshop" | "replays" | "recordings" | "videos" | "screenshots" | "minimap" | "minimaps"
-                )
+                    "mods"
+                        | "mod"
+                        | "workshop"
+                        | "replays"
+                        | "recordings"
+                        | "videos"
+                        | "screenshots"
+                        | "minimap"
+                        | "minimaps"
+                        | "libraries"
+                        | "resourcepacks"
+                        | "shaderpacks"
+                        | "texturepacks"
+                        | "webstorage"
+                        | "localstorage"
+                        | "sessionstorage"
+                        | "indexeddb"
+                        | "loot_prelude"
+                        | "metadb"
+                ) || (parent_is_minecraft && matches!(leaf_low.as_str(), "stats" | "versions" | "assets")))
             {
                 return TriageOutput {
                     decision: Decision::Reject,

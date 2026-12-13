@@ -531,6 +531,16 @@ def generate_hard_negative_routes(
         ("C:\\Users\\<user>\\AppData\\Roaming\\RenPy", OS_WINDOWS),
         ("C:\\Users\\<user>\\AppData\\Roaming\\Godot", OS_WINDOWS),
         ("C:\\Users\\<user>\\AppData\\LocalLow\\DefaultCompany", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\Goldberg UplayEmu Saves", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\.minecraft\\libraries", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\.minecraft\\resourcepacks", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\.minecraft\\shaderpacks", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\.minecraft\\stats", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\obsidian\\WebStorage", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\Vortex\\loot_prelude", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\Vortex\\metadb", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\OP Auto Clicker\\aclib", OS_WINDOWS),
+        ("C:\\Users\\<user>\\AppData\\Roaming\\claude-code-router", OS_WINDOWS),
     ]
 
     sample_pos = list(pos_rows)

@@ -214,6 +214,13 @@ def build_parent_cases() -> List[ParentCase]:
     add("p2_game_parent_factorygame", "P2_CONTAINER", r"C:\Users\Alice\AppData\Local\FactoryGame", "satisfactory", pop_game_with_saved_savegames)
     add("p2_game_parent_planets", "P2_CONTAINER", r"C:\Users\Alice\Saved Games\Glimmerlight Games\Planet S", "planet-s", pop_game_with_saves_subdir)
     add("p2_game_parent_surviving_mars", "P2_CONTAINER", r"C:\Users\Alice\Saved Games\Surviving Mars Relaunched", "surviving-mars-relaunched", pop_game_with_uid_child, conf="")
+    def pop_game_with_uid_saves_child(d: Path) -> None:
+        # Top-level Unity Player.log plus a nested `<uid>/Saves/` directory (Plan B: Terraform shape).
+        mk(d / "Player.log", 4_000)
+        for i in range(4):
+            mk(d / "76561198000000001" / "Saves" / f"world_{i}.sav", 100_000)
+
+    add("p2_game_parent_plan_b_uid", "P2_CONTAINER", r"C:\Users\Alice\AppData\LocalLow\Gaddy Games\Plan B Terraform", "plan-b-terraform", pop_game_with_uid_saves_child, conf="")
     add("p2_shared_root_renpy", "P2_ENGINE_ROOT", r"C:\Users\Alice\AppData\Roaming\RenPy", "renpy", pop_shared_engine_root)
     add("p2_shared_root_godot", "P2_ENGINE_ROOT", r"C:\Users\Alice\AppData\Roaming\Godot\app_userdata", "godot", pop_shared_engine_root)
     add("p2_shared_root_love", "P2_ENGINE_ROOT", r"C:\Users\Alice\AppData\Roaming\LOVE", "love", pop_shared_engine_root)
@@ -263,6 +270,7 @@ def build_parent_cases() -> List[ParentCase]:
     add("p3_steam_userdata_uid", "P3_STEAM", r"C:\Program Files (x86)\Steam\userdata\12345678", "steam", pop_userdata_appid_parent)
     add("p3_steam_userdata_appid_parent", "P3_STEAM", r"C:\Program Files (x86)\Steam\userdata\12345678\413150", "stardew-valley", pop_userdata_appid_parent)
     add("p3_wrapper_gse_root", "P3_WRAPPER", r"C:\Users\Alice\AppData\Roaming\GSE Saves", "gse", pop_userdata_appid_parent)
+    add("p3_wrapper_uplayemu_root", "P3_WRAPPER", r"C:\Users\Alice\AppData\Roaming\Goldberg UplayEmu Saves", "goldberg-uplayemu-saves", pop_userdata_appid_parent)
     add("p3_wrapper_rune_root", "P3_WRAPPER", r"C:\Users\Public\Documents\Steam\RUNE", "rune", pop_userdata_appid_parent)
     add("p3_wrapper_codex_root", "P3_WRAPPER", r"C:\Users\Public\Documents\Steam\CODEX", "codex", pop_userdata_appid_parent)
     add("p3_emu_retroarch_parent", "P3_EMU", r"C:\Users\Alice\AppData\Roaming\RetroArch", "retroarch", pop_retroarch_parent)

@@ -12,7 +12,7 @@ from typing import Dict, Iterable, List, Optional, Tuple
 
 NUM_HASH_BUCKETS = 8192
 FEATURE_SCHEMA_VERSION = 2
-MODEL_BUILD_ID = 20261212
+MODEL_BUILD_ID = 20261213
 
 # ---- canonical root kinds (indices must match rust/src/features.rs)
 ROOT_UNKNOWN = 0
@@ -87,24 +87,38 @@ NEG_EXACT_VOCAB = {
     "uninstall", "installer", "setup", "updates", "patch", "patches", "downloads",
     "minimap", "minimaps", "thumbnails", "thumbs", "portraits", "avatars", "icons",
     "persistentdownloaddir", "crashreportclient", "shaderprecomp", "webdata",
+    "libraries", "resourcepacks", "shaderpacks", "texturepacks", "datapacks",
+    "versions", "webstorage", "localstorage", "sessionstorage", "blobstorage",
+    "indexeddb", "serviceworker", "lootprelude", "metadb", "aclib", "f4se", "skse",
 }
 
-# Known non-game OS, driver, browser, developer, launcher, and anti-cheat folders under AppData/Home.
-# Never blocks a game subfolder if it lives deeper inside a launcher, only flags these exact vendor/app names.
+# Known non-game OS, driver, browser, developer, launcher, modding, and utility folders.
 NONGAME_APP_NAMES = {
     "amd", "amdinstallmanager", "amdsoftwareinstaller", "nvidia", "nvidiacorporation", "intel",
-    "microsoft", "google", "bravesoftware", "mozilla", "opera", "vivaldi", "chromium", "cef",
-    "discord", "spotify", "slack", "telegram", "teams", "zoom", "obsstudio", "overwolf",
-    "syncthing", "tailscale", "onedrive", "dropbox", "icloud", "bittorrenthelper", "qbittorrent",
+    "microsoft", "google", "bravesoftware", "mozilla", "firefox", "waterfox", "librewolf",
+    "opera", "vivaldi", "chromium", "cef", "thunderbird",
+    "discord", "spotify", "slack", "telegram", "teams", "zoom", "whatsapp", "obsstudio", "overwolf",
+    "syncthing", "tailscale", "onedrive", "dropbox", "icloud", "rclone", "megasync", "nextcloud",
+    "bittorrenthelper", "qbittorrent",
     "nuget", "pnpm", "npm", "yarn", "uv", "pip", "cargo", "rustup", "tauri", "netbeans",
     "jetbrains", "vscode", "code", "cmaketools", "kotlin", "pygpt", "openai", "claude",
-    "anthropicclaude", "claudeclinodejs", "gitkrakencli", "warp", "virtualstore", "packages",
-    "programs", "userdata", "connecteddevicesplatform", "comms", "publishers", "peerdistrepub",
-    "placeholdertilelogofolder", "hoard", "steam", "epicgameslauncher", "ubisoftgamelauncher",
-    "eadesktop", "origin", "gogcom", "battle.net", "battlenet", "riotgames", "battleye",
-    "easyanticheat", "vanguard", "unrealengine", "unrealenginelauncher", "stardock", "dlss5manager",
+    "anthropicclaude", "claudeclinodejs", "claudecoderouter", "windsurf", "postman", "dbeaver",
+    "gitkrakencli", "warp", "virtualstore", "packages", "programs", "userdata",
+    "connecteddevicesplatform", "comms", "publishers", "peerdistrepub", "placeholdertilelogofolder",
+    "hoard", "steam", "epicgameslauncher", "ubisoftgamelauncher", "eadesktop", "origin", "gogcom",
+    "battle.net", "battlenet", "riotgames", "battleye", "easyanticheat", "vanguard",
+    "unrealengine", "unrealenginelauncher", "stardock", "dlss5manager",
     "anybrainsdk", "bytedance", "dbg", "embody", "pub", "speech", "dartserver", "telemetrylogs",
+    "obsidian", "vortex", "curseforge", "nexusmods", "modorganizer", "modorganizer2",
+    "opautoclicker", "autohotkey", "virtualbox", "vmware", "wireshark", "blenderfoundation",
+    "audacity", "handbrake", "powertoys", "sharex", "flameshot", "elgato", "corsair",
+    "logioptionsplus", "steelseries", "armourycrate", "rivatuner", "playnite", "prismlauncher",
+    "multimc", "modrinth", "atlauncher", "parsec", "zerotier", "wireguard", "openvpn",
+    "protonvpn", "nordvpn", "mullvad", "bitwarden", "1password", "keepass", "keepassxc",
+    "veracrypt", "adobe", "autodesk",
 }
+
+NONGAME_CONTAINER_EXEMPT = {"packages", "programs", "userdata", "microsoft", "steam", "hoard"}
 
 NONGAME_APP_SUFFIXES = (
     "updater", "installer", "launcher", "sdk", "installmanager", "helper", "cli",
@@ -125,9 +139,9 @@ UNITY_OR_ENGINE_DIR_EXACT = {
 }
 
 WRAPPER_CONTAINERS = {
-    "gse saves", "goldberg steamemu saves", "smartsteamemu", "skidrow",
-    "flt", "ali", "codex", "rune", "tenoke", "empress", "onlinefix",
-    "cpy_saves", "3dmgame", "rld!", "steamemu",
+    "gse saves", "goldberg steamemu saves", "goldberg uplayemu saves", "uplayemu",
+    "smartsteamemu", "skidrow", "flt", "ali", "codex", "rune", "tenoke", "empress",
+    "onlinefix", "cpy_saves", "3dmgame", "rld!", "steamemu",
 }
 
 EMULATOR_ROOT_TAILS = {
@@ -734,9 +748,13 @@ def is_nongame_app_dir(cp: CanonicalPath) -> bool:
         return True
     if any(norm.endswith(suf) for suf in NONGAME_APP_SUFFIXES) and len(cp.segments) <= 2:
         return True
-    # Top-level AppData vendor root (`AppData/Local/Microsoft/...` except Xbox/Packages game saves)
-    if len(cp.segments) == 1 and cp.root_kind in (ROOT_LOCALAPPDATA, ROOT_APPDATA):
-        if norm in NONGAME_APP_NAMES:
+    # Catch depth 2+ children of unambiguous non-game desktop/modding apps under AppData/XDG/MacAppSupport
+    # (e.g. obsidian/webstorage, vortex/metadb, op auto clicker/aclib).
+    if len(cp.segments) >= 2 and cp.root_kind in (
+        ROOT_LOCALAPPDATA, ROOT_APPDATA, ROOT_XDGCONFIG, ROOT_XDGDATA, ROOT_MACAPPSUPPORT,
+    ):
+        top_norm = normalize_sep_name(cp.segments[0])
+        if top_norm in NONGAME_APP_NAMES and top_norm not in NONGAME_CONTAINER_EXEMPT:
             return True
     return False
 

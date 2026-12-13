@@ -347,6 +347,22 @@ def build_cases() -> List[Case]:
     cases.append(Case("neg_shared_engine_root_renpy", "NEG", "Users/Alice/AppData/Roaming/RenPy", "renpy", "", False, "win", {"REJECT"}, pop_renpy))
     cases.append(Case("neg_foreign_replays_dir", "NEG", "Users/Alice/Documents/My Games/Offworld/Replays", "offworld", "", False, "win", {"REJECT"}, pop_minimap))
     cases.append(Case("neg_foreign_mods_dir", "NEG", "Users/Alice/Documents/My Games/Offworld/Mods", "offworld", "", False, "win", {"REJECT"}, pop_minimap))
+    cases.append(Case("neg_goldberg_uplayemu_root", "NEG", "Users/Alice/AppData/Roaming/Goldberg UplayEmu Saves", "goldberg-uplayemu-saves", "", False, "win", {"REJECT"}, pop_wrapper_settings))
+    cases.append(Case("neg_minecraft_libraries", "NEG", "Users/Alice/AppData/Roaming/.minecraft/libraries", "libraries", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+    cases.append(Case("neg_minecraft_resourcepacks", "NEG", "Users/Alice/AppData/Roaming/.minecraft/resourcepacks", "resourcepacks", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+    cases.append(Case("neg_minecraft_shaderpacks", "NEG", "Users/Alice/AppData/Roaming/.minecraft/shaderpacks", "shaderpacks", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+    cases.append(Case("neg_minecraft_stats", "NEG", "Users/Alice/AppData/Roaming/.minecraft/stats", "stats", "", False, "win", {"REJECT"}, pop_config_only))
+    cases.append(Case("neg_appdata_obsidian_webstorage", "NEG", "Users/Alice/AppData/Roaming/obsidian/WebStorage", "webstorage", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+    cases.append(Case("neg_appdata_vortex_metadb", "NEG", "Users/Alice/AppData/Roaming/Vortex/metadb", "metadb", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+    cases.append(Case("neg_appdata_vortex_loot", "NEG", "Users/Alice/AppData/Roaming/Vortex/loot_prelude", "loot-prelude", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+    cases.append(Case("neg_appdata_autoclicker_aclib", "NEG", "Users/Alice/AppData/Roaming/OP Auto Clicker/aclib", "aclib", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+    cases.append(Case("neg_appdata_claude_code_router", "NEG", "Users/Alice/AppData/Roaming/claude-code-router", "claude-code-router", "", False, "win", {"REJECT"}, pop_vendor_blobs))
+
+    def pop_unity_json_save(d: Path) -> None:
+        mkfile(d / "Player.log", 8_000)
+        mkfile(d / "Player-prev.log", 8_000)
+        mkfile(d / "save_slot_0.json", 12_000)
+    cases.append(Case("unity_locallow_json_save", "POS_OR_REV", "Users/Alice/AppData/LocalLow/Kwalee/ShiftAtMidnight", "shift-at-midnight", "", False, "win", {"TRACK", "REVIEW"}, pop_unity_json_save))
 
     return cases
 

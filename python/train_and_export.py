@@ -157,9 +157,9 @@ def compute_conformal_thresholds(
     q_lo_level = max(0.0, math.floor((n1 + 1) * alpha_fn) / max(1, n1))
     tau_reject = float(np.quantile(pos_probs, q_lo_level, method="lower")) if n1 else 0.15
 
-    # Keep sensible conservative bounds (never silently reject high-prob saves, never blindly track borderline ones)
+    # Keep sensible conservative bounds (never silently reject borderline saves, never blindly track weak ones)
     tau_track = max(0.75, min(0.95, tau_track))
-    tau_reject = max(0.04, min(0.22, tau_reject))
+    tau_reject = max(0.04, min(0.12, tau_reject))
     if tau_reject >= tau_track:
         tau_reject = 0.20
         tau_track = 0.80
@@ -492,7 +492,7 @@ def main() -> None:
     f_platt = fit_platt(raw_f_ca, y_d_ca)
     p_f_ca = sigmoid(f_platt[0] * raw_f_ca + f_platt[1])
     p_f_te = sigmoid(f_platt[0] * raw_f_te + f_platt[1])
-    f_taus = compute_conformal_thresholds(p_f_ca, y_d_ca, alpha_fp=0.015, alpha_fn=0.01)
+    f_taus = compute_conformal_thresholds(p_f_ca, y_d_ca, alpha_fp=0.015, alpha_fn=0.005)
 
     m2_test_all = evaluate_three_way(p_f_te, y_d_te, f_taus[0], f_taus[1])
     print("    Model 2 (Test Full):", m2_test_all)

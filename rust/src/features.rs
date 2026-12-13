@@ -86,6 +86,9 @@ const NEG_EXACT_VOCAB: &[&str] = &[
     "uninstall", "installer", "setup", "updates", "patch", "patches", "downloads",
     "minimap", "minimaps", "thumbnails", "thumbs", "portraits", "avatars", "icons",
     "persistentdownloaddir", "crashreportclient", "shaderprecomp", "webdata",
+    "libraries", "resourcepacks", "shaderpacks", "texturepacks", "datapacks",
+    "versions", "webstorage", "localstorage", "sessionstorage", "blobstorage",
+    "indexeddb", "serviceworker", "lootprelude", "metadb", "aclib", "f4se", "skse",
 ];
 
 const UNITY_OR_ENGINE_DIR_EXACT: &[&str] = &[
@@ -94,9 +97,9 @@ const UNITY_OR_ENGINE_DIR_EXACT: &[&str] = &[
 ];
 
 const WRAPPER_CONTAINERS: &[&str] = &[
-    "gse saves", "goldberg steamemu saves", "smartsteamemu", "skidrow",
-    "flt", "ali", "codex", "rune", "tenoke", "empress", "onlinefix",
-    "cpy_saves", "3dmgame", "rld!", "steamemu",
+    "gse saves", "goldberg steamemu saves", "goldberg uplayemu saves", "uplayemu",
+    "smartsteamemu", "skidrow", "flt", "ali", "codex", "rune", "tenoke", "empress",
+    "onlinefix", "cpy_saves", "3dmgame", "rld!", "steamemu",
 ];
 
 const EMULATOR_ROOT_TAILS: &[&[&str]] = &[
@@ -162,17 +165,31 @@ const MEDIA_FOLDERS: &[&str] = &["desktop", "downloads", "videos", "music", "pic
 
 const NONGAME_APP_NAMES: &[&str] = &[
     "amd", "amdinstallmanager", "amdsoftwareinstaller", "nvidia", "nvidiacorporation", "intel",
-    "microsoft", "google", "bravesoftware", "mozilla", "opera", "vivaldi", "chromium", "cef",
-    "discord", "spotify", "slack", "telegram", "teams", "zoom", "obsstudio", "overwolf",
-    "syncthing", "tailscale", "onedrive", "dropbox", "icloud", "bittorrenthelper", "qbittorrent",
+    "microsoft", "google", "bravesoftware", "mozilla", "firefox", "waterfox", "librewolf",
+    "opera", "vivaldi", "chromium", "cef", "thunderbird",
+    "discord", "spotify", "slack", "telegram", "teams", "zoom", "whatsapp", "obsstudio", "overwolf",
+    "syncthing", "tailscale", "onedrive", "dropbox", "icloud", "rclone", "megasync", "nextcloud",
+    "bittorrenthelper", "qbittorrent",
     "nuget", "pnpm", "npm", "yarn", "uv", "pip", "cargo", "rustup", "tauri", "netbeans",
     "jetbrains", "vscode", "code", "cmaketools", "kotlin", "pygpt", "openai", "claude",
-    "anthropicclaude", "claudeclinodejs", "gitkrakencli", "warp", "virtualstore", "packages",
-    "programs", "userdata", "connecteddevicesplatform", "comms", "publishers", "peerdistrepub",
-    "placeholdertilelogofolder", "hoard", "steam", "epicgameslauncher", "ubisoftgamelauncher",
-    "eadesktop", "origin", "gogcom", "battle.net", "battlenet", "riotgames", "battleye",
-    "easyanticheat", "vanguard", "unrealengine", "unrealenginelauncher", "stardock", "dlss5manager",
+    "anthropicclaude", "claudeclinodejs", "claudecoderouter", "windsurf", "postman", "dbeaver",
+    "gitkrakencli", "warp", "virtualstore", "packages", "programs", "userdata",
+    "connecteddevicesplatform", "comms", "publishers", "peerdistrepub", "placeholdertilelogofolder",
+    "hoard", "steam", "epicgameslauncher", "ubisoftgamelauncher", "eadesktop", "origin", "gogcom",
+    "battle.net", "battlenet", "riotgames", "battleye", "easyanticheat", "vanguard",
+    "unrealengine", "unrealenginelauncher", "stardock", "dlss5manager",
     "anybrainsdk", "bytedance", "dbg", "embody", "pub", "speech", "dartserver", "telemetrylogs",
+    "obsidian", "vortex", "curseforge", "nexusmods", "modorganizer", "modorganizer2",
+    "opautoclicker", "autohotkey", "virtualbox", "vmware", "wireshark", "blenderfoundation",
+    "audacity", "handbrake", "powertoys", "sharex", "flameshot", "elgato", "corsair",
+    "logioptionsplus", "steelseries", "armourycrate", "rivatuner", "playnite", "prismlauncher",
+    "multimc", "modrinth", "atlauncher", "parsec", "zerotier", "wireguard", "openvpn",
+    "protonvpn", "nordvpn", "mullvad", "bitwarden", "1password", "keepass", "keepassxc",
+    "veracrypt", "adobe", "autodesk",
+];
+
+const NONGAME_CONTAINER_EXEMPT: &[&str] = &[
+    "packages", "programs", "userdata", "microsoft", "steam", "hoard",
 ];
 
 const NONGAME_APP_SUFFIXES: &[&str] = &[
@@ -896,6 +913,19 @@ pub fn is_nongame_app_dir(cp: &CanonicalPath) -> bool {
     if NONGAME_APP_SUFFIXES.iter().any(|suf| norm.ends_with(suf)) && cp.segments.len() <= 2 {
         return true;
     }
+    if cp.segments.len() >= 2
+        && matches!(
+            cp.root_kind,
+            ROOT_LOCALAPPDATA | ROOT_APPDATA | ROOT_XDGCONFIG | ROOT_XDGDATA | ROOT_MACAPPSUPPORT
+        )
+    {
+        let top_norm = normalize_sep_name(&cp.segments[0]);
+        if NONGAME_APP_NAMES.contains(&top_norm.as_str())
+            && !NONGAME_CONTAINER_EXEMPT.contains(&top_norm.as_str())
+        {
+            return true;
+        }
+    }
     false
 }
 
@@ -1295,6 +1325,30 @@ pub fn scan_disk_features(dir: &Path, correlation_hits: u32) -> Option<DiskFeatu
             if sn == "saved" && sub_p.join("SaveGames").is_dir() {
                 has_save_subdir = 1.0;
                 break;
+            }
+            // Catch `<Game>/<uid>/Saves` layouts (e.g. Plan B: Terraform, Jurassic World Evolution 3).
+            if is_steam64(&sn) || is_uuid_or_hex(&sn) || is_pure_num_5(&sn) {
+                if let Ok(uid_read) = fs::read_dir(sub_p) {
+                    for ue in uid_read.flatten().take(16) {
+                        if !ue.file_type().is_ok_and(|t| t.is_dir()) {
+                            continue;
+                        }
+                        let un = ue.file_name().to_string_lossy().to_lowercase();
+                        let un_norm = normalize_sep_name(&un);
+                        if (SAVE_EXACT_VOCAB.contains(&un.as_str())
+                            || SAVE_EXACT_VOCAB.contains(&un_norm.as_str())
+                            || matches!(un.as_str(), "gamesaves" | "worlds" | "worlds_local"))
+                            && !ends_with_backup_suffix(&un)
+                            && fs::read_dir(ue.path()).ok().is_some_and(|mut r| r.next().is_some())
+                        {
+                            has_save_subdir = 1.0;
+                            break;
+                        }
+                    }
+                }
+                if has_save_subdir > 0.5 {
+                    break;
+                }
             }
         }
     }

@@ -1,195 +1,195 @@
 {
-  "model_size_bytes": 84256,
-  "model_size_kb": 82.28,
-  "route_nodes": 3300,
-  "full_nodes": 2982,
-  "layer_a_test_roc_auc": 0.91285,
+  "model_size_bytes": 84448,
+  "model_size_kb": 82.47,
+  "route_nodes": 3292,
+  "full_nodes": 3006,
+  "layer_a_test_roc_auc": 0.90639,
   "model_1_test_all": {
-    "n": 7457,
-    "roc_auc": 0.97228,
-    "pr_auc": 0.98286,
-    "brier": 0.05349,
-    "tau_reject": 0.1003,
+    "n": 7614,
+    "roc_auc": 0.96832,
+    "pr_auc": 0.97812,
+    "brier": 0.05424,
+    "tau_reject": 0.0932,
     "tau_track": 0.95,
-    "track_pct": 42.03,
-    "track_precision": 98.44,
-    "track_fp": 49,
-    "track_tp": 3085,
-    "reject_pct": 27.14,
-    "reject_precision": 97.63,
-    "reject_fn": 48,
-    "reject_tn": 1976,
-    "review_pct": 30.83,
-    "review_pos": 1775,
-    "review_neg": 524
+    "track_pct": 38.31,
+    "track_precision": 98.49,
+    "track_fp": 44,
+    "track_tp": 2873,
+    "reject_pct": 25.95,
+    "reject_precision": 97.77,
+    "reject_fn": 44,
+    "reject_tn": 1932,
+    "review_pct": 35.74,
+    "review_pos": 2076,
+    "review_neg": 645
   },
   "model_1_test_real": {
-    "n": 4839,
-    "roc_auc": 0.8361,
-    "pr_auc": 0.9926,
-    "brier": 0.04028,
-    "tau_reject": 0.1003,
+    "n": 4940,
+    "roc_auc": 0.84975,
+    "pr_auc": 0.99073,
+    "brier": 0.0426,
+    "tau_reject": 0.0932,
     "tau_track": 0.95,
-    "track_pct": 62.02,
-    "track_precision": 98.87,
-    "track_fp": 34,
-    "track_tp": 2967,
-    "reject_pct": 1.94,
-    "reject_precision": 48.94,
-    "reject_fn": 48,
-    "reject_tn": 46,
-    "review_pct": 36.04,
-    "review_pos": 1673,
-    "review_neg": 71
+    "track_pct": 56.56,
+    "track_precision": 98.85,
+    "track_fp": 32,
+    "track_tp": 2762,
+    "reject_pct": 2.15,
+    "reject_precision": 58.49,
+    "reject_fn": 44,
+    "reject_tn": 62,
+    "review_pct": 41.3,
+    "review_pos": 1942,
+    "review_neg": 98
   },
   "model_1_test_prod": {
-    "n": 309,
-    "roc_auc": 0.69238,
-    "pr_auc": 0.95596,
-    "brier": 0.07862,
-    "tau_reject": 0.1003,
+    "n": 372,
+    "roc_auc": 0.65859,
+    "pr_auc": 0.93694,
+    "brier": 0.08623,
+    "tau_reject": 0.0932,
     "tau_track": 0.95,
-    "track_pct": 65.05,
-    "track_precision": 94.53,
-    "track_fp": 11,
-    "track_tp": 190,
-    "reject_pct": 1.29,
-    "reject_precision": 25.0,
-    "reject_fn": 3,
-    "reject_tn": 1,
-    "review_pct": 33.66,
-    "review_pos": 90,
-    "review_neg": 14
+    "track_pct": 56.18,
+    "track_precision": 94.26,
+    "track_fp": 12,
+    "track_tp": 197,
+    "reject_pct": 0.81,
+    "reject_precision": 66.67,
+    "reject_fn": 1,
+    "reject_tn": 2,
+    "review_pct": 43.01,
+    "review_pos": 142,
+    "review_neg": 18
   },
   "model_2_test_full": {
-    "n": 4315,
-    "roc_auc": 0.9907,
-    "pr_auc": 0.99215,
-    "brier": 0.03712,
-    "tau_reject": 0.22,
-    "tau_track": 0.9343,
-    "track_pct": 44.26,
-    "track_precision": 99.06,
-    "track_fp": 18,
-    "track_tp": 1892,
-    "reject_pct": 39.86,
-    "reject_precision": 98.37,
-    "reject_fn": 28,
-    "reject_tn": 1692,
-    "review_pct": 15.87,
-    "review_pos": 455,
-    "review_neg": 230
+    "n": 4403,
+    "roc_auc": 0.98939,
+    "pr_auc": 0.99087,
+    "brier": 0.03772,
+    "tau_reject": 0.0998,
+    "tau_track": 0.9253,
+    "track_pct": 43.47,
+    "track_precision": 99.01,
+    "track_fp": 19,
+    "track_tp": 1895,
+    "reject_pct": 38.0,
+    "reject_precision": 99.34,
+    "reject_fn": 11,
+    "reject_tn": 1662,
+    "review_pct": 18.53,
+    "review_pos": 529,
+    "review_neg": 287
   },
   "top_features_model_1": [
     [
       "p_text",
-      142837.9
-    ],
-    [
-      "any_neg_seg",
-      22429.8
+      184204.5
     ],
     [
       "slug_path_overlap",
-      17378.8
-    ],
-    [
-      "leaf_backup_suffix",
-      15774.1
-    ],
-    [
-      "leaf_is_unreal_saved",
-      12179.8
+      16551.1
     ],
     [
       "path_len",
-      7208.9
+      7000.4
+    ],
+    [
+      "any_neg_seg",
+      6645.8
+    ],
+    [
+      "leaf_backup_suffix",
+      6013.8
     ],
     [
       "root_kind",
-      6344.7
+      4774.7
     ],
     [
-      "leaf_is_engine_dir",
-      5716.5
+      "leaf_is_unreal_saved",
+      4250.8
     ],
     [
-      "depth",
-      3244.0
+      "any_save_seg",
+      2747.5
     ],
     [
       "leaf_len",
-      2795.6
+      2131.0
     ],
     [
-      "os_kind",
-      1962.3
+      "depth",
+      2088.6
+    ],
+    [
+      "leaf_is_engine_dir",
+      2074.2
     ],
     [
       "slug_is_suspicious",
-      1850.8
+      1563.7
     ]
   ],
   "top_features_model_2": [
     [
       "p_route",
-      108942.9
-    ],
-    [
-      "any_neg_seg",
-      13106.5
+      108059.4
     ],
     [
       "is_catalog_exact",
-      13013.7
+      13084.3
+    ],
+    [
+      "any_neg_seg",
+      12610.8
     ],
     [
       "disk_has_better_sibling",
-      5309.0
+      5796.9
     ],
     [
       "disk_noisy_only",
-      5193.1
-    ],
-    [
-      "leaf_backup_suffix",
-      4815.3
-    ],
-    [
-      "disk_has_strong_rotating",
-      4648.3
+      5453.1
     ],
     [
       "slug_path_overlap",
-      4464.2
+      4887.6
+    ],
+    [
+      "disk_has_strong_rotating",
+      4219.0
+    ],
+    [
+      "leaf_backup_suffix",
+      4216.9
     ],
     [
       "leaf_is_unreal_saved",
-      4155.9
+      3485.2
     ],
     [
       "disk_log_median_bytes",
-      3303.7
+      2896.1
     ],
     [
       "catalog_confidence",
-      2543.8
+      2573.8
     ],
     [
       "disk_log_subdirs",
-      2273.1
-    ],
-    [
-      "disk_newest_age_days",
-      1764.6
-    ],
-    [
-      "correlation_hits",
-      1735.0
+      2231.6
     ],
     [
       "disk_weak_ext_ratio",
-      1725.6
+      1824.4
+    ],
+    [
+      "disk_log_total_bytes",
+      1792.7
+    ],
+    [
+      "correlation_hits",
+      1654.3
     ]
   ]
 }
