@@ -1,26 +1,24 @@
 # hoard-ai
 
-Lightweight save-path triage model for [Hoard](https://github.com/rleeon/hoard).
+Lightweight, pure-Rust AI models for [Hoard](https://github.com/rleeon/hoard):
 
-Given a candidate directory produced by Hoard's catalog and heuristic stages, the model classifies it into three buckets:
+1. **Save-path triage (`models/hoard_triage.bin`)**: classifies candidate save folders into `TRACK`, `REVIEW`, or `REJECT`, plus a learned `DESCEND` head for adaptive directory exploration.
+2. **Game executable detection (`models/hoard_proc.bin`)**: classifies live processes into `GAME`, `UNCERTAIN`, or `NON_GAME` using process name, path zone, parent process, and cached level-1 binary directory signals (never reading memory, command line, or environment).
+3. **Adaptive compression selector (`models/hoard_compress.bin`)**: cold-start tabular policy over a 3x4 KiB multi-window byte probe paired with bounded local recipe memory (zero server changes).
 
-- `TRACK`: safe to auto-track.
-- `REVIEW`: uncertain or empty; hold in probe mode or leave for the user.
-- `REJECT`: regenerable cache, backup mirror, game installation, parent container, or stub.
-
-Inference runs in pure Rust with zero ML runtime dependencies, under 100 KB of RAM, and roughly 12-20 microseconds per candidate on CPU.
+All three models share one zero-ML-dependency pure-Rust flat decision-tree engine (`rust/src/core.rs`), occupy under 160 KB combined in RAM, and run in microseconds on CPU.
 
 ## Layout
 
-- `python/features.py`: canonical path normalizer, signed FNV-1a feature hashing, and tabular feature extractor (mirrored in `rust/src/features.rs`).
-- `python/build_dataset.py`: dataset builder reading catalog and wiki inputs from local paths or environment variables.
-- `python/train_and_export.py`: trains the two-stage stack (quantized `i8` linear text layer + two compact LightGBM ensembles), fits Platt calibration and class-conditional conformal thresholds, and exports `models/hoard_triage.bin`.
-- `python/stress_test.py`: on-disk test suite covering real save shapes, emulators, engines, localized paths, and adversarial traps.
-- `python/parent_torture_test.py`: 100-case parent-folder test verifying that install roots, studio folders, prefixes, and OS roots never leak to `TRACK`.
-- `rust/`: pure-Rust reference evaluator and CLI (`hoard-triage`).
+- `core/`: shared Python FNV-1a hashing, quantized `i8` linear layer, 12-byte `FlatNode` serializer/evaluator, Platt calibration, and conformal thresholds.
+- `saves/`: save-path triage feature extractor, dataset builder, trainer, stress suite, and 102-case anti-parent torture suite.
+- `executables/`: game process/executable feature extractor, trainer, adversarial stress suite, and live `/proc` audit.
+- `compression/`: single-pass 3x4 KiB probe, cold-start trainer, local recipe memory, and head-to-head `zstd` / `hoard-deflate` benchmark.
+- `bridge/`: unified bounded local memory and bidirectional Saves <-> Executables handshake tests.
+- `rust/`: pure-Rust unified evaluator for all three models, shared local memory, and CLI (`hoard-triage`).
 - `colab/`: Google Colab training notebook.
-- `models/`: prebuilt `hoard_triage.bin`, parity fixtures, and aggregate test metrics.
-- `scripts/verify.sh`: local pre-release check (build, parity, bench, stress tests, parent torture tests).
+- `models/`: prebuilt binaries (`hoard_triage.bin`, `hoard_proc.bin`, `hoard_compress.bin`), 1:1 Python/Rust parity fixtures, and aggregate metrics.
+- `scripts/verify.sh`: local pre-release verification across all three models.
 
 ## Quick start
 

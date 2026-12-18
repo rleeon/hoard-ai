@@ -1,195 +1,260 @@
 {
-  "model_size_bytes": 84448,
-  "model_size_kb": 82.47,
-  "route_nodes": 3292,
-  "full_nodes": 3006,
-  "layer_a_test_roc_auc": 0.90639,
+  "schema_version": 4,
+  "build_id": 202612173,
+  "model_size_bytes": 110812,
+  "model_size_kb": 108.21,
+  "route_nodes": 3506,
+  "full_nodes": 3042,
+  "descend_nodes": 1246,
+  "layer_a_test_roc_auc": 0.93648,
   "model_1_test_all": {
-    "n": 7614,
-    "roc_auc": 0.96832,
-    "pr_auc": 0.97812,
-    "brier": 0.05424,
-    "tau_reject": 0.0932,
-    "tau_track": 0.95,
-    "track_pct": 38.31,
-    "track_precision": 98.49,
-    "track_fp": 44,
-    "track_tp": 2873,
-    "reject_pct": 25.95,
-    "reject_precision": 97.77,
-    "reject_fn": 44,
-    "reject_tn": 1932,
-    "review_pct": 35.74,
-    "review_pos": 2076,
-    "review_neg": 645
+    "n": 9914,
+    "roc_auc": 0.9715,
+    "pr_auc": 0.97063,
+    "brier": 0.06082,
+    "tau_reject": 0.0463,
+    "tau_track": 0.9348,
+    "track_pct": 33.91,
+    "track_precision": 97.65,
+    "track_fp": 79,
+    "track_tp": 3283,
+    "reject_pct": 32.95,
+    "reject_precision": 98.84,
+    "reject_fn": 38,
+    "reject_tn": 3229,
+    "review_pct": 33.13,
+    "review_pos": 1982,
+    "review_neg": 1303
   },
   "model_1_test_real": {
-    "n": 4940,
-    "roc_auc": 0.84975,
-    "pr_auc": 0.99073,
-    "brier": 0.0426,
-    "tau_reject": 0.0932,
-    "tau_track": 0.95,
-    "track_pct": 56.56,
-    "track_precision": 98.85,
-    "track_fp": 32,
-    "track_tp": 2762,
-    "reject_pct": 2.15,
-    "reject_precision": 58.49,
-    "reject_fn": 44,
-    "reject_tn": 62,
-    "review_pct": 41.3,
-    "review_pos": 1942,
-    "review_neg": 98
+    "n": 4731,
+    "roc_auc": 0.79358,
+    "pr_auc": 0.98857,
+    "brier": 0.06578,
+    "tau_reject": 0.0463,
+    "tau_track": 0.9348,
+    "track_pct": 59.1,
+    "track_precision": 98.75,
+    "track_fp": 35,
+    "track_tp": 2761,
+    "reject_pct": 1.5,
+    "reject_precision": 47.89,
+    "reject_fn": 37,
+    "reject_tn": 34,
+    "review_pct": 39.4,
+    "review_pos": 1771,
+    "review_neg": 93
   },
   "model_1_test_prod": {
-    "n": 372,
-    "roc_auc": 0.65859,
-    "pr_auc": 0.93694,
-    "brier": 0.08623,
-    "tau_reject": 0.0932,
-    "tau_track": 0.95,
-    "track_pct": 56.18,
-    "track_precision": 94.26,
-    "track_fp": 12,
-    "track_tp": 197,
-    "reject_pct": 0.81,
-    "reject_precision": 66.67,
-    "reject_fn": 1,
+    "n": 330,
+    "roc_auc": 0.56324,
+    "pr_auc": 0.91666,
+    "brier": 0.10887,
+    "tau_reject": 0.0463,
+    "tau_track": 0.9348,
+    "track_pct": 56.97,
+    "track_precision": 92.55,
+    "track_fp": 14,
+    "track_tp": 174,
+    "reject_pct": 1.82,
+    "reject_precision": 33.33,
+    "reject_fn": 4,
     "reject_tn": 2,
-    "review_pct": 43.01,
-    "review_pos": 142,
-    "review_neg": 18
+    "review_pct": 41.21,
+    "review_pos": 123,
+    "review_neg": 13
   },
   "model_2_test_full": {
-    "n": 4403,
-    "roc_auc": 0.98939,
-    "pr_auc": 0.99087,
-    "brier": 0.03772,
-    "tau_reject": 0.0998,
-    "tau_track": 0.9253,
-    "track_pct": 43.47,
-    "track_precision": 99.01,
-    "track_fp": 19,
-    "track_tp": 1895,
-    "reject_pct": 38.0,
-    "reject_precision": 99.34,
-    "reject_fn": 11,
-    "reject_tn": 1662,
-    "review_pct": 18.53,
-    "review_pos": 529,
-    "review_neg": 287
+    "n": 6753,
+    "roc_auc": 0.99305,
+    "pr_auc": 0.99035,
+    "brier": 0.0294,
+    "tau_reject": 0.0597,
+    "tau_track": 0.8813,
+    "track_pct": 39.23,
+    "track_precision": 98.04,
+    "track_fp": 52,
+    "track_tp": 2597,
+    "reject_pct": 48.53,
+    "reject_precision": 99.79,
+    "reject_fn": 7,
+    "reject_tn": 3270,
+    "review_pct": 12.25,
+    "review_pos": 402,
+    "review_neg": 425
+  },
+  "model_3_test_descend": {
+    "n": 5206,
+    "roc_auc": 0.99401,
+    "pr_auc": 0.99267,
+    "descend_tau": 0.55,
+    "ancestor_recall": 97.55,
+    "stop_specificity": 96.09,
+    "tp": 2433,
+    "fp": 106,
+    "tn": 2606,
+    "fn": 61
   },
   "top_features_model_1": [
     [
       "p_text",
-      184204.5
+      289379.6
     ],
     [
       "slug_path_overlap",
-      16551.1
+      12657.2
     ],
     [
       "path_len",
-      7000.4
+      10296.1
     ],
     [
-      "any_neg_seg",
-      6645.8
-    ],
-    [
-      "leaf_backup_suffix",
-      6013.8
+      "leaf_save_exact",
+      5968.0
     ],
     [
       "root_kind",
-      4774.7
-    ],
-    [
-      "leaf_is_unreal_saved",
-      4250.8
-    ],
-    [
-      "any_save_seg",
-      2747.5
+      5369.2
     ],
     [
       "leaf_len",
-      2131.0
+      3967.6
+    ],
+    [
+      "any_neg_seg",
+      3551.2
+    ],
+    [
+      "leaf_backup_suffix",
+      3144.3
     ],
     [
       "depth",
-      2088.6
+      2832.0
     ],
     [
-      "leaf_is_engine_dir",
-      2074.2
+      "slug_len",
+      2798.3
     ],
     [
-      "slug_is_suspicious",
-      1563.7
+      "any_save_seg",
+      2201.7
+    ],
+    [
+      "in_dangerous_zone",
+      2133.9
     ]
   ],
   "top_features_model_2": [
     [
       "p_route",
-      108059.4
-    ],
-    [
-      "is_catalog_exact",
-      13084.3
-    ],
-    [
-      "any_neg_seg",
-      12610.8
-    ],
-    [
-      "disk_has_better_sibling",
-      5796.9
-    ],
-    [
-      "disk_noisy_only",
-      5453.1
-    ],
-    [
-      "slug_path_overlap",
-      4887.6
+      235428.6
     ],
     [
       "disk_has_strong_rotating",
-      4219.0
-    ],
-    [
-      "leaf_backup_suffix",
-      4216.9
-    ],
-    [
-      "leaf_is_unreal_saved",
-      3485.2
-    ],
-    [
-      "disk_log_median_bytes",
-      2896.1
-    ],
-    [
-      "catalog_confidence",
-      2573.8
-    ],
-    [
-      "disk_log_subdirs",
-      2231.6
-    ],
-    [
-      "disk_weak_ext_ratio",
-      1824.4
-    ],
-    [
-      "disk_log_total_bytes",
-      1792.7
+      12686.2
     ],
     [
       "correlation_hits",
-      1654.3
+      7103.6
+    ],
+    [
+      "leaf_save_exact",
+      6734.8
+    ],
+    [
+      "leaf_backup_suffix",
+      5266.2
+    ],
+    [
+      "disk_log_median_bytes",
+      5113.9
+    ],
+    [
+      "is_catalog_exact",
+      4672.8
+    ],
+    [
+      "disk_has_save_subdir",
+      4401.4
+    ],
+    [
+      "slug_path_overlap",
+      3931.2
+    ],
+    [
+      "disk_log_total_bytes",
+      3469.2
+    ],
+    [
+      "disk_log_files",
+      3364.9
+    ],
+    [
+      "disk_peek_signal",
+      3107.6
+    ],
+    [
+      "disk_noisy_only",
+      3009.5
+    ],
+    [
+      "disk_weak_ext_ratio",
+      2667.8
+    ],
+    [
+      "disk_strong_ext_ratio",
+      2295.8
+    ]
+  ],
+  "top_features_model_3": [
+    [
+      "disk_peek_signal",
+      49089.2
+    ],
+    [
+      "disk_log_median_bytes",
+      44645.9
+    ],
+    [
+      "p_route",
+      35977.6
+    ],
+    [
+      "disk_log_subdirs",
+      21891.4
+    ],
+    [
+      "disk_has_save_subdir",
+      11001.9
+    ],
+    [
+      "disk_top_files_zero",
+      9460.5
+    ],
+    [
+      "disk_weak_ext_ratio",
+      7978.0
+    ],
+    [
+      "slug_path_overlap",
+      6998.3
+    ],
+    [
+      "leaf_len",
+      6276.0
+    ],
+    [
+      "is_catalog_exact",
+      4717.0
+    ],
+    [
+      "disk_log_total_bytes",
+      3086.8
+    ],
+    [
+      "disk_has_strong_rotating",
+      3016.7
     ]
   ]
 }

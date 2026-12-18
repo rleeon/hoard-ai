@@ -1,8 +1,9 @@
-"""Train the two-stage triage stack and export `models/hoard_triage.bin`.
+"""Train the three-head triage stack and export `models/hoard_triage.bin`.
 
 Layer A: signed FNV-1a hashed char n-grams + segment tokens -> quantized i8 linear (8 KB).
 Model 1: compact LightGBM over pure route + slug + OS (80 trees, depth 5).
-Model 2: compact LightGBM fusing calibrated p_route + catalog + disk features (70 trees, depth 5).
+Model 2: compact LightGBM fusing calibrated p_route + catalog + disk + peek features (70 trees, depth 5).
+Model 3: compact LightGBM predicting whether a real save lives deeper inside a folder (50 trees, depth 5).
 
 Splits are strictly grouped by game slug, with out-of-fold stacking between stages.
 """
@@ -38,6 +39,7 @@ from features import (
     canonicalize_path,
     extract_hashed_text_features,
     extract_route_tabular_features,
+    fnv1a_32,
 )
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -274,24 +276,29 @@ def write_binary_model(
     route_taus: Tuple[float, float],
     full_platt: Tuple[float, float],
     full_taus: Tuple[float, float],
+    descend_platt: Tuple[float, float],
+    descend_tau: float,
     route_flat: Tuple[List[int], List[Tuple[int, int, int, int, float]]],
     full_flat: Tuple[List[int], List[Tuple[int, int, int, int, float]]],
+    descend_flat: Tuple[List[int], List[Tuple[int, int, int, int, float]]],
 ) -> int:
     r_offs, r_nodes = route_flat
     f_offs, f_nodes = full_flat
+    d_offs, d_nodes = descend_flat
 
     buf = bytearray()
-    # Versioned header ready for runtime model downloads from a public repo:
-    #   magic(4s) format_version(I) schema_version(I) build_id(I)
+    # Format v2 header:
+    #   magic(4s) format_version(I=2) schema_version(I) build_id(I)
     #   route_feat_cnt(H) full_feat_cnt(H) num_buckets(I)
     #   text_scale(f) text_bias(f)
     #   route_a(f) route_b(f) route_tau_rej(f) route_tau_trk(f)
     #   full_a(f) full_b(f) full_tau_rej(f) full_tau_trk(f)
-    #   r_trees(I) r_nodes(I) f_trees(I) f_nodes(I)
+    #   descend_a(f) descend_b(f) descend_tau(f)
+    #   r_trees(I) r_nodes(I) f_trees(I) f_nodes(I) d_trees(I) d_nodes(I)
     buf += struct.pack(
-        "<4sIIIHHIffffffffffIIII",
+        "<4sIIIHHIfffffffffffffIIIIII",
         b"HTRG",
-        1,
+        2,
         FEATURE_SCHEMA_VERSION,
         MODEL_BUILD_ID,
         len(ROUTE_FEATURE_NAMES),
@@ -307,10 +314,15 @@ def write_binary_model(
         float(full_platt[1]),
         float(full_taus[0]),
         float(full_taus[1]),
+        float(descend_platt[0]),
+        float(descend_platt[1]),
+        float(descend_tau),
         len(r_offs),
         len(r_nodes),
         len(f_offs),
         len(f_nodes),
+        len(d_offs),
+        len(d_nodes),
     )
     buf += w_q.astype("<i1").tobytes()
     for o in r_offs:
@@ -321,6 +333,10 @@ def write_binary_model(
         buf += struct.pack("<I", o)
     for feat, flags, left, right, val in f_nodes:
         buf += struct.pack("<BBHHHf", feat, flags, left, right, 0, float(val))
+    for o in d_offs:
+        buf += struct.pack("<I", o)
+    for feat, flags, left, right, val in d_nodes:
+        buf += struct.pack("<BBHHHf", feat, flags, left, right, 0, float(val))
 
     path.write_bytes(bytes(buf))
     return len(buf)
@@ -329,28 +345,25 @@ def write_binary_model(
 def main() -> None:
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("1/6 Loading datasets...")
+    print("1/7 Loading datasets...")
     df_route = pd.read_parquet(DATA_DIR / "route_dataset.parquet")
     df_disk = pd.read_parquet(DATA_DIR / "disk_dataset.parquet")
+    df_desc = pd.read_parquet(DATA_DIR / "descend_dataset.parquet")
 
-    # Strict Group split by `slug` so zero games leak between Train / Calibration / Test
-    gss1 = GroupShuffleSplit(n_splits=1, test_size=0.30, random_state=42)
-    tr_idx, tmp_idx = next(gss1.split(df_route, df_route["label"], df_route["slug"]))
-    df_tr = df_route.iloc[tr_idx].reset_index(drop=True)
-    df_tmp = df_route.iloc[tmp_idx].reset_index(drop=True)
-
-    gss2 = GroupShuffleSplit(n_splits=1, test_size=0.50, random_state=43)
-    ca_idx, te_idx = next(gss2.split(df_tmp, df_tmp["label"], df_tmp["slug"]))
-    df_ca = df_tmp.iloc[ca_idx].reset_index(drop=True)
-    df_te = df_tmp.iloc[te_idx].reset_index(drop=True)
+    # Deterministic slug-hash split (70% train / 15% calib / 15% test) so zero games leak across
+    # splits and adding synthetic rows never reshuffles which real games land in the test set.
+    slug_buckets = df_route["slug"].fillna("").astype(str).map(lambda s: fnv1a_32(s.encode("utf-8")) % 100)
+    df_tr = df_route[slug_buckets < 70].reset_index(drop=True)
+    df_ca = df_route[(slug_buckets >= 70) & (slug_buckets < 85)].reset_index(drop=True)
+    df_te = df_route[slug_buckets >= 85].reset_index(drop=True)
 
     tr_slugs = set(df_tr["slug"])
     ca_slugs = set(df_ca["slug"])
     te_slugs = set(df_te["slug"])
     assert tr_slugs.isdisjoint(ca_slugs) and tr_slugs.isdisjoint(te_slugs) and ca_slugs.isdisjoint(te_slugs)
-    print(f"    Route split (zero slug overlap): train={len(df_tr)}, calib={len(df_ca)}, test={len(df_te)}")
+    print(f"    Route split (deterministic slug-hash, zero overlap): train={len(df_tr)}, calib={len(df_ca)}, test={len(df_te)}")
 
-    print("2/6 Training Layer A (FNV-1a Hashed Char N-grams + Segment Tokens -> Quantized Linear, 8 KB)...")
+    print("2/7 Training Layer A (FNV-1a Hashed Char N-grams + Segment Tokens -> Quantized Linear, 8 KB)...")
     X_hash_tr, cps_tr = build_hash_matrix(df_tr)
     X_hash_ca, cps_ca = build_hash_matrix(df_ca)
     X_hash_te, cps_te = build_hash_matrix(df_te)
@@ -368,15 +381,30 @@ def main() -> None:
 
     # Model 1 is strictly pure route + slug + OS (columns 0..24); catalog_confidence / is_catalog_exact
     # belong to Model 2 where both positives and hard negatives carry balanced Low/Medium/High values.
-    def _build_pure_route_matrix(df: pd.DataFrame, cps: List[Any], p_text: np.ndarray) -> np.ndarray:
+    # Apply balanced unlisted-mode slug dropout so Models 1 & 2 handle `slug = None` cleanly when
+    # exploring open disks without fabricating `slug = folder_name`.
+    def _apply_slug_dropout(X: np.ndarray, mask: np.ndarray) -> np.ndarray:
+        out = X.copy()
+        out[mask, 21] = np.nan
+        out[mask, 22] = np.nan
+        out[mask, 23] = 0.0
+        return out
+
+    def _build_pure_route_matrix(df: pd.DataFrame, cps: List[Any], p_text: np.ndarray, drop_rate: float = 0.0, seed: int = 42) -> np.ndarray:
         X_full_r = build_route_matrix(df, cps, p_text)
         X_full_r[:, 24:29] = np.nan
+        if drop_rate > 0.0:
+            rng_d = np.random.default_rng(seed)
+            # Never drop slug on `synth_wrong_slug`, whose negative label exists solely because of slug mismatch.
+            eligible = (df["source"] != "synth_wrong_slug").to_numpy()
+            mask = eligible & (rng_d.random(len(X_full_r)) < drop_rate)
+            X_full_r = _apply_slug_dropout(X_full_r, mask)
         return X_full_r
 
-    print("3/6 Training Model 1 (Compact LightGBM: Pure Route + Slug + OS, 80 trees, depth 5)...")
-    X_r_tr = _build_pure_route_matrix(df_tr, cps_tr, p_text_tr_oof)
-    X_r_ca = _build_pure_route_matrix(df_ca, cps_ca, p_text_ca)
-    X_r_te = _build_pure_route_matrix(df_te, cps_te, p_text_te)
+    print("3/7 Training Model 1 (Compact LightGBM: Pure Route + Slug + OS, 80 trees, depth 5)...")
+    X_r_tr = _build_pure_route_matrix(df_tr, cps_tr, p_text_tr_oof, drop_rate=0.28, seed=42)
+    X_r_ca = _build_pure_route_matrix(df_ca, cps_ca, p_text_ca, drop_rate=0.20, seed=43)
+    X_r_te = _build_pure_route_matrix(df_te, cps_te, p_text_te, drop_rate=0.0, seed=44)
 
     lgb_route = lgb.LGBMClassifier(
         n_estimators=80,
@@ -411,10 +439,9 @@ def main() -> None:
     print("    Model 1 (Test REAL):", m1_test_real)
     print("    Model 1 (Test PROD):", m1_test_prod)
 
-    print("4/6 Training Model 2 (Compact LightGBM: Route + Catalog + Disk, 70 trees, depth 5)...")
-    # Align the disk dataset to the same slug split.
-    # Any local real_local_linux_neg slugs not in the route split get assigned deterministically.
-    extra_slugs = sorted(set(df_disk["slug"]) - tr_slugs - ca_slugs - te_slugs)
+    print("4/7 Training Model 2 (Compact LightGBM: Route + Catalog + Disk, 70 trees, depth 5)...")
+    # Align disk and descend datasets to the exact same slug split (zero leakage).
+    extra_slugs = sorted((set(df_disk["slug"]) | set(df_desc["slug"])) - tr_slugs - ca_slugs - te_slugs)
     for idx_s, s in enumerate(extra_slugs):
         if idx_s % 10 < 7:
             tr_slugs.add(s)
@@ -427,10 +454,20 @@ def main() -> None:
     df_d_ca = df_disk[df_disk["slug"].isin(ca_slugs)].reset_index(drop=True)
     df_d_te = df_disk[df_disk["slug"].isin(te_slugs)].reset_index(drop=True)
 
-    def _build_full_matrix(df_d: pd.DataFrame) -> Tuple[np.ndarray, np.ndarray]:
+    def _unlisted_slug_mask(df_d: pd.DataFrame, seed: int) -> np.ndarray:
+        # Simulate open-world explorer mode where unlisted folders have no known game slug.
+        # Exclude `synth_wrong_slug` so a wrong-slug negative is never turned into a label-0 real save.
+        rng_u = np.random.default_rng(seed)
+        eligible = (df_d["source"] != "synth_wrong_slug").to_numpy()
+        no_cat = df_d["catalog_confidence"].isna().to_numpy() & (df_d["is_catalog_exact"].fillna(0.0).to_numpy() < 0.5)
+        return eligible & no_cat & (rng_u.random(len(df_d)) < 0.70)
+
+    def _build_full_matrix(df_d: pd.DataFrame, drop_seed: int = 0) -> Tuple[np.ndarray, np.ndarray]:
         Xh, cps_d = build_hash_matrix(df_d)
         pt = predict_quantized_linear(Xh, w_q, text_scale, text_bias)
         Xr_with_cat = build_route_matrix(df_d, cps_d, pt)
+        if drop_seed != 0:
+            Xr_with_cat = _apply_slug_dropout(Xr_with_cat, _unlisted_slug_mask(df_d, drop_seed))
         Xr_pure = Xr_with_cat.copy()
         Xr_pure[:, 24:29] = np.nan
         raw_r = lgb_route.predict(Xr_pure, raw_score=True)
@@ -443,6 +480,7 @@ def main() -> None:
     Xh_d_tr, cps_d_tr = build_hash_matrix(df_d_tr)
     pt_d_tr = predict_quantized_linear(Xh_d_tr, w_q, text_scale, text_bias)
     Xr_d_tr = build_route_matrix(df_d_tr, cps_d_tr, pt_d_tr)
+    Xr_d_tr = _apply_slug_dropout(Xr_d_tr, _unlisted_slug_mask(df_d_tr, 101))
     Xr_d_tr_pure = Xr_d_tr.copy()
     Xr_d_tr_pure[:, 24:29] = np.nan
 
@@ -466,8 +504,8 @@ def main() -> None:
         df_d_tr[DISK_FEATURE_NAMES].to_numpy(dtype=np.float32),
     ]).astype(np.float32)
 
-    X_f_ca, _ = _build_full_matrix(df_d_ca)
-    X_f_te, _ = _build_full_matrix(df_d_te)
+    X_f_ca, _ = _build_full_matrix(df_d_ca, drop_seed=102)
+    X_f_te, _ = _build_full_matrix(df_d_te, drop_seed=103)
     y_d_ca = df_d_ca["label"].to_numpy(dtype=np.int32)
     y_d_te = df_d_te["label"].to_numpy(dtype=np.int32)
 
@@ -497,13 +535,74 @@ def main() -> None:
     m2_test_all = evaluate_three_way(p_f_te, y_d_te, f_taus[0], f_taus[1])
     print("    Model 2 (Test Full):", m2_test_all)
 
+    print("5/7 Training Model 3 (Compact LightGBM: Explorer DESCEND head, 50 trees, depth 5)...")
+    df_desc_tr = df_desc[df_desc["slug"].isin(tr_slugs)].reset_index(drop=True)
+    df_desc_ca = df_desc[df_desc["slug"].isin(ca_slugs)].reset_index(drop=True)
+    df_desc_te = df_desc[df_desc["slug"].isin(te_slugs)].reset_index(drop=True)
+
+    X_desc_tr, _ = _build_full_matrix(df_desc_tr, drop_seed=201)
+    X_desc_ca, _ = _build_full_matrix(df_desc_ca, drop_seed=202)
+    X_desc_te, _ = _build_full_matrix(df_desc_te, drop_seed=203)
+    y_desc_tr = df_desc_tr["label"].to_numpy(dtype=np.int32)
+    w_desc_tr = df_desc_tr["weight"].to_numpy(dtype=np.float32)
+    y_desc_ca = df_desc_ca["label"].to_numpy(dtype=np.int32)
+    y_desc_te = df_desc_te["label"].to_numpy(dtype=np.int32)
+
+    lgb_descend = lgb.LGBMClassifier(
+        n_estimators=50,
+        max_depth=5,
+        num_leaves=20,
+        learning_rate=0.08,
+        min_child_samples=25,
+        subsample=0.85,
+        colsample_bytree=0.85,
+        reg_lambda=2.0,
+        class_weight="balanced",
+        random_state=44,
+        n_jobs=-1,
+        verbose=-1,
+    )
+    lgb_descend.fit(X_desc_tr, y_desc_tr, sample_weight=w_desc_tr)
+
+    raw_desc_ca = lgb_descend.predict(X_desc_ca, raw_score=True)
+    raw_desc_te = lgb_descend.predict(X_desc_te, raw_score=True)
+    d_platt = fit_platt(raw_desc_ca, y_desc_ca)
+    p_desc_ca = sigmoid(d_platt[0] * raw_desc_ca + d_platt[1])
+    p_desc_te = sigmoid(d_platt[0] * raw_desc_te + d_platt[1])
+
+    # Choose descend threshold targeting ~96% recall on true save ancestors so games are not missed.
+    pos_desc_ca = np.sort(p_desc_ca[y_desc_ca == 1])
+    d_tau = float(np.quantile(pos_desc_ca, 0.04)) if len(pos_desc_ca) else 0.35
+    d_tau = max(0.18, min(0.55, d_tau))
+
+    pred_desc_te = p_desc_te >= d_tau
+    desc_tp = int(np.sum(pred_desc_te & (y_desc_te == 1)))
+    desc_fp = int(np.sum(pred_desc_te & (y_desc_te == 0)))
+    desc_tn = int(np.sum((~pred_desc_te) & (y_desc_te == 0)))
+    desc_fn = int(np.sum((~pred_desc_te) & (y_desc_te == 1)))
+    m3_test = {
+        "n": int(len(y_desc_te)),
+        "roc_auc": round(float(roc_auc_score(y_desc_te, p_desc_te)), 5),
+        "pr_auc": round(float(average_precision_score(y_desc_te, p_desc_te)), 5),
+        "descend_tau": round(d_tau, 4),
+        "ancestor_recall": round(100.0 * desc_tp / max(1, desc_tp + desc_fn), 2),
+        "stop_specificity": round(100.0 * desc_tn / max(1, desc_tn + desc_fp), 2),
+        "tp": desc_tp,
+        "fp": desc_fp,
+        "tn": desc_tn,
+        "fn": desc_fn,
+    }
+    print("    Model 3 (Test Descend):", m3_test)
+
     # Top feature importances
     r_imp = sorted(zip(ROUTE_FEATURE_NAMES, lgb_route.booster_.feature_importance(importance_type="gain").tolist()), key=lambda x: -x[1])[:12]
     f_imp = sorted(zip(FULL_FEATURE_NAMES, lgb_full.booster_.feature_importance(importance_type="gain").tolist()), key=lambda x: -x[1])[:15]
+    d_imp = sorted(zip(FULL_FEATURE_NAMES, lgb_descend.booster_.feature_importance(importance_type="gain").tolist()), key=lambda x: -x[1])[:12]
 
-    print("5/6 Flattening trees and verifying Python flat-evaluator parity...")
+    print("6/7 Flattening trees and verifying Python flat-evaluator parity...")
     r_flat = flatten_lgb_booster(lgb_route.booster_)
     f_flat = flatten_lgb_booster(lgb_full.booster_)
+    d_flat = flatten_lgb_booster(lgb_descend.booster_)
 
     check_n = min(1000, len(X_r_te))
     flat_r_raw = eval_flat_trees_py(r_flat[0], r_flat[1], X_r_te[:check_n])
@@ -511,19 +610,22 @@ def main() -> None:
     check_f = min(1000, len(X_f_te))
     flat_f_raw = eval_flat_trees_py(f_flat[0], f_flat[1], X_f_te[:check_f])
     max_diff_f = float(np.max(np.abs(flat_f_raw - raw_f_te[:check_f])))
-    print(f"    Flat-tree parity max|diff|: Model1={max_diff_r:.2e}, Model2={max_diff_f:.2e}")
-    assert max_diff_r < 1e-4 and max_diff_f < 1e-4
+    check_d = min(1000, len(X_desc_te))
+    flat_d_raw = eval_flat_trees_py(d_flat[0], d_flat[1], X_desc_te[:check_d])
+    max_diff_d = float(np.max(np.abs(flat_d_raw - raw_desc_te[:check_d])))
+    print(f"    Flat-tree parity max|diff|: Model1={max_diff_r:.2e}, Model2={max_diff_f:.2e}, Model3={max_diff_d:.2e}")
+    assert max_diff_r < 1e-4 and max_diff_f < 1e-4 and max_diff_d < 1e-4
 
-    print("6/6 Exporting binary model (`models/hoard_triage.bin`) + Rust parity fixtures...")
+    print("7/7 Exporting binary model (`models/hoard_triage.bin`) + Rust parity fixtures...")
     bin_path = MODEL_DIR / "hoard_triage.bin"
     size_bytes = write_binary_model(
         bin_path, w_q, text_scale, text_bias,
-        r_platt, r_taus, f_platt, f_taus,
-        r_flat, f_flat,
+        r_platt, r_taus, f_platt, f_taus, d_platt, d_tau,
+        r_flat, f_flat, d_flat,
     )
     print(f"    Exported {bin_path} ({size_bytes:,} bytes = {size_bytes / 1024:.2f} KB)")
 
-    # Save 200 parity test cases (raw path + slug + os + disk features -> expected p_text, p_route, p_full)
+    # Save 200 parity test cases (raw path + slug + os + disk features -> expected p_text, p_route, p_full, p_descend)
     fixtures = []
     for i in range(min(200, len(df_d_te))):
         row = df_d_te.iloc[i]
@@ -531,16 +633,15 @@ def main() -> None:
         src = str(row["source"])
         strip_f = not src.startswith("prod_") and not src.startswith("real_")
         cp = canonicalize_path(raw_p, strip_template_files=strip_f)
-        # Re-run exact inference from canonical string (note: Rust parses raw_path directly without strip_template_files
-        # unless asked, so feed canonical_str as raw_path in fixture to test the full pipeline identically)
         cp_clean = canonicalize_path(cp.canonical_str)
         feats_h = extract_hashed_text_features(cp_clean)
         w_deq = w_q.astype(np.float32) * np.float32(text_scale)
         logit_t = sum(v * float(w_deq[k]) for k, v in feats_h.items()) + text_bias
         pt_i = float(sigmoid(logit_t))
+        slug_fix = "" if (i % 4 == 0) else str(row["slug"])
         xr_i = np.asarray([extract_route_tabular_features(
             cp=cp_clean, p_text=pt_i, os_kind=int(row["os_kind"]),
-            slug=str(row["slug"]),
+            slug=slug_fix or None,
             catalog_confidence=float(row["catalog_confidence"]) if pd.notna(row["catalog_confidence"]) else float("nan"),
             is_catalog_exact=float(row["is_catalog_exact"]) if pd.notna(row["is_catalog_exact"]) else float("nan"),
         )], dtype=np.float32)
@@ -552,10 +653,12 @@ def main() -> None:
         xf_i = np.asarray([[pr_i] + xr_i[0, 1:].tolist() + disk_vec], dtype=np.float32)
         raw_fi = float(eval_flat_trees_py(f_flat[0], f_flat[1], xf_i)[0])
         pf_i = float(sigmoid(f_platt[0] * raw_fi + f_platt[1]))
+        raw_di = float(eval_flat_trees_py(d_flat[0], d_flat[1], xf_i)[0])
+        pd_i = float(sigmoid(d_platt[0] * raw_di + d_platt[1]))
 
         fixtures.append({
             "path": cp.canonical_str,
-            "slug": str(row["slug"]),
+            "slug": slug_fix,
             "os_kind": int(row["os_kind"]),
             "catalog_confidence": None if pd.isna(row["catalog_confidence"]) else float(row["catalog_confidence"]),
             "is_catalog_exact": None if pd.isna(row["is_catalog_exact"]) else float(row["is_catalog_exact"]),
@@ -563,23 +666,29 @@ def main() -> None:
             "expected_p_text": pt_i,
             "expected_p_route": pr_i,
             "expected_p_full": pf_i,
+            "expected_p_descend": pd_i,
         })
 
     with open(MODEL_DIR / "parity_fixtures.json", "w") as f:
         json.dump(fixtures, f, indent=2)
 
     report = {
+        "schema_version": FEATURE_SCHEMA_VERSION,
+        "build_id": MODEL_BUILD_ID,
         "model_size_bytes": size_bytes,
         "model_size_kb": round(size_bytes / 1024.0, 2),
         "route_nodes": len(r_flat[1]),
         "full_nodes": len(f_flat[1]),
+        "descend_nodes": len(d_flat[1]),
         "layer_a_test_roc_auc": round(float(roc_auc_score(y_te, p_text_te)), 5),
         "model_1_test_all": m1_test_all,
         "model_1_test_real": m1_test_real,
         "model_1_test_prod": m1_test_prod,
         "model_2_test_full": m2_test_all,
+        "model_3_test_descend": m3_test,
         "top_features_model_1": [(k, round(v, 1)) for k, v in r_imp],
         "top_features_model_2": [(k, round(v, 1)) for k, v in f_imp],
+        "top_features_model_3": [(k, round(v, 1)) for k, v in d_imp],
     }
     with open(MODEL_DIR / "metrics.json", "w") as f:
         json.dump(report, f, indent=2)

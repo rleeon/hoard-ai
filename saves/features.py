@@ -10,9 +10,9 @@ import re
 from dataclasses import dataclass
 from typing import Dict, Iterable, List, Optional, Tuple
 
-NUM_HASH_BUCKETS = 8192
-FEATURE_SCHEMA_VERSION = 2
-MODEL_BUILD_ID = 20261213
+NUM_HASH_BUCKETS = 16384
+FEATURE_SCHEMA_VERSION = 4
+MODEL_BUILD_ID = 202612173
 
 # ---- canonical root kinds (indices must match rust/src/features.rs)
 ROOT_UNKNOWN = 0
@@ -92,36 +92,40 @@ NEG_EXACT_VOCAB = {
     "indexeddb", "serviceworker", "lootprelude", "metadb", "aclib", "f4se", "skse",
 }
 
-# Known non-game OS, driver, browser, developer, launcher, modding, and utility folders.
-NONGAME_APP_NAMES = {
-    "amd", "amdinstallmanager", "amdsoftwareinstaller", "nvidia", "nvidiacorporation", "intel",
-    "microsoft", "google", "bravesoftware", "mozilla", "firefox", "waterfox", "librewolf",
-    "opera", "vivaldi", "chromium", "cef", "thunderbird",
-    "discord", "spotify", "slack", "telegram", "teams", "zoom", "whatsapp", "obsstudio", "overwolf",
-    "syncthing", "tailscale", "onedrive", "dropbox", "icloud", "rclone", "megasync", "nextcloud",
-    "bittorrenthelper", "qbittorrent",
-    "nuget", "pnpm", "npm", "yarn", "uv", "pip", "cargo", "rustup", "tauri", "netbeans",
-    "jetbrains", "vscode", "code", "cmaketools", "kotlin", "pygpt", "openai", "claude",
-    "anthropicclaude", "claudeclinodejs", "claudecoderouter", "windsurf", "postman", "dbeaver",
-    "gitkrakencli", "warp", "virtualstore", "packages", "programs", "userdata",
-    "connecteddevicesplatform", "comms", "publishers", "peerdistrepub", "placeholdertilelogofolder",
-    "hoard", "steam", "epicgameslauncher", "ubisoftgamelauncher", "eadesktop", "origin", "gogcom",
-    "battle.net", "battlenet", "riotgames", "battleye", "easyanticheat", "vanguard",
-    "unrealengine", "unrealenginelauncher", "stardock", "dlss5manager",
-    "anybrainsdk", "bytedance", "dbg", "embody", "pub", "speech", "dartserver", "telemetrylogs",
-    "obsidian", "vortex", "curseforge", "nexusmods", "modorganizer", "modorganizer2",
-    "opautoclicker", "autohotkey", "virtualbox", "vmware", "wireshark", "blenderfoundation",
-    "audacity", "handbrake", "powertoys", "sharex", "flameshot", "elgato", "corsair",
-    "logioptionsplus", "steelseries", "armourycrate", "rivatuner", "playnite", "prismlauncher",
-    "multimc", "modrinth", "atlauncher", "parsec", "zerotier", "wireguard", "openvpn",
-    "protonvpn", "nordvpn", "mullvad", "bitwarden", "1password", "keepass", "keepassxc",
-    "veracrypt", "adobe", "autodesk",
+# Brand-free OS and browser internal directory names (not commercial apps; app names live in training data).
+OS_STRUCTURAL_DIRS = {
+    "trash", "keyrings", "fonts", "icons", "icc", "fontconfig",
+    "gvfs", "gvfsmetadata", "dconf", "systemd", "virtualstore",
+    "connecteddevicesplatform", "peerdistrepub", "placeholdertilelogofolder",
+    "gamedvr", "localstorage", "mediakeys", "kservices5", "kio", "addressbook",
+    "packages", "programs", "userdata",
 }
 
-NONGAME_CONTAINER_EXEMPT = {"packages", "programs", "userdata", "microsoft", "steam", "hoard"}
+# Unambiguous OS/browser/runtime internal segments anywhere in a path (brand-free structural invariants).
+NONGAME_ANYWHERE_SEGS = {
+    "ebwebview", "subresourcefilter", "unindexedrules", "indexedrules",
+    "wasmttsengine", "pkimetadata", "gamedvr",
+    "microsoftwindowsclientcbs", "dxvk", "dxvknvapi", "vkd3d", "treesitter",
+    "localstorage", "mediakeys", "codecache", "gpucache", "indexeddb",
+    "serviceworker", "trash", "addressbook",
+    # Chromium/Electron profile internals: every desktop app built on a browser engine
+    # carries them, and `segmentation_platform/ukm_db` was TRACKed on a real Mac (15-12-2026).
+    "segmentationplatform", "crashpad", "sessionstorage", "blobstorage", "shareddictionary",
+    "dawncache", "dawngraphitecache", "dawnwebgpucache", "graphitedawncache", "grshadercache",
+    "sharedprotodb", "optimizationguidepredictionmodels", "localextensionsettings",
+}
+
+DEV_RUNTIME_SEGS = {
+    "runtime", "runtimes", "dxvk", "dxvknvapi", "vkd3d", "dgvoodoo2", "p7zip",
+    "innoextract", "ebwebview", "webview2", "subresourcefilter", "unindexedrules",
+    "indexedrules", "wasmttsengine", "pkimetadata", "treesitter", "thirdparty",
+    "sitepackages", "nodemodules", "include", "bin", "sbin", "libexec", "tools",
+    "terminal", "serve", "gamedvr", "d3d12", "d3d11", "src",
+    "cmd", "pkg", "dist", "target", "cmake", "imgui", "glfw", "search", "index",
+}
 
 NONGAME_APP_SUFFIXES = (
-    "updater", "installer", "launcher", "sdk", "installmanager", "helper", "cli",
+    "updater", "installer", "launcher", "sdk", "installmanager", "helper", "cli", "webview2",
 )
 
 EMULATOR_SAVE_PARENTS = {
@@ -195,6 +199,11 @@ DOCUMENTS_LOCALIZED = {
     "documents", "my documents", "documentos", "dokumente", "documenti",
     "documenten", "dokumenty", "mes documents", "документы", "dokumentumok",
     "dokumenter", "asiakirjat", "belgeler",
+}
+
+SAVED_GAMES_LOCALIZED = {
+    "saved games", "juegos guardados", "gespeicherte spiele", "parties enregistrées",
+    "partite salvate", "opgeslagen spellen", "zapisane gry",
 }
 
 MEDIA_FOLDERS = {"desktop", "downloads", "videos", "music", "pictures", "onedrive"}
@@ -483,7 +492,7 @@ def canonicalize_path(raw_path: str, strip_template_files: bool = False) -> Cano
                 root_kind, rest_raw, rest_low = ROOT_APPDATA, rest_raw[2:], rest_low[2:]
             elif tier == "locallow":
                 root_kind, rest_raw, rest_low = ROOT_LOCALLOW, rest_raw[2:], rest_low[2:]
-        elif rest_low[0] == "saved games":
+        elif rest_low[0] in SAVED_GAMES_LOCALIZED:
             root_kind, rest_raw, rest_low = ROOT_SAVEDGAMES, rest_raw[1:], rest_low[1:]
         elif rest_low[0] in DOCUMENTS_LOCALIZED:
             if len(rest_low) >= 2 and rest_low[1] == "my games":
@@ -494,8 +503,34 @@ def canonicalize_path(raw_path: str, strip_template_files: bool = False) -> Cano
             root_kind, rest_raw, rest_low = ROOT_XDGDATA, rest_raw[2:], rest_low[2:]
         elif rest_low[0] == ".config":
             root_kind, rest_raw, rest_low = ROOT_XDGCONFIG, rest_raw[1:], rest_low[1:]
+        elif (
+            rest_low[0] == ".var"
+            and len(rest_low) >= 5
+            and rest_low[1] == "app"
+            and not rest_low[2].startswith(("org.gnome.", "org.kde.", "org.freedesktop."))
+            and rest_low[3] in ("data", "config")
+        ):
+            root_kind = ROOT_XDGDATA if rest_low[3] == "data" else ROOT_XDGCONFIG
+            rest_raw, rest_low = rest_raw[4:], rest_low[4:]
         elif rest_low[0] == "library" and len(rest_low) >= 2 and rest_low[1] == "application support":
             root_kind, rest_raw, rest_low = ROOT_MACAPPSUPPORT, rest_raw[2:], rest_low[2:]
+        elif (
+            rest_low[0] == "library"
+            and len(rest_low) >= 6
+            and rest_low[1] == "containers"
+            and not rest_low[2].startswith("com.apple.")
+            and rest_low[3] == "data"
+            and rest_low[4] == "library"
+            and rest_low[5] == "application support"
+        ):
+            root_kind, rest_raw, rest_low = ROOT_MACAPPSUPPORT, rest_raw[6:], rest_low[6:]
+        elif rest_low[0] == "library" and len(rest_low) >= 2 and rest_low[1] in (
+            "caches",
+            "saved application state",
+            "logs",
+            "keychains",
+        ):
+            root_kind, rest_raw, rest_low = ROOT_SYSTEM_TEMP, rest_raw[1:], rest_low[1:]
         elif rest_low[0] in MEDIA_FOLDERS:
             root_kind = ROOT_USER_MEDIA
 
@@ -704,7 +739,7 @@ def is_dangerous_root_canon(cp: CanonicalPath) -> bool:
     # Bare drive/top-level library folders (`D:\Games`, `C:\SteamLibrary`, `/home/u/Games`, `/home/u/.var/app`)
     if len(cp.segments) == 1 and leaf in LIBRARY_ROOT_NAMES:
         return True
-    if cp.root_kind == ROOT_HOME and cp.segments in (["onedrive"], [".local"], [".var"], [".var", "app"], ["games"]):
+    if cp.root_kind == ROOT_HOME and cp.segments in (["onedrive"], [".local"], [".var"], [".var", "app"], [".steam"], ["games"]):
         return True
     if cp.root_kind == ROOT_LOCALAPPDATA and len(cp.segments) == 1 and cp.segments[0] in (
         "programs", "packages", "user data", "virtualstore", "temp",
@@ -722,41 +757,92 @@ def is_dangerous_root_canon(cp: CanonicalPath) -> bool:
         or cp.segments == ["godot", "app_userdata"]
     ):
         return True
+    if is_engine_userdata_root(cp):
+        return True
     if cp.root_kind == ROOT_USER_MEDIA and len(cp.segments) <= 1:
         return True
     return False
 
 
 def is_nongame_app_dir(cp: CanonicalPath) -> bool:
-    """Detect top-level OS/driver/browser/dev/updater/reverse-DNS non-game folders."""
+    """Detect brand-free structural OS/browser/package/updater non-game directories.
+
+    Commercial app and vendor names live in the training dataset rather than static blacklists.
+    """
     if not cp.segments:
         return False
     leaf = cp.segments[-1]
     norm = normalize_sep_name(leaf)
     if not norm:
         return False
-    # Exact non-game app/vendor leaf (especially at depth 1 under AppData/Local/Roaming/Home/XDG)
-    if norm in NONGAME_APP_NAMES:
-        # Exception: `hoard` or `steam` deep inside a game save path shouldn't block, only top-level or leaf app dir
+    if norm in OS_STRUCTURAL_DIRS:
         if len(cp.segments) <= 2 or cp.root_kind in (ROOT_LOCALAPPDATA, ROOT_APPDATA, ROOT_XDGCONFIG, ROOT_XDGDATA):
             return True
     # Reverse-DNS app identifiers (`dev.hoard.desktop`, `com.freetoken.desktop`, `org.mozilla.firefox`)
     if leaf.startswith(("com.", "dev.", "org.", "net.", "io.")) and leaf.count(".") >= 2:
         return True
-    # Scoped npm/electron updater folders (`@opencode-aidesktop-updater`, `obsidian-updater`, `vortex-updater`)
+    # Scoped npm/electron/dot-tool folders (`@opencode-aidesktop-updater`, `.dartServer`, `.npm`)
     if leaf.startswith("@") or leaf.startswith(".dart") or leaf.startswith(".npm") or leaf.startswith(".cache"):
         return True
+    if cp.root_kind in (ROOT_XDGDATA, ROOT_XDGCONFIG, ROOT_LOCALAPPDATA, ROOT_APPDATA):
+        if leaf.endswith((".py", ".sh", ".js", ".ts", ".rb", ".pl", ".exe")):
+            return True
     if any(norm.endswith(suf) for suf in NONGAME_APP_SUFFIXES) and len(cp.segments) <= 2:
         return True
-    # Catch depth 2+ children of unambiguous non-game desktop/modding apps under AppData/XDG/MacAppSupport
-    # (e.g. obsidian/webstorage, vortex/metadb, op auto clicker/aclib).
-    if len(cp.segments) >= 2 and cp.root_kind in (
-        ROOT_LOCALAPPDATA, ROOT_APPDATA, ROOT_XDGCONFIG, ROOT_XDGDATA, ROOT_MACAPPSUPPORT,
-    ):
-        top_norm = normalize_sep_name(cp.segments[0])
-        if top_norm in NONGAME_APP_NAMES and top_norm not in NONGAME_CONTAINER_EXEMPT:
+    # Unambiguous OS/browser/runtime internal directories anywhere in the path.
+    for seg in cp.segments:
+        sn = normalize_sep_name(seg)
+        if sn in NONGAME_ANYWHERE_SEGS or sn.endswith("webview2"):
             return True
     return False
+
+
+def is_version_segment(seg: str) -> bool:
+    """Detect software/runtime version segments like `0.1.75.0`, `v0.9.0`, `v2.14`, `2026.12.11.3`, `18.0_9a4d47ad`."""
+    s = seg.strip().lower()
+    if not s or len(s) > 24 or " " in s or s.startswith("<"):
+        return False
+    starts_v = len(s) >= 2 and s[0] == "v" and s[1].isdigit()
+    body = s[1:] if starts_v else s
+    has_hash_tail = False
+    if "_" in body:
+        head, tail = body.split("_", 1)
+        if len(tail) >= 6 and all(c in "0123456789abcdef" for c in tail):
+            body = head
+            has_hash_tail = True
+        else:
+            return False
+    parts = body.split(".")
+    if len(parts) < 2 or not all(p and p.isdigit() for p in parts):
+        return False
+    return len(parts) >= 3 or starts_v or has_hash_tail
+
+
+def is_dev_or_runtime_path(cp: CanonicalPath) -> bool:
+    for seg in cp.segments:
+        if is_version_segment(seg):
+            return True
+        if normalize_sep_name(seg) in DEV_RUNTIME_SEGS:
+            return True
+    return False
+
+
+def effective_dangerous_zone(cp: CanonicalPath, explicit: float = float("nan")) -> float:
+    if not math.isnan(explicit):
+        return 1.0 if explicit > 0.5 else 0.0
+    if cp.root_kind in (
+        ROOT_GAMEDIR, ROOT_PROGFILES, ROOT_DOCUMENTS, ROOT_HOME, ROOT_USER_MEDIA, ROOT_SYSTEM_TEMP,
+    ):
+        return 1.0
+    return 0.0
+
+
+def is_engine_userdata_root(cp: CanonicalPath) -> bool:
+    """The folder an engine keeps every game's user data under (Godot, Ren'Py, LOVE)."""
+    if cp.root_kind in (ROOT_APPDATA, ROOT_XDGDATA, ROOT_MACAPPSUPPORT):
+        if cp.segments in (["renpy"], ["godot"], ["love"], ["godot", "app_userdata"]):
+            return True
+    return cp.root_kind == ROOT_HOME and cp.segments in (["library", "renpy"], [".renpy"])
 
 
 def is_wrapper_root_canon(cp: CanonicalPath) -> bool:
@@ -812,6 +898,8 @@ ROUTE_FEATURE_NAMES = [
     "num_candidates",
     "candidate_rank",
     "is_nongame_app_dir",
+    "in_dangerous_zone",
+    "is_dev_or_runtime_seg",
 ]
 
 DISK_FEATURE_NAMES = [
@@ -832,6 +920,9 @@ DISK_FEATURE_NAMES = [
     "disk_has_better_sibling",
     "correlation_hits",
     "disk_has_save_subdir",
+    "disk_top_files_zero",
+    "disk_peek_signal",
+    "disk_dev_code_ratio",
 ]
 
 FULL_FEATURE_NAMES = ["p_route"] + ROUTE_FEATURE_NAMES[1:] + DISK_FEATURE_NAMES
@@ -847,6 +938,7 @@ def extract_route_tabular_features(
     source_kind: float = float("nan"),
     num_candidates: float = float("nan"),
     candidate_rank: float = float("nan"),
+    in_dangerous_zone: float = float("nan"),
 ) -> List[float]:
     segs = cp.segments
     raw_segs = cp.raw_segments
@@ -877,6 +969,8 @@ def extract_route_tabular_features(
     emu = 1.0 if is_emulator_root_canon(cp) else 0.0
     danger = 1.0 if is_dangerous_root_canon(cp) else 0.0
     nongame = 1.0 if is_nongame_app_dir(cp) else 0.0
+    danger_zone = effective_dangerous_zone(cp, in_dangerous_zone)
+    dev_rt = 1.0 if is_dev_or_runtime_path(cp) else 0.0
 
     overlap = slug_path_overlap(slug, segs, cp.root_kind)
     s_len = float(len(slug)) if slug else float("nan")
@@ -913,4 +1007,6 @@ def extract_route_tabular_features(
         float(num_candidates),
         float(candidate_rank),
         nongame,
+        danger_zone,
+        dev_rt,
     ]

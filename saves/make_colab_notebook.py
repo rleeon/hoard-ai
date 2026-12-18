@@ -46,7 +46,7 @@ def main() -> None:
         ),
         md(
             "## 1. Upload dataset bundle (`hoard_colab_bundle.zip`)\n"
-            "Upload the bundle containing `python/features.py`, `python/train_and_export.py`, "
+            "Upload the bundle containing `saves/features.py`, `saves/train_and_export.py`, "
             "`data/route_dataset.parquet`, and `data/disk_dataset.parquet`."
         ),
         code(
@@ -68,7 +68,7 @@ def main() -> None:
             "EXTRA_JSONL = Path('/content/windows_features.jsonl')\n"
             "DISK_PQ = Path('/content/hoard_ai/data/disk_dataset.parquet')\n\n"
             "import sys\n"
-            "sys.path.insert(0, '/content/hoard_ai/python')\n"
+            "sys.path.insert(0, '/content/hoard_ai/saves')\n"
             "from features import DISK_FEATURE_NAMES\n\n"
             "if EXTRA_JSONL.exists():\n"
             "    df_disk = pd.read_parquet(DISK_PQ)\n"
@@ -108,7 +108,7 @@ def main() -> None:
         md("## 3. Train, calibrate, and export `hoard_triage.bin`"),
         code(
             "import sys\n"
-            "sys.path.insert(0, '/content/hoard_ai/python')\n"
+            "sys.path.insert(0, '/content/hoard_ai/saves')\n"
             "import train_and_export as te\n\n"
             "te.DATA_DIR = Path('/content/hoard_ai/data')\n"
             "te.MODEL_DIR = Path('/content/hoard_ai/models')\n"

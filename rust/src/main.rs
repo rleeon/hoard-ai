@@ -1,7 +1,17 @@
 //! Standalone CLI for evaluating Hoard's save-path triage model on Linux, Windows, and macOS.
 
+mod cloud_match;
+mod collect;
+mod compress_cli;
+mod compress_features;
+mod compress_memory;
+mod compress_model;
+mod core;
+mod explore;
 mod features;
 mod model;
+#[cfg(feature = "space-lab")]
+mod space_lab;
 
 use std::collections::HashMap;
 use std::env;
@@ -86,6 +96,8 @@ struct ParityFixture {
     expected_p_text: f32,
     expected_p_route: f32,
     expected_p_full: f32,
+    #[serde(default)]
+    expected_p_descend: Option<f32>,
 }
 
 #[derive(Debug, Serialize)]
@@ -145,11 +157,12 @@ fn default_detection_paths() -> Vec<PathBuf> {
             out.push(PathBuf::from(&local).join("hoard").join("detection.json"));
         }
     } else if cfg!(target_os = "macos") {
+        // `ProjectDirs::from("dev", "hoard", "hoard")` names the folder after the
+        // whole bundle id on macOS, unlike Linux where it is just `hoard`.
         if let Ok(home) = env::var("HOME") {
-            out.push(
-                PathBuf::from(&home)
-                    .join("Library/Application Support/hoard/detection.json"),
-            );
+            let support = PathBuf::from(&home).join("Library/Application Support");
+            out.push(support.join("dev.hoard.hoard/detection.json"));
+            out.push(support.join("hoard/detection.json"));
         }
     } else {
         if let Ok(xdg) = env::var("XDG_DATA_HOME") {
@@ -224,12 +237,19 @@ fn print_usage() {
     eprintln!(
         "hoard-triage: pure-Rust save-path triage CLI\n\n\
          USAGE:\n\
+           hoard-triage collect [--catalog path] [--out dir] [--no-open]\n\
+           hoard-triage explore [--detection path] [--catalog path] [--no-catalog] [--sandbox dir] [--os win|linux|mac] [--json] [--all] [--model path]\n\
+           hoard-triage cloud-match --cloud <cloud_saves.json> [--existing-links <links.json>] [--catalog path] [--sandbox dir] [--os win|linux|mac] [--json] [--model path]\n\
            hoard-triage from-detection [detection.json] [--corr correlation.json] [--model path]\n\
            hoard-triage scan <dir> [--depth N] [--model path]\n\
            hoard-triage eval <path> [--slug SLUG] [--confidence low|medium|high] [--catalog-exact] [--no-disk] [--os win|linux|mac] [--model path]\n\
            hoard-triage dump-features <out.jsonl> [--from-detection path] [--scan-dir dir] [--model path]\n\
            hoard-triage parity <parity_fixtures.json> [--model path]\n\
-           hoard-triage bench [--model path]\n"
+           hoard-triage bench [--model path]\n\
+           hoard-triage compress-parity [models/compress_parity_fixtures.json] [--compress-model path]\n\
+           hoard-triage compress-bench [--compress-model path]\n\
+           hoard-triage compress-test [<dir> | --detection path] [--cycles N] [--include-zips] [--compress-model path]\n\
+           hoard-triage space-lab [<dir> | --detection path] [--max-files N] [--max-mb N]\n"
     );
 }
 
@@ -322,6 +342,7 @@ fn cmd_from_detection(args: &[String], model: &TriageModel) -> Result<(), String
                 source_kind: source_to_f32(&g.source),
                 num_candidates: n_cand as f32,
                 candidate_rank: idx as f32,
+                in_dangerous_zone: f32::NAN,
             };
             let cp = canonicalize_path(&p.to_string_lossy());
             let hits = lookup_corr(&corr, p);
@@ -600,6 +621,14 @@ fn cmd_eval(args: &[String], model: &TriageModel) -> Result<(), String> {
     } else {
         println!("p_full:     n/a (route-only mode)");
     }
+    if let Some(pd) = out.p_descend {
+        println!(
+            "p_descend:  {:.4} (descend>={:.3}) | Explorer: {}",
+            pd,
+            model.descend_tau,
+            out.explorer_action.as_str()
+        );
+    }
     if let Some(g) = out.used_hard_guard {
         println!("Hard guard: {g}");
     }
@@ -662,6 +691,7 @@ fn cmd_dump_features(args: &[String], model: &TriageModel) -> Result<(), String>
                     source_kind: source_to_f32(&g.source),
                     num_candidates: g.found_paths.len() as f32,
                     candidate_rank: idx as f32,
+                    in_dangerous_zone: f32::NAN,
                 };
                 let cp = canonicalize_path(&p.to_string_lossy());
                 let out = model.triage(&cp, &ctx, Some(&disk));
@@ -739,6 +769,7 @@ fn cmd_parity(args: &[String], model: &TriageModel) -> Result<(), String> {
     let mut max_dt = 0.0f32;
     let mut max_dr = 0.0f32;
     let mut max_df = 0.0f32;
+    let mut max_dd = 0.0f32;
 
     for (i, fx) in fixtures.iter().enumerate() {
         let cp = canonicalize_path(&fx.path);
@@ -750,6 +781,7 @@ fn cmd_parity(args: &[String], model: &TriageModel) -> Result<(), String> {
             source_kind: f32::NAN,
             num_candidates: f32::NAN,
             candidate_rank: f32::NAN,
+            in_dangerous_zone: f32::NAN,
         };
         let mut disk = [f32::NAN; DISK_FEATURE_COUNT];
         for (j, v) in fx.disk.iter().take(DISK_FEATURE_COUNT).enumerate() {
@@ -757,30 +789,34 @@ fn cmd_parity(args: &[String], model: &TriageModel) -> Result<(), String> {
                 disk[j] = *val;
             }
         }
-        let (pt, pr, pf) = model.evaluate_raw_vectors(&cp, &ctx, Some(&disk));
+        let (pt, pr, pf, pd) = model.evaluate_raw_vectors(&cp, &ctx, Some(&disk));
         let pf = pf.unwrap();
+        let pd = pd.unwrap();
         let dt = (pt - fx.expected_p_text).abs();
         let dr = (pr - fx.expected_p_route).abs();
         let df = (pf - fx.expected_p_full).abs();
+        let dd = fx.expected_p_descend.map(|e| (pd - e).abs()).unwrap_or(0.0);
         max_dt = max_dt.max(dt);
         max_dr = max_dr.max(dr);
         max_df = max_df.max(df);
-        if dt > 1e-3 || dr > 1e-3 || df > 1e-3 {
+        max_dd = max_dd.max(dd);
+        if dt > 1e-3 || dr > 1e-3 || df > 1e-3 || dd > 1e-3 {
             eprintln!(
-                "MISMATCH #{i} {}: text=({pt:.5} vs {:.5}), route=({pr:.5} vs {:.5}), full=({pf:.5} vs {:.5})",
-                fx.path, fx.expected_p_text, fx.expected_p_route, fx.expected_p_full
+                "MISMATCH #{i} {}: text=({pt:.5} vs {:.5}), route=({pr:.5} vs {:.5}), full=({pf:.5} vs {:.5}), desc=({pd:.5} vs {:?})",
+                fx.path, fx.expected_p_text, fx.expected_p_route, fx.expected_p_full, fx.expected_p_descend
             );
         }
     }
 
     println!(
-        "Parity checked across {} fixtures: max|diff| p_text={:.2e}, p_route={:.2e}, p_full={:.2e}",
+        "Parity checked across {} fixtures: max|diff| p_text={:.2e}, p_route={:.2e}, p_full={:.2e}, p_descend={:.2e}",
         fixtures.len(),
         max_dt,
         max_dr,
-        max_df
+        max_df,
+        max_dd
     );
-    if max_dt > 1e-3 || max_dr > 1e-3 || max_df > 1e-3 {
+    if max_dt > 1e-3 || max_dr > 1e-3 || max_df > 1e-3 || max_dd > 1e-3 {
         return Err("parity check exceeded 1e-3 tolerance".into());
     }
     println!("PARITY OK");
@@ -813,6 +849,13 @@ fn cmd_bench(model: &TriageModel) -> Result<(), String> {
         model.full_tau_reject,
         model.full_tau_track,
     );
+    println!(
+        "Model 3 (Descend):  {} trees, {} nodes ({:.2} KB) | tau={:.3}",
+        model.descend_ensemble.tree_offsets.len(),
+        model.descend_ensemble.nodes.len(),
+        model.descend_ensemble.memory_bytes() as f64 / 1024.0,
+        model.descend_tau,
+    );
 
     let samples = [
         ("C:\\Users\\Alice\\AppData\\Local\\MortalShell2\\Saved\\SaveGames", "mortalshell2"),
@@ -821,7 +864,10 @@ fn cmd_bench(model: &TriageModel) -> Result<(), String> {
         ("C:\\Users\\Alice\\Saved Games\\CD Projekt Red\\Cyberpunk 2077", "cyberpunk-2077"),
         ("/home/alice/.local/share/openttd/save", "openttd"),
     ];
-    let dummy_disk = [1.0, 0.0, 2.3, 0.7, 13.5, 11.2, 0.8, 1.0, 0.0, 0.0, 0.0, 0.0, 1.2, 0.0, 0.0, 0.0, 0.0];
+    let dummy_disk = [
+        1.0, 0.0, 2.3, 0.7, 13.5, 11.2, 0.8, 1.0, 0.0, 0.0,
+        0.0, 0.0, 1.2, 0.0, 0.0, 0.0, 0.0, 0.0, f32::NAN, 0.0,
+    ];
     let n_iters = 5_000usize;
     let t0 = Instant::now();
     let mut acc = 0.0f64;
@@ -831,8 +877,8 @@ fn cmd_bench(model: &TriageModel) -> Result<(), String> {
         let mut ctx = CatalogContext::empty(OS_WINDOWS);
         ctx.slug = Some(slug.to_string());
         ctx.catalog_confidence = 0.5;
-        let (_, _, pf) = model.evaluate_raw_vectors(&cp, &ctx, Some(&dummy_disk));
-        acc += pf.unwrap_or(0.0) as f64;
+        let (_, _, pf, pd) = model.evaluate_raw_vectors(&cp, &ctx, Some(&dummy_disk));
+        acc += pf.unwrap_or(0.0) as f64 + pd.unwrap_or(0.0) as f64;
     }
     let dt = t0.elapsed();
     let us_per_eval = dt.as_secs_f64() * 1e6 / n_iters as f64;
@@ -855,6 +901,41 @@ fn main() {
         .windows(2)
         .find(|w| w[0] == "--model")
         .map(|w| w[1].as_str());
+    let sub = args[0].as_str();
+    let rest = &args[1..];
+    if matches!(sub, "compress-parity" | "compress-bench" | "compress-test" | "space-lab") {
+        if sub == "space-lab" {
+            if let Err(e) = compress_cli::cmd_space_lab(rest, default_detection_paths()) {
+                eprintln!("error: {e}");
+                std::process::exit(1);
+            }
+            return;
+        }
+        let cmp_override = args
+            .windows(2)
+            .find(|w| w[0] == "--compress-model")
+            .map(|w| w[1].as_str());
+        let cmp_model = match compress_cli::load_compress_model(cmp_override) {
+            Ok(m) => m,
+            Err(e) => {
+                eprintln!("error loading compress model: {e}");
+                std::process::exit(1);
+            }
+        };
+        let res = match sub {
+            "compress-parity" => compress_cli::cmd_compress_parity(rest, &cmp_model),
+            "compress-bench" => compress_cli::cmd_compress_bench(&cmp_model),
+            "compress-test" => {
+                compress_cli::cmd_compress_test(rest, &cmp_model, default_detection_paths())
+            }
+            _ => unreachable!(),
+        };
+        if let Err(e) = res {
+            eprintln!("error: {e}");
+            std::process::exit(1);
+        }
+        return;
+    }
     let model = match load_model(model_override) {
         Ok(m) => m,
         Err(e) => {
@@ -862,9 +943,10 @@ fn main() {
             std::process::exit(1);
         }
     };
-    let sub = args[0].as_str();
-    let rest = &args[1..];
     let res = match sub {
+        "explore" => explore::cmd_explore(rest, &model, default_detection_paths(), load_tracked_contexts),
+        "collect" => collect::cmd_collect(rest),
+        "cloud-match" => cloud_match::cmd_cloud_match(rest, &model),
         "from-detection" => cmd_from_detection(rest, &model),
         "scan" => cmd_scan(rest, &model),
         "eval" => cmd_eval(rest, &model),
