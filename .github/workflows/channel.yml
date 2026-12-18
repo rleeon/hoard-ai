@@ -1,0 +1,107 @@
+name: AI channel
+
+# Edits channel/channel.json, signs it and commits both files. Hoard reads them on its
+# own clock: no Hoard release and no model release for any of this.
+
+on:
+  workflow_dispatch:
+    inputs:
+      every:
+        description: "Minutes between checks (15-10080); blank keeps it"
+        required: false
+        default: ""
+      saves_mode:
+        description: "Saves model mode"
+        required: false
+        type: choice
+        options: ["", "off", "judge", "detector"]
+        default: ""
+      percent:
+        description: "Share of machines in detector mode (0-100, or all); blank keeps it"
+        required: false
+        default: ""
+      process:
+        description: "Process model"
+        required: false
+        type: choice
+        options: ["", "on", "off"]
+        default: ""
+      compress:
+        description: "Compression model"
+        required: false
+        type: choice
+        options: ["", "on", "off"]
+        default: ""
+      models_tag:
+        description: "Pin the models of this release (its channel-models.json); blank keeps them"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-channel
+  cancel-in-progress: false
+
+jobs:
+  channel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the release's model entries
+        if: ${{ inputs.models_tag != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "${{ inputs.models_tag }}" -p channel-models.json -D /tmp/models
+
+      - name: Edit the channel
+        env:
+          EVERY: ${{ inputs.every }}
+          MODE: ${{ inputs.saves_mode }}
+          PERCENT: ${{ inputs.percent }}
+          PROCESS: ${{ inputs.process }}
+          COMPRESS: ${{ inputs.compress }}
+          MODELS_TAG: ${{ inputs.models_tag }}
+        run: |
+          args=()
+          [ -n "$EVERY" ] && args+=(--every "$EVERY")
+          [ -n "$MODE" ] && args+=(--saves-mode "$MODE")
+          [ -n "$PERCENT" ] && args+=(--percent "$PERCENT")
+          [ -n "$PROCESS" ] && args+=(--process "$PROCESS")
+          [ -n "$COMPRESS" ] && args+=(--compress "$COMPRESS")
+          [ -n "$MODELS_TAG" ] && args+=(--models /tmp/models/channel-models.json)
+          python3 -I scripts/channel.py set channel/channel.json "${args[@]}"
+
+      - name: Sign
+        env:
+          MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
+          MINISIGN_PASSWORD: ${{ secrets.MINISIGN_PASSWORD }}
+        run: |
+          if [ -z "$MINISIGN_SECRET_KEY" ]; then
+            echo "MINISIGN_SECRET_KEY is not set: an unsigned channel is refused by every Hoard" >&2
+            exit 1
+          fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq minisign
+          umask 077
+          printf '%s\n' "$MINISIGN_SECRET_KEY" > /tmp/minisign.key
+          if [ -n "$MINISIGN_PASSWORD" ]; then
+            printf '%s\n' "$MINISIGN_PASSWORD" | minisign -S -s /tmp/minisign.key -m channel/channel.json -x channel/channel.json.minisig
+          else
+            minisign -S -s /tmp/minisign.key -m channel/channel.json -x channel/channel.json.minisig
+          fi
+          rm -f /tmp/minisign.key
+
+      - name: Commit
+        run: |
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor }}@users.noreply.github.com"
+          git add channel/channel.json channel/channel.json.minisig
+          if git diff --cached --quiet; then
+            echo "channel unchanged"
+            exit 0
+          fi
+          git commit -m "update ai channel"
+          git push

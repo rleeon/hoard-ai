@@ -17,6 +17,9 @@ permissions:
 jobs:
   verify-and-release:
     runs-on: ubuntu-latest
+    # A step's `if` cannot read `secrets`, so whether there is a key goes through env.
+    env:
+      HAS_MINISIGN_KEY: ${{ secrets.MINISIGN_SECRET_KEY != '' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -38,8 +41,17 @@ jobs:
           sha256sum hoard_triage.bin > hoard_triage.bin.sha256
           cat hoard_triage.bin.sha256
 
+      - name: Name the three models for the channel
+        env:
+          TAG: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || inputs.tag || 'untagged' }}
+        run: |
+          python3 -I scripts/channel.py models "$TAG" models/channel \
+            models/hoard_triage.bin models/hoard_proc.bin models/hoard_compress.bin \
+            > models/channel/channel-models.json
+          cat models/channel/channel-models.json
+
       - name: Sign model with minisign (when configured)
-        if: ${{ secrets.MINISIGN_SECRET_KEY != '' }}
+        if: ${{ env.HAS_MINISIGN_KEY == 'true' }}
         env:
           MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
           MINISIGN_PASSWORD: ${{ secrets.MINISIGN_PASSWORD }}
@@ -84,6 +96,9 @@ jobs:
           if [ -f models/hoard_triage.bin.minisig ]; then
             assets+=(models/hoard_triage.bin.minisig)
           fi
+          # What the AI channel pins: one file per model, named by kind, schema and
+          # build, and the entries with their sha256 for the channel workflow.
+          assets+=(models/channel/*.bin models/channel/channel-models.json)
 
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" --clobber "${assets[@]}"
