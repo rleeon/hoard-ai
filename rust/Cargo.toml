@@ -4,9 +4,27 @@ version = "0.1.0"
 edition = "2021"
 description = "Pure-Rust save-path triage evaluator and CLI for Hoard"
 
+[features]
+default = []
+bench-zstd = ["dep:zstd"]
+space-lab = [
+    "bench-zstd",
+    "dep:zthaw-preflate",
+    "dep:flate2",
+    "dep:libz-sys",
+    "dep:sha2",
+    "dep:lepton_jpeg",
+]
+
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+zstd = { version = "0.13", optional = true }
+zthaw-preflate = { version = "0.7.6", optional = true }
+flate2 = { version = "1.1", default-features = false, features = ["zlib"], optional = true }
+libz-sys = { version = "=1.1.33", default-features = false, features = ["static"], optional = true }
+sha2 = { version = "0.11", optional = true }
+lepton_jpeg = { version = "=0.5.8", optional = true }
 
 [profile.release]
 opt-level = 3
