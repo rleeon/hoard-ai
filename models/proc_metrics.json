@@ -1,0 +1,64 @@
+{
+  "binary_bytes": 32624,
+  "binary_kb": 31.86,
+  "num_trees": 55,
+  "num_nodes": 2013,
+  "roundtrip_max_diff": 5.615992004770476e-09,
+  "py_latency_us": 144.2,
+  "layer_a_test_roc_auc": 0.97841,
+  "test_n": 3267,
+  "test_roc_auc": 0.99978,
+  "test_pr_auc": 0.99973,
+  "test_brier": 0.00484,
+  "tau_non_game": 0.18,
+  "tau_game": 0.88,
+  "game_precision": 99.93,
+  "game_fp": 1,
+  "game_tp": 1407,
+  "non_game_precision": 99.78,
+  "non_game_fn": 4,
+  "non_game_tn": 1808,
+  "uncertain_pct": 1.44,
+  "top_features": [
+    [
+      "p_text",
+      150336.8
+    ],
+    [
+      "name_has_helper_token",
+      24596.7
+    ],
+    [
+      "path_zone",
+      22305.0
+    ],
+    [
+      "mem_log",
+      17258.4
+    ],
+    [
+      "dir_has_game_sdk",
+      16419.4
+    ],
+    [
+      "dir_has_game_archives",
+      10136.8
+    ],
+    [
+      "log_exe_size",
+      9444.5
+    ],
+    [
+      "cpu_log",
+      7776.1
+    ],
+    [
+      "in_ludusavi_launch",
+      4897.1
+    ],
+    [
+      "parent_is_game_launcher",
+      3210.5
+    ]
+  ]
+}
