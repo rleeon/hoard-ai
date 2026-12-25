@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "saves": {
+    "mode": "judge",
+    "models": []
+  },
+  "process": {
+    "enabled": true,
+    "models": []
+  },
+  "compress": {
+    "enabled": true,
+    "models": []
+  },
+  "check_every_minutes": 60
+}
