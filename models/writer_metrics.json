@@ -1,0 +1,31 @@
+{
+ "build_id": 202612231,
+ "pairs": 23797,
+ "tau_fits": 0.21,
+ "tau_foreign": 0.08852737208700738,
+ "test_accepts_at_fits": {
+  "own": 91.94,
+  "other": 0.19,
+  "saga": 8.4
+ },
+ "test_accepts_at_foreign": {
+  "own": 93.93,
+  "other": 2.94,
+  "saga": 14.35
+ },
+ "gain": {
+  "dice": 13710.0,
+  "lcs_rel": 61062.0,
+  "lcs_len": 2407.0,
+  "cover_dir": 2630.0,
+  "cover_prog": 45082.0,
+  "acronym": 932.0,
+  "numbers": 2120.0,
+  "rel_exe": 710.0,
+  "rel_folder": 1205.0,
+  "rel_title": 1375.0,
+  "agree": 5009.0,
+  "n_segs": 1256.0
+ },
+ "bytes": 63396
+}
