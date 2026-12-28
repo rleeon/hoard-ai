@@ -32,6 +32,13 @@ jobs:
         with:
           workspaces: rust
 
+      # The bridge tests import the training helpers. `verify.sh` picks this venv up.
+      - name: Install Python packages
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet --only-binary :all: \
+            numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0 lightgbm==4.7.0
+
       - name: Verify prebuilt model
         run: ./scripts/verify.sh
 
@@ -45,6 +52,7 @@ jobs:
         env:
           TAG: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || inputs.tag || 'untagged' }}
         run: |
+          mkdir -p models/channel
           python3 -I scripts/channel.py models "$TAG" models/channel \
             models/hoard_triage.bin models/hoard_proc.bin models/hoard_compress.bin \
             > models/channel/channel-models.json
