@@ -2,15 +2,39 @@
   "format": 1,
   "saves": {
     "mode": "judge",
-    "models": []
+    "models": [
+      {
+        "schema": 4,
+        "build": 202612291,
+        "tag": "v202612291",
+        "file": "saves-s4-b202612291.bin",
+        "sha256": "e6e3337d7c751d51d5a164ab42ed60c95f54b38a109de7d3f8afa07347b6d179"
+      }
+    ]
   },
   "process": {
     "enabled": true,
-    "models": []
+    "models": [
+      {
+        "schema": 1,
+        "build": 202612172,
+        "tag": "v202612291",
+        "file": "process-s1-b202612172.bin",
+        "sha256": "139a5ae5e673a073b871679fb9d288706e0b8791936650a878c64109837945c5"
+      }
+    ]
   },
   "compress": {
     "enabled": true,
-    "models": []
+    "models": [
+      {
+        "schema": 3,
+        "build": 202612162,
+        "tag": "v202612291",
+        "file": "compress-s3-b202612162.bin",
+        "sha256": "f16b7906d4578e48f57f7acf6289c15a6f1649ebc25a7e3c5da9f39e21d753f8"
+      }
+    ]
   },
   "check_every_minutes": 60
 }
