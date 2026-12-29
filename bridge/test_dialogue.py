@@ -151,10 +151,19 @@ def main() -> int:
         )
         j_dec = proc_model.classify(java_proc)
         hj = mem.on_write_observed(mc_res, java_proc.proc_name, java_proc.exe_path or "", j_dec)
+        # Asking about the right folder is as good as taking it. Until the person answers
+        # nothing may be confirmed, and their yes has to end on that same folder.
+        mc_asked = mc_res.decision == "REVIEW"
+        mc_held = not mc_asked or (hj.link_status == "anti_loop_hold" and mc_res.path not in mem.links)
+        if mc_asked:
+            mem.set_save_user_override(mc_res.path, "TRACK")
+            hj = mem.on_write_observed(mc_res, java_proc.proc_name, java_proc.exe_path or "", j_dec)
+        java_entry = mem.procs.get(java_proc.exe_path or "")
+        mc_right = java_entry is not None and java_entry.confirmed_by_save_dir == str(mc_saves)
         check(
             "4_track_save_confirms_uncertain_java",
-            mc_res.decision == "TRACK" and j_dec.decision == "UNCERTAIN" and hj.effective_proc_decision == "GAME" and hj.proc_confirmed,
-            f"v4={mc_res.decision}(p={mc_res.p_full}) + java={j_dec.decision}(guard={j_dec.hard_guard}) -> confirmed={hj.proc_confirmed}",
+            mc_res.decision in ("TRACK", "REVIEW") and mc_held and mc_right and j_dec.decision == "UNCERTAIN" and hj.effective_proc_decision == "GAME" and hj.proc_confirmed,
+            f"v4={mc_res.decision}(p={mc_res.p_full}, asked={mc_asked}) + java={j_dec.decision}(guard={j_dec.hard_guard}) -> confirmed={hj.proc_confirmed}, right_folder={mc_right}",
         )
 
         # ---- 5. Saves AI (TRACK) confirms UNCERTAIN or GAME DDLC.exe (unlisted/no-catalog case)
