@@ -27,10 +27,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9611827077559695,
-    "expected_p_route": 0.9059960551306724,
-    "expected_p_full": 0.31832680834182253,
-    "expected_p_descend": 8.525162789835967e-08
+    "expected_p_text": 0.9213854858462314,
+    "expected_p_route": 0.4910542347889669,
+    "expected_p_full": 0.4522494277101982,
+    "expected_p_descend": 1.3606634731657231e-12
   },
   {
     "path": "<documents>/paradox interactive/age of wonders planetfall/saves",
@@ -60,10 +60,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9225648572007654,
-    "expected_p_route": 0.9751432126354601,
-    "expected_p_full": 0.996186902880719,
-    "expected_p_descend": 2.9911111835353443e-13
+    "expected_p_text": 0.8526232238205353,
+    "expected_p_route": 0.9107478590050774,
+    "expected_p_full": 0.9985622684289645,
+    "expected_p_descend": 5.045505397354358e-13
   },
   {
     "path": "<documents>/remedy/americannightmare",
@@ -93,10 +93,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.6307246525356797,
-    "expected_p_route": 0.7973418824872274,
-    "expected_p_full": 0.9973047716190738,
-    "expected_p_descend": 5.4534234160496207e-17
+    "expected_p_text": 0.6680417602732501,
+    "expected_p_route": 0.7406608746997972,
+    "expected_p_full": 0.9982688354689543,
+    "expected_p_descend": 1.1244835537844768e-18
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -126,10 +126,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6922538490793778,
-    "expected_p_route": 0.4894447417583814,
-    "expected_p_full": 0.9907493314472239,
-    "expected_p_descend": 4.234599756314535e-13
+    "expected_p_text": 0.17809854188014645,
+    "expected_p_route": 0.38721870863404406,
+    "expected_p_full": 0.9951441576839538,
+    "expected_p_descend": 2.672261828373007e-14
   },
   {
     "path": "<home>/.frictionalgames/amnesia/pig",
@@ -159,10 +159,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8911623935311348,
-    "expected_p_route": 0.3467134395168768,
-    "expected_p_full": 0.9908622972717432,
-    "expected_p_descend": 7.45719716318826e-12
+    "expected_p_text": 0.7153448231360771,
+    "expected_p_route": 0.10581285676471297,
+    "expected_p_full": 0.9745704023362192,
+    "expected_p_descend": 2.735894560083041e-13
   },
   {
     "path": "<localappdata>/asgardsfall/save files",
@@ -192,10 +192,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9038116977266702,
-    "expected_p_route": 0.9718672333822553,
-    "expected_p_full": 0.9978100911279019,
-    "expected_p_descend": 1.1281076452247013e-17
+    "expected_p_text": 0.8704153828679427,
+    "expected_p_route": 0.9186494155712767,
+    "expected_p_full": 0.9977897609108657,
+    "expected_p_descend": 1.005131316299887e-18
   },
   {
     "path": "<localappdata>/ubisoft/assassin's creed black flag resynced/save",
@@ -225,10 +225,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9028485587680692,
-    "expected_p_route": 0.9687412431148247,
-    "expected_p_full": 0.6300363383213632,
-    "expected_p_descend": 2.2564728107956506e-14
+    "expected_p_text": 0.9367351965546068,
+    "expected_p_route": 0.9193113399475361,
+    "expected_p_full": 0.8228288489513584,
+    "expected_p_descend": 2.8231861860561255e-14
   },
   {
     "path": "<localappdata>/astlibra/save",
@@ -258,10 +258,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7586274923756681,
-    "expected_p_route": 0.8994338132984735,
-    "expected_p_full": 0.997991277374031,
-    "expected_p_descend": 3.154596367272208e-15
+    "expected_p_text": 0.7606762385050004,
+    "expected_p_route": 0.8949350238984073,
+    "expected_p_full": 0.9987052618375346,
+    "expected_p_descend": 1.3231265134388549e-17
   },
   {
     "path": "<localappdata>/astro/saved/savegames",
@@ -291,10 +291,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9573403964359489,
-    "expected_p_route": 0.94391928077092,
-    "expected_p_full": 0.9956318289023905,
-    "expected_p_descend": 1.4887451982509402e-09
+    "expected_p_text": 0.940222481745946,
+    "expected_p_route": 0.8423945169675688,
+    "expected_p_full": 0.9967229770810887,
+    "expected_p_descend": 2.7559788360454494e-15
   },
   {
     "path": "<locallow>/atomteam/atom",
@@ -324,10 +324,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7951930979448033,
-    "expected_p_route": 0.8632897239689489,
-    "expected_p_full": 0.994839813480772,
-    "expected_p_descend": 7.2932514278683145e-16
+    "expected_p_text": 0.8609566713620423,
+    "expected_p_route": 0.7595577633178618,
+    "expected_p_full": 0.9960976388446451,
+    "expected_p_descend": 5.774021922406314e-15
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -357,10 +357,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6922538490793778,
-    "expected_p_route": 0.4547949966385436,
-    "expected_p_full": 0.9839619077372647,
-    "expected_p_descend": 4.9007127762727316e-11
+    "expected_p_text": 0.17809854188014645,
+    "expected_p_route": 0.3553136380993729,
+    "expected_p_full": 0.9922510140077758,
+    "expected_p_descend": 1.0639702430624156e-11
   },
   {
     "path": "<savedgames>/beyond good & evil - 20th anniversary edition",
@@ -390,10 +390,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8770273451660483,
-    "expected_p_route": 0.9053552034595803,
-    "expected_p_full": 0.975400739137314,
-    "expected_p_descend": 0.002525898246785498
+    "expected_p_text": 0.7097980518078922,
+    "expected_p_route": 0.7283671188023993,
+    "expected_p_full": 0.9423524957152913,
+    "expected_p_descend": 0.007235111471272723
   },
   {
     "path": "<localappdata>/bloodstainedrotn/saved/savegames",
@@ -423,10 +423,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.9011194048699235,
-    "expected_p_route": 0.939728151354176,
-    "expected_p_full": 0.9931643888856933,
-    "expected_p_descend": 8.456029292814685e-10
+    "expected_p_text": 0.912660228911501,
+    "expected_p_route": 0.8252665507599145,
+    "expected_p_full": 0.9842301562183849,
+    "expected_p_descend": 3.973501715462205e-11
   },
   {
     "path": "<appdata>/blue-revolver-double-action",
@@ -456,10 +456,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.413265026599871,
-    "expected_p_route": 0.687847018379531,
-    "expected_p_full": 0.9969460477428491,
-    "expected_p_descend": 1.0530886880111165e-15
+    "expected_p_text": 0.619596478835181,
+    "expected_p_route": 0.7555916083885136,
+    "expected_p_full": 0.9977367667771381,
+    "expected_p_descend": 6.917776852387206e-15
   },
   {
     "path": "<locallow>/stress level zero/bonelab/saves",
@@ -489,10 +489,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9686414398086013,
-    "expected_p_route": 0.9732793271746789,
-    "expected_p_full": 0.9886929756971711,
-    "expected_p_descend": 6.236006277271501e-09
+    "expected_p_text": 0.9241522541361483,
+    "expected_p_route": 0.9085594663481815,
+    "expected_p_full": 0.997025940230698,
+    "expected_p_descend": 9.409470905034962e-12
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -522,10 +522,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6922538490793778,
-    "expected_p_route": 0.46069896414885686,
-    "expected_p_full": 0.9838552796002377,
-    "expected_p_descend": 8.266671114541885e-08
+    "expected_p_text": 0.17809854188014645,
+    "expected_p_route": 0.3174775837618252,
+    "expected_p_full": 0.9902885691416039,
+    "expected_p_descend": 4.169762048566295e-11
   },
   {
     "path": "<mygames>/bravely_default_ii/steam/<uid>/saved/savegames",
@@ -555,10 +555,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.972200334554341,
-    "expected_p_route": 0.9402169450085202,
-    "expected_p_full": 0.4288822108554936,
-    "expected_p_descend": 1.6305927458469342e-07
+    "expected_p_text": 0.9096195999790049,
+    "expected_p_route": 0.802449863153788,
+    "expected_p_full": 0.966552629269394,
+    "expected_p_descend": 4.2084049574161813e-10
   },
   {
     "path": "<home>/brawlhallareplays",
@@ -588,10 +588,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8014494356164706,
-    "expected_p_route": 0.7919703226940428,
-    "expected_p_full": 0.9828195259485176,
-    "expected_p_descend": 3.1320741900294984e-17
+    "expected_p_text": 0.7414480546236517,
+    "expected_p_route": 0.7207470927904202,
+    "expected_p_full": 0.9833571801001514,
+    "expected_p_descend": 2.7081301723324555e-19
   },
   {
     "path": "<localappdata>/brickadia/saved",
@@ -621,10 +621,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.20676465756991896,
-    "expected_p_route": 0.15002571486330346,
-    "expected_p_full": 0.6373527767575714,
-    "expected_p_descend": 1.9522213560555375e-14
+    "expected_p_text": 0.20035731413316366,
+    "expected_p_route": 0.2987393835072266,
+    "expected_p_full": 0.8532129841692412,
+    "expected_p_descend": 1.4898400035884715e-12
   },
   {
     "path": "<appdata>/brotato/<uid>",
@@ -654,10 +654,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9158149929900734,
-    "expected_p_route": 0.9382231762424504,
-    "expected_p_full": 0.9813691718555012,
-    "expected_p_descend": 4.386874915292074e-16
+    "expected_p_text": 0.7578236675569723,
+    "expected_p_route": 0.7631067313270056,
+    "expected_p_full": 0.97901875551785,
+    "expected_p_descend": 7.210342711883496e-17
   },
   {
     "path": "<xdgdata>/brotato/<uid>",
@@ -687,10 +687,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8380393422634006,
-    "expected_p_route": 0.5980279084376615,
-    "expected_p_full": 0.8383908290362045,
-    "expected_p_descend": 5.340142147385743e-19
+    "expected_p_text": 0.6474558719640332,
+    "expected_p_route": 0.12455355697890828,
+    "expected_p_full": 0.538992111986641,
+    "expected_p_descend": 3.508495617598281e-17
   },
   {
     "path": "<locallow>/wombat brawler/cast n chill/journals",
@@ -720,10 +720,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7598209100576222,
-    "expected_p_route": 0.8906302773494836,
-    "expected_p_full": 0.9882119356456209,
-    "expected_p_descend": 2.4444685504379877e-07
+    "expected_p_text": 0.5786618742942452,
+    "expected_p_route": 0.7572955713202085,
+    "expected_p_full": 0.9816160792442691,
+    "expected_p_descend": 1.1551869911668558e-08
   },
   {
     "path": "<xdgconfig>/unity3d/freehold games/cavesofqud/synced/saves",
@@ -753,10 +753,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9578082985740298,
-    "expected_p_route": 0.9719588671013809,
-    "expected_p_full": 0.9135114471144987,
-    "expected_p_descend": 2.0487323467975782e-16
+    "expected_p_text": 0.9380980065499013,
+    "expected_p_route": 0.9329725404179842,
+    "expected_p_full": 0.9898045252948331,
+    "expected_p_descend": 8.242979435274494e-15
   },
   {
     "path": "<macappsupport>/com.freeholdgames.cavesofqud/synced/saves",
@@ -786,10 +786,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.936219708229883,
-    "expected_p_route": 0.9752519518565174,
-    "expected_p_full": 0.8462130372298493,
-    "expected_p_descend": 3.488995453498492e-14
+    "expected_p_text": 0.9253191630535478,
+    "expected_p_route": 0.963262818726208,
+    "expected_p_full": 0.9888664665454143,
+    "expected_p_descend": 2.3895769608736596e-14
   },
   {
     "path": "<localappdata>/codevein2/saved/savegames",
@@ -819,10 +819,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8824432015683009,
-    "expected_p_route": 0.9296123945626662,
-    "expected_p_full": 0.9958723215337049,
-    "expected_p_descend": 7.937617854413777e-10
+    "expected_p_text": 0.8508378794446754,
+    "expected_p_route": 0.8227124747955346,
+    "expected_p_full": 0.994904090212162,
+    "expected_p_descend": 5.146924737517356e-11
   },
   {
     "path": "<savedgames>/cd projekt red/cyberpunk 2077",
@@ -852,10 +852,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9642184098741823,
-    "expected_p_route": 0.9369740798354236,
-    "expected_p_full": 0.8948174227409157,
-    "expected_p_descend": 3.678575512443791e-07
+    "expected_p_text": 0.9605865826528719,
+    "expected_p_route": 0.8261501846325073,
+    "expected_p_full": 0.953447875968476,
+    "expected_p_descend": 1.1601532532419544e-08
   },
   {
     "path": "<localappdata>/cygni/saved/savegames",
@@ -885,10 +885,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9066029826095813,
-    "expected_p_route": 0.9718672333822553,
-    "expected_p_full": 0.9979572384645009,
-    "expected_p_descend": 1.717553245491367e-18
+    "expected_p_text": 0.8835014700178127,
+    "expected_p_route": 0.9177234337043513,
+    "expected_p_full": 0.9969321156317652,
+    "expected_p_descend": 2.547203883069889e-19
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/win64_save",
@@ -918,10 +918,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9705407546185743,
-    "expected_p_route": 0.9024449334876573,
-    "expected_p_full": 0.9666560784355164,
-    "expected_p_descend": 3.6271897318864027e-14
+    "expected_p_text": 0.9747300637262388,
+    "expected_p_route": 0.8201542478131362,
+    "expected_p_full": 0.9736191204299816,
+    "expected_p_descend": 4.1700076930654223e-14
   },
   {
     "path": "<mygames>/distance/profiles",
@@ -951,10 +951,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5326535327881924,
-    "expected_p_route": 0.2562225155655874,
-    "expected_p_full": 0.9635370363488639,
-    "expected_p_descend": 1.3029780252964441e-12
+    "expected_p_text": 0.5840212287759238,
+    "expected_p_route": 0.37945374110541713,
+    "expected_p_full": 0.9735386144187561,
+    "expected_p_descend": 1.0875623783921501e-17
   },
   {
     "path": "<xdgconfig>/refract/distance/profiles",
@@ -984,10 +984,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.21719840570687843,
-    "expected_p_route": 0.27386387733662454,
-    "expected_p_full": 0.9943238527428759,
-    "expected_p_descend": 2.3730797008087393e-20
+    "expected_p_text": 0.46141093617360973,
+    "expected_p_route": 0.6340291936559409,
+    "expected_p_full": 0.9987739884062573,
+    "expected_p_descend": 9.181402363065797e-21
   },
   {
     "path": "<mygames>/dragon quest vii/steam/<uid>/release/saved/savegames",
@@ -1017,10 +1017,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.960538398991384,
-    "expected_p_route": 0.9745958363101104,
-    "expected_p_full": 0.9974213187832193,
-    "expected_p_descend": 2.3979607525899775e-11
+    "expected_p_text": 0.8844271756593944,
+    "expected_p_route": 0.9000440013443971,
+    "expected_p_full": 0.9982911771604241,
+    "expected_p_descend": 3.865805425164445e-13
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -1050,10 +1050,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9481386309894813,
-    "expected_p_full": 0.989646497300177,
-    "expected_p_descend": 3.669032150451735e-18
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8600669120928015,
+    "expected_p_full": 0.9807438783860017,
+    "expected_p_descend": 1.9927291448431883e-18
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -1083,10 +1083,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9365788903255408,
-    "expected_p_full": 0.9975671844507592,
-    "expected_p_descend": 9.20007082074681e-15
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8146847232429971,
+    "expected_p_full": 0.9948519915031936,
+    "expected_p_descend": 2.7274614192069255e-15
   },
   {
     "path": "<localappdata>/jackbox games/drawful 2",
@@ -1116,10 +1116,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.4387829884640741,
-    "expected_p_route": 0.6777725985075539,
-    "expected_p_full": 0.9809364293381063,
-    "expected_p_descend": 1.4265512073641127e-09
+    "expected_p_text": 0.4839570056132697,
+    "expected_p_route": 0.7064517993231644,
+    "expected_p_full": 0.9919185383789275,
+    "expected_p_descend": 6.466870646365904e-11
   },
   {
     "path": "<locallow>/cozy lives/dressmaker",
@@ -1149,10 +1149,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6574485336301221,
-    "expected_p_route": 0.886345205892006,
-    "expected_p_full": 0.9939290398758472,
-    "expected_p_descend": 2.758766666778076e-18
+    "expected_p_text": 0.5633484740626749,
+    "expected_p_route": 0.7377797130071785,
+    "expected_p_full": 0.9915130065924566,
+    "expected_p_descend": 3.249356665238359e-19
   },
   {
     "path": "<gamedir>/d4x/save",
@@ -1182,10 +1182,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9272107319208555,
-    "expected_p_route": 0.8480270623376747,
-    "expected_p_full": 0.9851270640737031,
-    "expected_p_descend": 1.925817034922073e-15
+    "expected_p_text": 0.887186772531378,
+    "expected_p_route": 0.757675053861631,
+    "expected_p_full": 0.9884250187408898,
+    "expected_p_descend": 3.591030490736921e-15
   },
   {
     "path": "<locallow>/wildfire/easternexorcist/saves",
@@ -1215,10 +1215,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9744669927457433,
-    "expected_p_route": 0.952291585049416,
-    "expected_p_full": 0.9839709873473703,
-    "expected_p_descend": 1.5197037318495283e-07
+    "expected_p_text": 0.9536018216630834,
+    "expected_p_route": 0.7879528768399084,
+    "expected_p_full": 0.9903085441767003,
+    "expected_p_descend": 2.981866566249868e-10
   },
   {
     "path": "<xdgconfig>/epic/rsg/saved/savegames",
@@ -1248,10 +1248,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.7264845988302053,
-    "expected_p_route": 0.5746233465458813,
-    "expected_p_full": 0.9740230313614857,
-    "expected_p_descend": 3.1455176815836495e-20
+    "expected_p_text": 0.7245669368083314,
+    "expected_p_route": 0.5868277083305223,
+    "expected_p_full": 0.9889014869565455,
+    "expected_p_descend": 1.2834115585207763e-19
   },
   {
     "path": "<savedgames>/farthest frontier/save",
@@ -1281,10 +1281,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9584440536457682,
-    "expected_p_route": 0.9744234102993967,
-    "expected_p_full": 0.9991818696961683,
-    "expected_p_descend": 1.1258080072269997e-19
+    "expected_p_text": 0.8365938432036515,
+    "expected_p_route": 0.9131428579435994,
+    "expected_p_full": 0.9989406638105517,
+    "expected_p_descend": 1.647011956514495e-19
   },
   {
     "path": "<mygames>/final fantasy vii remake/eos",
@@ -1314,10 +1314,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.40246242660368675,
-    "expected_p_route": 0.562693757332499,
-    "expected_p_full": 0.9930548604885061,
-    "expected_p_descend": 8.738715656158628e-17
+    "expected_p_text": 0.632362320018451,
+    "expected_p_route": 0.7237604548309154,
+    "expected_p_full": 0.9974216653533772,
+    "expected_p_descend": 3.1926276265927876e-18
   },
   {
     "path": "<mygames>/final fantasy xvi",
@@ -1347,10 +1347,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7098302617239282,
-    "expected_p_route": 0.1608330430769445,
-    "expected_p_full": 0.9743363427689626,
-    "expected_p_descend": 2.036903359798444e-08
+    "expected_p_text": 0.7447625763831193,
+    "expected_p_route": 0.07845927962912282,
+    "expected_p_full": 0.956229766237106,
+    "expected_p_descend": 1.661311461496392e-11
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/saves",
@@ -1380,10 +1380,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9827174399605241,
-    "expected_p_route": 0.9523120709618186,
-    "expected_p_full": 0.9544195234115856,
-    "expected_p_descend": 3.415741219875171e-14
+    "expected_p_text": 0.9257560923191999,
+    "expected_p_route": 0.8973367048439269,
+    "expected_p_full": 0.9836283049780469,
+    "expected_p_descend": 1.2133361046157664e-13
   },
   {
     "path": "<appdata>/11bitstudios/frostpunk/default/saves",
@@ -1413,10 +1413,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.9030481909273611,
-    "expected_p_route": 0.9718672333822553,
-    "expected_p_full": 0.9976541787431985,
-    "expected_p_descend": 3.901334250635721e-18
+    "expected_p_text": 0.874344946975987,
+    "expected_p_route": 0.9175497836729514,
+    "expected_p_full": 0.9989124101934611,
+    "expected_p_descend": 9.288519052366642e-19
   },
   {
     "path": "<locallow>/awesome games studio/fury unleashed",
@@ -1446,10 +1446,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.5834216245829332,
-    "expected_p_route": 0.8757116223034687,
-    "expected_p_full": 0.9985188209085011,
-    "expected_p_descend": 1.1831771333397114e-19
+    "expected_p_text": 0.42441485029666387,
+    "expected_p_route": 0.71393858505165,
+    "expected_p_full": 0.9992140736317471,
+    "expected_p_descend": 1.0253041228969714e-19
   },
   {
     "path": "<mygames>/hacknet/accounts",
@@ -1479,10 +1479,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.4536551896116316,
-    "expected_p_route": 0.15581595673746024,
-    "expected_p_full": 0.984406555803073,
-    "expected_p_descend": 1.5469882693647438e-20
+    "expected_p_text": 0.5254165381245869,
+    "expected_p_route": 0.24259139339705157,
+    "expected_p_full": 0.9910832926185968,
+    "expected_p_descend": 2.0260129904880978e-20
   },
   {
     "path": "<savedgames>/hades ii",
@@ -1512,10 +1512,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.774383897491845,
-    "expected_p_route": 0.7763531250930041,
-    "expected_p_full": 0.9910189291734153,
-    "expected_p_descend": 6.455710076647788e-17
+    "expected_p_text": 0.6966746967105816,
+    "expected_p_route": 0.6519015661825586,
+    "expected_p_full": 0.9942089745664651,
+    "expected_p_descend": 2.8567631155711086e-15
   },
   {
     "path": "<appdata>/sega/project diva mega39's/steam/<uid>",
@@ -1545,10 +1545,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9451875655071655,
-    "expected_p_route": 0.9538776436056849,
-    "expected_p_full": 0.9445509145788643,
-    "expected_p_descend": 6.384217361749376e-17
+    "expected_p_text": 0.7919448694910096,
+    "expected_p_route": 0.826282077282289,
+    "expected_p_full": 0.9637101424515617,
+    "expected_p_descend": 6.884013206337499e-16
   },
   {
     "path": "<savedgames>/heavyrain",
@@ -1578,10 +1578,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.827481645144748,
-    "expected_p_route": 0.8501451420441223,
-    "expected_p_full": 0.9975959335227585,
-    "expected_p_descend": 1.897902657897522e-10
+    "expected_p_text": 0.7944662100671284,
+    "expected_p_route": 0.6975391489778964,
+    "expected_p_full": 0.9980241282573276,
+    "expected_p_descend": 3.314835623795724e-12
   },
   {
     "path": "<savedgames>/hellmaiden",
@@ -1611,10 +1611,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.595193250831733,
-    "expected_p_route": 0.14759636226802803,
-    "expected_p_full": 0.9359795389808343,
-    "expected_p_descend": 4.897300148193042e-08
+    "expected_p_text": 0.42485139686116447,
+    "expected_p_route": 0.028004078070427915,
+    "expected_p_full": 0.7077353588200108,
+    "expected_p_descend": 3.885646948008147e-06
   },
   {
     "path": "<localappdata>/hellbound/saved/savegames",
@@ -1644,10 +1644,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9123660972043319,
-    "expected_p_route": 0.9753742316613451,
-    "expected_p_full": 0.9911709890009697,
-    "expected_p_descend": 0.6956495758374023
+    "expected_p_text": 0.8769764170095521,
+    "expected_p_route": 0.9186494155712767,
+    "expected_p_full": 0.9946582425023739,
+    "expected_p_descend": 0.0005143367557811241
   },
   {
     "path": "<gamedir>/heroes of hammerwatch 2/saves",
@@ -1677,10 +1677,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9768980420106664,
-    "expected_p_route": 0.975620202649652,
-    "expected_p_full": 0.9990570576379522,
-    "expected_p_descend": 1.4111313416964127e-17
+    "expected_p_text": 0.9194255939350373,
+    "expected_p_route": 0.9418547368482278,
+    "expected_p_full": 0.998673472659318,
+    "expected_p_descend": 4.1524992859932464e-18
   },
   {
     "path": "<localappdata>/heroesofhammerwatch2/save_backups",
@@ -1710,10 +1710,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.009900791029787722,
-    "expected_p_route": 0.01177665760425357,
-    "expected_p_full": 0.0011992867501794623,
-    "expected_p_descend": 1.1054126903879346e-15
+    "expected_p_text": 0.02535933861169664,
+    "expected_p_route": 0.02231663917020067,
+    "expected_p_full": 0.00288285344682557,
+    "expected_p_descend": 1.967006178472092e-15
   },
   {
     "path": "<locallow>/team cherry/hollow knight silksong",
@@ -1743,10 +1743,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9929229185654854,
-    "expected_p_route": 0.9059960551306724,
-    "expected_p_full": 0.9881226738651651,
-    "expected_p_descend": 8.61799652372e-13
+    "expected_p_text": 0.9649815139223819,
+    "expected_p_route": 0.524016416473016,
+    "expected_p_full": 0.9680988181760726,
+    "expected_p_descend": 1.588168971944411e-17
   },
   {
     "path": "<locallow>/weappy/hollywood animal/saves",
@@ -1776,10 +1776,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.966353919361219,
-    "expected_p_route": 0.9784165651667158,
-    "expected_p_full": 0.9848498378333989,
-    "expected_p_descend": 0.0029153952541568807
+    "expected_p_text": 0.9143051106292523,
+    "expected_p_route": 0.9147647392114566,
+    "expected_p_full": 0.9939692431874164,
+    "expected_p_descend": 0.00014705942957075693
   },
   {
     "path": "<xdgdata>/hotlinemiami",
@@ -1809,10 +1809,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5975395039914843,
-    "expected_p_route": 0.7747901784253881,
-    "expected_p_full": 0.9910631570206588,
-    "expected_p_descend": 2.0304021825097718e-11
+    "expected_p_text": 0.6209423873927218,
+    "expected_p_route": 0.6223473840463186,
+    "expected_p_full": 0.992884670324912,
+    "expected_p_descend": 1.3338314502089174e-14
   },
   {
     "path": "<localappdata>/hyperlightdrifter",
@@ -1842,10 +1842,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.5444836780015119,
-    "expected_p_route": 0.7559316822142879,
-    "expected_p_full": 0.8675733175740888,
-    "expected_p_descend": 0.9999967230063527
+    "expected_p_text": 0.5499917129403388,
+    "expected_p_route": 0.7137952334170938,
+    "expected_p_full": 0.6836015936154901,
+    "expected_p_descend": 0.9999447256655739
   },
   {
     "path": "<localappdata>/indika/saved/savegames",
@@ -1875,10 +1875,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9265985216947409,
-    "expected_p_route": 0.94391928077092,
-    "expected_p_full": 0.9865140283642329,
-    "expected_p_descend": 4.0294216798423606e-14
+    "expected_p_text": 0.9189361899431743,
+    "expected_p_route": 0.8338466424660955,
+    "expected_p_full": 0.9772779696886397,
+    "expected_p_descend": 2.6348561646717476e-16
   },
   {
     "path": "<documents>/klei/invisibleinc/saves",
@@ -1908,10 +1908,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8116475861232404,
-    "expected_p_route": 0.9253869048636342,
-    "expected_p_full": 0.9842887607526422,
-    "expected_p_descend": 2.8392799153608715e-11
+    "expected_p_text": 0.8159398865685412,
+    "expected_p_route": 0.9035774023257588,
+    "expected_p_full": 0.9855123793127019,
+    "expected_p_descend": 7.632139592759034e-06
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -1941,10 +1941,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9357411262972566,
-    "expected_p_full": 0.9796656050673818,
-    "expected_p_descend": 2.6737048680844277e-17
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8413421321148193,
+    "expected_p_full": 0.9298095448522309,
+    "expected_p_descend": 2.8136996624020266e-18
   },
   {
     "path": "<mygames>/juiced2_hin",
@@ -1974,10 +1974,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.56016266352942,
-    "expected_p_route": 0.6300098254719402,
-    "expected_p_full": 0.9930923875510747,
-    "expected_p_descend": 2.0056965183279993e-17
+    "expected_p_text": 0.5826800472578927,
+    "expected_p_route": 0.5379206500233045,
+    "expected_p_full": 0.9851791674397782,
+    "expected_p_descend": 2.727420018353088e-18
   },
   {
     "path": "<steamcloud>/<uid>/550/remote",
@@ -2007,10 +2007,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.7072794364370281,
-    "expected_p_route": 0.7823706381142174,
-    "expected_p_full": 0.8337619177906407,
-    "expected_p_descend": 6.055332638196767e-20
+    "expected_p_text": 0.6279417405465348,
+    "expected_p_route": 0.7040134780547235,
+    "expected_p_full": 0.965959915004101,
+    "expected_p_descend": 3.429385440271779e-20
   },
   {
     "path": "<mygames>/legend of mana/steam/<uid>",
@@ -2040,10 +2040,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9625749985257702,
-    "expected_p_route": 0.9535211886696433,
-    "expected_p_full": 0.9985195537003115,
-    "expected_p_descend": 7.082328450515053e-16
+    "expected_p_text": 0.7933477786466904,
+    "expected_p_route": 0.7850497994362656,
+    "expected_p_full": 0.9980991019087386,
+    "expected_p_descend": 8.29130690941333e-18
   },
   {
     "path": "<mygames>/life is strange/saves",
@@ -2073,10 +2073,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.909031315672027,
-    "expected_p_route": 0.9758380044385688,
-    "expected_p_full": 0.9975203466342585,
-    "expected_p_descend": 3.3669164760854283e-16
+    "expected_p_text": 0.8379383283497637,
+    "expected_p_route": 0.9063955299367936,
+    "expected_p_full": 0.9977804198027231,
+    "expected_p_descend": 1.4694416263656243e-14
   },
   {
     "path": "<mygames>/lifeisstrangereunion/steam/saved",
@@ -2106,10 +2106,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.34451905104993596,
-    "expected_p_route": 0.23753222114901495,
-    "expected_p_full": 0.9658760559700089,
-    "expected_p_descend": 3.145179448912478e-18
+    "expected_p_text": 0.20048698746223828,
+    "expected_p_route": 0.27890962473240827,
+    "expected_p_full": 0.9646111830847142,
+    "expected_p_descend": 5.499319266846367e-16
   },
   {
     "path": "<localappdata>/little nightmares enhanced edition/saved/savegames",
@@ -2139,10 +2139,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9681146481686612,
-    "expected_p_route": 0.9420461069792937,
-    "expected_p_full": 0.9957667755002854,
-    "expected_p_descend": 0.005040590934391195
+    "expected_p_text": 0.9434332969700562,
+    "expected_p_route": 0.7930958261515039,
+    "expected_p_full": 0.990163660829172,
+    "expected_p_descend": 0.00026121504022250683
   },
   {
     "path": "<localappdata>/luto/saved/savegames",
@@ -2172,10 +2172,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8897300327180079,
-    "expected_p_route": 0.9607807396342736,
-    "expected_p_full": 0.9983392840525459,
-    "expected_p_descend": 1.7936865112461179e-19
+    "expected_p_text": 0.8829841521553915,
+    "expected_p_route": 0.9127535384768836,
+    "expected_p_full": 0.9957906778880251,
+    "expected_p_descend": 1.927262515237256e-19
   },
   {
     "path": "<localappdata>/mw5mercs/saved/savegames",
@@ -2205,10 +2205,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8969502203900428,
-    "expected_p_route": 0.8648223855753913,
-    "expected_p_full": 0.8438980119450813,
-    "expected_p_descend": 1.7425675513035433e-09
+    "expected_p_text": 0.9028270192929645,
+    "expected_p_route": 0.8356584160483843,
+    "expected_p_full": 0.894025578767473,
+    "expected_p_descend": 3.3240630516154514e-12
   },
   {
     "path": "<savedgames>/metro exodus",
@@ -2238,10 +2238,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9443604511056273,
-    "expected_p_route": 0.91627936428666,
-    "expected_p_full": 0.998222760056267,
-    "expected_p_descend": 6.074592470302972e-17
+    "expected_p_text": 0.9358220280055077,
+    "expected_p_route": 0.7362203633788932,
+    "expected_p_full": 0.9979511826313704,
+    "expected_p_descend": 5.078263909660166e-16
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2271,10 +2271,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9365788903255408,
-    "expected_p_full": 0.9978634838694147,
-    "expected_p_descend": 1.2360186525416665e-13
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8210092383656534,
+    "expected_p_full": 0.9974563116212486,
+    "expected_p_descend": 1.6242932809338806e-15
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2304,10 +2304,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9491684052551734,
-    "expected_p_full": 0.9869687912222185,
-    "expected_p_descend": 8.016403794330163e-19
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8600669120928015,
+    "expected_p_full": 0.9582126396847942,
+    "expected_p_descend": 2.9509677539798047e-18
   },
   {
     "path": "<localappdata>/wb games/shadow of war",
@@ -2337,10 +2337,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.725292185438285,
-    "expected_p_route": 0.8751280423599778,
-    "expected_p_full": 0.9977941698293218,
-    "expected_p_descend": 1.384308771240302e-20
+    "expected_p_text": 0.6366142044639466,
+    "expected_p_route": 0.7855879623161235,
+    "expected_p_full": 0.9980005286106128,
+    "expected_p_descend": 1.7668786133052987e-19
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/win64_save",
@@ -2370,10 +2370,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9705407546185743,
-    "expected_p_route": 0.9118439211119709,
-    "expected_p_full": 0.9866016177997793,
-    "expected_p_descend": 4.228337903416245e-18
+    "expected_p_text": 0.9747300637262388,
+    "expected_p_route": 0.8227304527823116,
+    "expected_p_full": 0.9778757454867064,
+    "expected_p_descend": 3.0033548244284534e-19
   },
   {
     "path": "<locallow>/fumi games/mouse/save",
@@ -2403,10 +2403,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9378540198672634,
-    "expected_p_route": 0.9464888888500197,
-    "expected_p_full": 0.994400850065639,
-    "expected_p_descend": 8.663668327054305e-15
+    "expected_p_text": 0.8352741233611813,
+    "expected_p_route": 0.7963455067792133,
+    "expected_p_full": 0.9947097699115534,
+    "expected_p_descend": 4.708178224196675e-16
   },
   {
     "path": "<locallow>/the game kitchen/ninja gaiden ragebound",
@@ -2436,10 +2436,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8641860084718573,
-    "expected_p_route": 0.9355658007712637,
-    "expected_p_full": 0.9902706796978914,
-    "expected_p_descend": 1.1719828842601251e-08
+    "expected_p_text": 0.49865552372734795,
+    "expected_p_route": 0.7477142420082307,
+    "expected_p_full": 0.9824254594877998,
+    "expected_p_descend": 3.3753933799058e-10
   },
   {
     "path": "<localappdata>/nuclearthrone",
@@ -2469,10 +2469,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.586555186281007,
-    "expected_p_route": 0.8002847653284362,
-    "expected_p_full": 0.9945022527214494,
-    "expected_p_descend": 1.8319048579993814e-14
+    "expected_p_text": 0.701390815776453,
+    "expected_p_route": 0.7199124147072147,
+    "expected_p_full": 0.9979745629869888,
+    "expected_p_descend": 1.1034285321341348e-13
   },
   {
     "path": "<xdgconfig>/nuclearthrone",
@@ -2502,10 +2502,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.2594696690351252,
-    "expected_p_route": 0.44564822392530484,
-    "expected_p_full": 0.9941332068300096,
-    "expected_p_descend": 2.3340952810494486e-17
+    "expected_p_text": 0.4979987403326068,
+    "expected_p_route": 0.6920741462205217,
+    "expected_p_full": 0.9992039226295717,
+    "expected_p_descend": 5.54828255518755e-16
   },
   {
     "path": "<mygames>/octopath_traveler/<uid>/savegames",
@@ -2535,10 +2535,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9477864385762843,
-    "expected_p_route": 0.9437316571624058,
-    "expected_p_full": 0.9965203324554383,
-    "expected_p_descend": 3.3515670020032385e-10
+    "expected_p_text": 0.7911873905382174,
+    "expected_p_route": 0.8177757933987987,
+    "expected_p_full": 0.9914048149929047,
+    "expected_p_descend": 6.594460719937053e-17
   },
   {
     "path": "<home>/my games/orwell",
@@ -2568,10 +2568,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.8450787268296269,
-    "expected_p_route": 0.8624565225379637,
-    "expected_p_full": 0.9989479627398653,
-    "expected_p_descend": 3.840668159634199e-21
+    "expected_p_text": 0.7648507256910508,
+    "expected_p_route": 0.7842166197621345,
+    "expected_p_full": 0.9990446330194257,
+    "expected_p_descend": 1.788926121773309e-20
   },
   {
     "path": "<localappdata>/payday 2/saves/<uid>",
@@ -2601,10 +2601,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9384145328998624,
-    "expected_p_route": 0.9619532294687516,
-    "expected_p_full": 0.9989344623491971,
-    "expected_p_descend": 9.948735192701333e-18
+    "expected_p_text": 0.6878842867390533,
+    "expected_p_route": 0.8148702979114397,
+    "expected_p_full": 0.9980843992854924,
+    "expected_p_descend": 9.814519895476992e-19
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2634,10 +2634,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9456388522342698,
-    "expected_p_full": 0.9776672481066356,
-    "expected_p_descend": 1.6164892013432998e-14
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8514640910795581,
+    "expected_p_full": 0.9828695036183898,
+    "expected_p_descend": 1.4117813778080312e-17
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -2667,10 +2667,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6922538490793778,
-    "expected_p_route": 0.44488778352706754,
-    "expected_p_full": 0.9743014846135308,
-    "expected_p_descend": 1.8602394182227155e-05
+    "expected_p_text": 0.17809854188014645,
+    "expected_p_route": 0.12207600044852178,
+    "expected_p_full": 0.954258820600521,
+    "expected_p_descend": 2.2646025494695773e-08
   },
   {
     "path": "<savedgames>/frontier developments/planet zoo/<uid>/saves",
@@ -2700,10 +2700,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9627301348693172,
-    "expected_p_route": 0.9764643631747016,
-    "expected_p_full": 0.997521991052144,
-    "expected_p_descend": 3.4625670354392427e-16
+    "expected_p_text": 0.7904955482654759,
+    "expected_p_route": 0.8886846255603089,
+    "expected_p_full": 0.9983641322166045,
+    "expected_p_descend": 9.890015104716345e-16
   },
   {
     "path": "<locallow>/oxymoron games/project hospital",
@@ -2733,10 +2733,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.7583433916336189,
-    "expected_p_route": 0.8930945923536026,
-    "expected_p_full": 0.99816279820389,
-    "expected_p_descend": 1.0522928185657752e-12
+    "expected_p_text": 0.6127957352949103,
+    "expected_p_route": 0.7914276712342974,
+    "expected_p_full": 0.9987983589372407,
+    "expected_p_descend": 3.3349819817954676e-15
   },
   {
     "path": "<localappdata>/queensdomain/saved/savegames",
@@ -2766,10 +2766,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9048000251170218,
-    "expected_p_route": 0.9718672333822553,
-    "expected_p_full": 0.9947652297112229,
-    "expected_p_descend": 9.266967042991098e-09
+    "expected_p_text": 0.909747583338964,
+    "expected_p_route": 0.9200350383949634,
+    "expected_p_full": 0.9966736242131318,
+    "expected_p_descend": 1.109811083429186e-08
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2799,10 +2799,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9365788903255408,
-    "expected_p_full": 0.9919123295113201,
-    "expected_p_descend": 1.9911596093549105e-13
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8210092383656534,
+    "expected_p_full": 0.9941702684236666,
+    "expected_p_descend": 3.0521982960605226e-19
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2832,10 +2832,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9655022891295468,
-    "expected_p_route": 0.9477075938916251,
-    "expected_p_full": 0.9643268123613826,
-    "expected_p_descend": 0.00481631340707495
+    "expected_p_text": 0.8965036342648347,
+    "expected_p_route": 0.8600669120928015,
+    "expected_p_full": 0.9693036775023697,
+    "expected_p_descend": 0.019603064965778454
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/win64_save",
@@ -2865,10 +2865,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9705407546185743,
-    "expected_p_route": 0.9077310511393026,
-    "expected_p_full": 0.9445171866159077,
-    "expected_p_descend": 1.3456390865287314e-13
+    "expected_p_text": 0.9747300637262388,
+    "expected_p_route": 0.8201542478131362,
+    "expected_p_full": 0.9567480593771317,
+    "expected_p_descend": 6.287884024608382e-14
   },
   {
     "path": "<localappdata>/retrorewind/saved/savegames",
@@ -2898,10 +2898,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9147235255413761,
-    "expected_p_route": 0.9753742316613451,
-    "expected_p_full": 0.9960449444028493,
-    "expected_p_descend": 5.523152954418887e-09
+    "expected_p_text": 0.8945214900200456,
+    "expected_p_route": 0.9191234399862173,
+    "expected_p_full": 0.9963170533126009,
+    "expected_p_descend": 2.122509221142331e-11
   },
   {
     "path": "<localappdata>/silenthill2/saved/savegames/<uid>",
@@ -2931,10 +2931,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.986581879533394,
-    "expected_p_route": 0.8897658119314978,
-    "expected_p_full": 0.9958870728581745,
-    "expected_p_descend": 4.509558843572983e-13
+    "expected_p_text": 0.9126124129334101,
+    "expected_p_route": 0.6814479577039858,
+    "expected_p_full": 0.9961017410981081,
+    "expected_p_descend": 2.2073468335109425e-18
   },
   {
     "path": "<localappdata>/townfall/saved/savegames",
@@ -2964,10 +2964,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9235159051143963,
-    "expected_p_route": 0.9753742316613451,
-    "expected_p_full": 0.9985952005091875,
-    "expected_p_descend": 1.5201190714637135e-18
+    "expected_p_text": 0.9053557984693451,
+    "expected_p_route": 0.9200350383949634,
+    "expected_p_full": 0.9976047753135705,
+    "expected_p_descend": 7.753168369098743e-20
   },
   {
     "path": "<localappdata>/sniper elite 5/pc_profilesaves",
@@ -2997,10 +2997,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9078512597419359,
-    "expected_p_route": 0.9543662942582244,
-    "expected_p_full": 0.9932711312866005,
-    "expected_p_descend": 1.4992982228936096e-08
+    "expected_p_text": 0.8856067634142687,
+    "expected_p_route": 0.8505422493995972,
+    "expected_p_full": 0.9906905046959179,
+    "expected_p_descend": 1.177763033095962e-10
   },
   {
     "path": "<localappdata>/sniper3/pc_profilesaves",
@@ -3030,10 +3030,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.8986666553992821,
-    "expected_p_route": 0.9523036316358934,
-    "expected_p_full": 0.9947639798466469,
-    "expected_p_descend": 9.68958323208357e-19
+    "expected_p_text": 0.8328769520335136,
+    "expected_p_route": 0.8505422493995972,
+    "expected_p_full": 0.9963997671387153,
+    "expected_p_descend": 1.1374940044789303e-18
   },
   {
     "path": "<localappdata>/solarpunk/saved/savegames",
@@ -3063,10 +3063,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9355487962795651,
-    "expected_p_route": 0.9463803816910479,
-    "expected_p_full": 0.9959681866968643,
-    "expected_p_descend": 3.9297621931832853e-11
+    "expected_p_text": 0.9114867571857637,
+    "expected_p_route": 0.8190593120256758,
+    "expected_p_full": 0.9919166741656228,
+    "expected_p_descend": 3.2012418445467756e-16
   },
   {
     "path": "<xdgdata>/steamworlddig",
@@ -3096,10 +3096,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.6029455198256682,
-    "expected_p_route": 0.7805008549253616,
-    "expected_p_full": 0.9970939639760592,
-    "expected_p_descend": 8.15895407463081e-08
+    "expected_p_text": 0.4693767263629693,
+    "expected_p_route": 0.5949047711854042,
+    "expected_p_full": 0.9967169872102846,
+    "expected_p_descend": 2.6080279155642393e-11
   },
   {
     "path": "<documents>/paradox interactive/stellaris",
@@ -3129,10 +3129,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.21752827690453572,
-    "expected_p_route": 0.35733650096096864,
-    "expected_p_full": 0.9811831039129872,
-    "expected_p_descend": 5.609636275112112e-16
+    "expected_p_text": 0.39617588392666975,
+    "expected_p_route": 0.6448985844748512,
+    "expected_p_full": 0.9966601358495737,
+    "expected_p_descend": 1.7571746911204567e-15
   },
   {
     "path": "<localappdata>/habitat/saved",
@@ -3162,10 +3162,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.14510381905097625,
-    "expected_p_route": 0.11420246952042311,
-    "expected_p_full": 0.35459333430646617,
-    "expected_p_descend": 0.00015319742376301076
+    "expected_p_text": 0.14717749274585695,
+    "expected_p_route": 0.12487121627583049,
+    "expected_p_full": 0.16116407708695366,
+    "expected_p_descend": 0.0003735876218541667
   },
   {
     "path": "<appdata>/sospoot/<uid>",
@@ -3195,10 +3195,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8579107730113912,
-    "expected_p_route": 0.7292810586224143,
-    "expected_p_full": 0.9948114681488021,
-    "expected_p_descend": 1.0103440443948177e-07
+    "expected_p_text": 0.5687393359605686,
+    "expected_p_route": 0.1721492914114101,
+    "expected_p_full": 0.9800732414652714,
+    "expected_p_descend": 3.8571560526040546e-11
   },
   {
     "path": "<localappdata>/aether/saved/savegames",
@@ -3228,10 +3228,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9373611630559718,
-    "expected_p_route": 0.8711650406178136,
-    "expected_p_full": 0.8790531663976527,
-    "expected_p_descend": 1.8366937627673762e-08
+    "expected_p_text": 0.938089882423654,
+    "expected_p_route": 0.8350759938209288,
+    "expected_p_full": 0.9039973401807044,
+    "expected_p_descend": 1.4133976512808152e-11
   },
   {
     "path": "<localappdata>/bandai namco entertainment/tales of arise/saved/savegames",
@@ -3261,10 +3261,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9070941621538532,
-    "expected_p_route": 0.9631763794029348,
-    "expected_p_full": 0.7514995806989346,
-    "expected_p_descend": 3.17738584901926e-19
+    "expected_p_text": 0.8841086436333848,
+    "expected_p_route": 0.9144704759942751,
+    "expected_p_full": 0.8753292101811636,
+    "expected_p_descend": 7.993664245020573e-18
   },
   {
     "path": "<localappdata>/11bitstudios/thealters/steam/saved/savegames/<uid>",
@@ -3294,10 +3294,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9747228679701239,
-    "expected_p_route": 0.9638105269575445,
-    "expected_p_full": 0.9974980832945624,
-    "expected_p_descend": 2.6931722263576923e-14
+    "expected_p_text": 0.8686837656315236,
+    "expected_p_route": 0.8550787002188912,
+    "expected_p_full": 0.9961798256338481,
+    "expected_p_descend": 1.227534965898145e-15
   },
   {
     "path": "<localappdata>/jackbox games/the jackbox party pack 12",
@@ -3327,10 +3327,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7671321532765609,
-    "expected_p_route": 0.5687003660727402,
-    "expected_p_full": 0.990687753392304,
-    "expected_p_descend": 3.4973005026924306e-10
+    "expected_p_text": 0.8054846855729902,
+    "expected_p_route": 0.5006787652127014,
+    "expected_p_full": 0.9879982074287894,
+    "expected_p_descend": 2.099646251825751e-14
   },
   {
     "path": "<localappdata>/thequarry/saved/savegames",
@@ -3360,10 +3360,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9156691489583462,
-    "expected_p_route": 0.9753742316613451,
-    "expected_p_full": 0.9986326740828705,
-    "expected_p_descend": 5.438065543260895e-16
+    "expected_p_text": 0.8909023346387978,
+    "expected_p_route": 0.9175497836729514,
+    "expected_p_full": 0.9986721348163711,
+    "expected_p_descend": 3.2242976524350585e-18
   },
   {
     "path": "<documents>/timberborn/experimentalsaves",
@@ -3393,10 +3393,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.8469507239079611,
-    "expected_p_route": 0.9296500639585222,
-    "expected_p_full": 0.9986571836773369,
-    "expected_p_descend": 4.297236956369369e-18
+    "expected_p_text": 0.8251266542835196,
+    "expected_p_route": 0.796330770707584,
+    "expected_p_full": 0.998504977541986,
+    "expected_p_descend": 9.441561325864037e-19
   },
   {
     "path": "<localappdata>/belfry/saved/savegames/<uid>",
@@ -3426,10 +3426,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9776794558267999,
-    "expected_p_route": 0.8357540905816422,
-    "expected_p_full": 0.8437076427730649,
-    "expected_p_descend": 0.0406834670169014
+    "expected_p_text": 0.8330319023448244,
+    "expected_p_route": 0.7150117160083791,
+    "expected_p_full": 0.8688779637593503,
+    "expected_p_descend": 7.706427670468231e-05
   },
   {
     "path": "<documents>/trackmania/profiles",
@@ -3459,10 +3459,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5137072269878981,
-    "expected_p_route": 0.30453122360358476,
-    "expected_p_full": 0.945890835978418,
-    "expected_p_descend": 7.1982168544040876e-06
+    "expected_p_text": 0.6038784286891352,
+    "expected_p_route": 0.43788863454840216,
+    "expected_p_full": 0.982418539487877,
+    "expected_p_descend": 1.3126872966016462e-07
   },
   {
     "path": "<mygames>/transformers/transgame/savedata",
@@ -3492,10 +3492,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.9085983145407873,
-    "expected_p_route": 0.9762078766280322,
-    "expected_p_full": 0.9969230847857019,
-    "expected_p_descend": 3.917943814840772e-18
+    "expected_p_text": 0.9080929245729823,
+    "expected_p_route": 0.9128206163125355,
+    "expected_p_full": 0.9972388920044412,
+    "expected_p_descend": 6.461893900667273e-18
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -3525,10 +3525,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.6922538490793778,
-    "expected_p_route": 0.4526307824929448,
-    "expected_p_full": 0.9375114674484227,
-    "expected_p_descend": 1.5588249005734748e-16
+    "expected_p_text": 0.17809854188014645,
+    "expected_p_route": 0.32538300214331384,
+    "expected_p_full": 0.9064931040318961,
+    "expected_p_descend": 2.7162045459437155e-16
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/save",
@@ -3558,10 +3558,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9738180866788151,
-    "expected_p_route": 0.9413340549578911,
-    "expected_p_full": 0.9954455169748037,
-    "expected_p_descend": 3.3510623530412973e-10
+    "expected_p_text": 0.8959129397037722,
+    "expected_p_route": 0.8364169104908499,
+    "expected_p_full": 0.9902484803803528,
+    "expected_p_descend": 2.8808855133512945e-13
   },
   {
     "path": "<locallow>/house house/untitled goose game",
@@ -3591,10 +3591,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8865770642890279,
-    "expected_p_route": 0.8714313386502079,
-    "expected_p_full": 0.9923792242480376,
-    "expected_p_descend": 1.0254238794507157e-15
+    "expected_p_text": 0.5980081406167226,
+    "expected_p_route": 0.45138736659931894,
+    "expected_p_full": 0.9767704170028556,
+    "expected_p_descend": 3.883986386350624e-16
   },
   {
     "path": "<localappdata>/while_we_wait_here/saved/savegames",
@@ -3624,10 +3624,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9162789750395636,
-    "expected_p_route": 0.9753742316613451,
-    "expected_p_full": 0.997850653435023,
-    "expected_p_descend": 9.459851195829528e-13
+    "expected_p_text": 0.8957436534086758,
+    "expected_p_route": 0.9191234399862173,
+    "expected_p_full": 0.9972697981318556,
+    "expected_p_descend": 7.317892088367081e-13
   },
   {
     "path": "<locallow>/emberheart games/wizordum/saves",
@@ -3657,10 +3657,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9683163881395054,
-    "expected_p_route": 0.9775339025851898,
-    "expected_p_full": 0.9987567166729157,
-    "expected_p_descend": 5.260615355684364e-14
+    "expected_p_text": 0.8603707690964372,
+    "expected_p_route": 0.9102914442403099,
+    "expected_p_full": 0.9990378526878729,
+    "expected_p_descend": 1.5517392267660703e-13
   },
   {
     "path": "<gamedir>/wonderful everyday down the rabbit-hole/userdata",
@@ -3690,10 +3690,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9061938514977612,
-    "expected_p_route": 0.8903627066836641,
-    "expected_p_full": 0.9888424208870347,
-    "expected_p_descend": 1.8494985733836575e-19
+    "expected_p_text": 0.8465798632529683,
+    "expected_p_route": 0.7825474562481445,
+    "expected_p_full": 0.9672779617927137,
+    "expected_p_descend": 4.173345844320929e-17
   },
   {
     "path": "<documents>/wolverine/wgame/savedata",
@@ -3723,10 +3723,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8564501098983835,
-    "expected_p_route": 0.9322000849193217,
-    "expected_p_full": 0.9948407963017092,
-    "expected_p_descend": 1.4062341017285784e-09
+    "expected_p_text": 0.9147989123884316,
+    "expected_p_route": 0.7924331374755662,
+    "expected_p_full": 0.9945999332152853,
+    "expected_p_descend": 1.6345634407472538e-12
   },
   {
     "path": "<mygames>/xcom - enemy unknown/xcomgame/savedata",
@@ -3756,10 +3756,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.76010366909845,
-    "expected_p_route": 0.89935885608099,
-    "expected_p_full": 0.9947824638353306,
-    "expected_p_descend": 3.938325562744456e-18
+    "expected_p_text": 0.8398725648985905,
+    "expected_p_route": 0.9084944149719473,
+    "expected_p_full": 0.995525566144979,
+    "expected_p_descend": 1.1245887639846662e-18
   },
   {
     "path": "<mygames>/xcom - enemy within/xcomgame/savedata",
@@ -3789,10 +3789,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7866028163940159,
-    "expected_p_route": 0.9229615592707939,
-    "expected_p_full": 0.9700579812908434,
-    "expected_p_descend": 6.803680117313634e-16
+    "expected_p_text": 0.8465438847126666,
+    "expected_p_route": 0.9084944149719473,
+    "expected_p_full": 0.9822453729421579,
+    "expected_p_descend": 3.585122059331611e-15
   },
   {
     "path": "<gamedir>/left4dead2/cfg",
@@ -3822,10 +3822,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.271978919140716,
-    "expected_p_route": 0.2940584860795628,
-    "expected_p_full": 0.04044762743231329,
-    "expected_p_descend": 8.99539117405322e-18
+    "expected_p_text": 0.15592668894221834,
+    "expected_p_route": 0.21102009453547302,
+    "expected_p_full": 0.0706566116777692,
+    "expected_p_descend": 3.9204735242908964e-17
   },
   {
     "path": "<gamedir>/vampire/cfg",
@@ -3855,10 +3855,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3383552619755077,
-    "expected_p_route": 0.07105898782754731,
-    "expected_p_full": 0.1507470258372593,
-    "expected_p_descend": 5.483960504522394e-06
+    "expected_p_text": 0.2790538241097845,
+    "expected_p_route": 0.04576762948784597,
+    "expected_p_full": 0.1568857347553556,
+    "expected_p_descend": 9.828608739375441e-07
   },
   {
     "path": "<mygames>/xcom - enemy unknown/xcomgame/config",
@@ -3888,10 +3888,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.20917986026967045,
-    "expected_p_route": 0.11816473686728741,
-    "expected_p_full": 0.01969442978820174,
-    "expected_p_descend": 3.390247262745528e-05
+    "expected_p_text": 0.18643979561212962,
+    "expected_p_route": 0.15160889204739786,
+    "expected_p_full": 0.10705080370641244,
+    "expected_p_descend": 1.1579994868831549e-06
   },
   {
     "path": "<mygames>/xcom - enemy within/xcomgame/config",
@@ -3921,10 +3921,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.23637470953704157,
-    "expected_p_route": 0.16522682159419239,
-    "expected_p_full": 0.016755349085607222,
-    "expected_p_descend": 0.010885162264963414
+    "expected_p_text": 0.1945199997375332,
+    "expected_p_route": 0.16153918412185345,
+    "expected_p_full": 0.07248590568071031,
+    "expected_p_descend": 5.3823788011139505e-05
   },
   {
     "path": "<xdgdata>/feral-interactive/xcom/writablefiles",
@@ -3954,10 +3954,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.22791811498866038,
-    "expected_p_route": 0.4453313047148803,
-    "expected_p_full": 0.012018705612283753,
-    "expected_p_descend": 7.701075706612877e-19
+    "expected_p_text": 0.18865301500956222,
+    "expected_p_route": 0.32589795135992206,
+    "expected_p_full": 0.022196928035961204,
+    "expected_p_descend": 6.019861566063485e-19
   },
   {
     "path": "<mygames>/unrealengine3/remembermegame/config",
@@ -3987,10 +3987,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.2287175622686847,
-    "expected_p_route": 0.027667275802470994,
-    "expected_p_full": 0.0060525038618031496,
-    "expected_p_descend": 2.8111293329825905e-19
+    "expected_p_text": 0.22807303878844712,
+    "expected_p_route": 0.05358908927405171,
+    "expected_p_full": 0.05250685940695316,
+    "expected_p_descend": 1.7988300460077863e-18
   },
   {
     "path": "<xdgdata>/.local/share/starbreeze/payday2",
@@ -4020,10 +4020,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.2303798022026529,
-    "expected_p_route": 0.3859449448033506,
-    "expected_p_full": 0.030637117947960396,
-    "expected_p_descend": 5.910235333649861e-20
+    "expected_p_text": 0.2080245926347454,
+    "expected_p_route": 0.2593751947094371,
+    "expected_p_full": 0.02047077846472588,
+    "expected_p_descend": 2.934492328911814e-19
   },
   {
     "path": "<appdata>/warner bros. interactive entertainment/lego marvel super heroes",
@@ -4053,10 +4053,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7352227950223098,
-    "expected_p_route": 0.8479468595326373,
-    "expected_p_full": 0.47935468905339496,
-    "expected_p_descend": 0.985758093993852
+    "expected_p_text": 0.7341960570219864,
+    "expected_p_route": 0.7801713942581328,
+    "expected_p_full": 0.3047855785847533,
+    "expected_p_descend": 0.6332359189041775
   },
   {
     "path": "<gamedir>/bmgame/config",
@@ -4086,10 +4086,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.1749539063241683,
-    "expected_p_route": 0.17668095592781705,
-    "expected_p_full": 0.00660456977603932,
-    "expected_p_descend": 2.2698485105772683e-19
+    "expected_p_text": 0.1405117475623221,
+    "expected_p_route": 0.14237539957838874,
+    "expected_p_full": 0.007838797970028219,
+    "expected_p_descend": 2.3004993106507154e-18
   },
   {
     "path": "<documents>/wb games/batman arkham knight",
@@ -4119,10 +4119,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8429597094684455,
-    "expected_p_route": 0.744323462105795,
-    "expected_p_full": 0.3947681304023455,
-    "expected_p_descend": 0.713748987207902
+    "expected_p_text": 0.7738693998667512,
+    "expected_p_route": 0.4074077434773506,
+    "expected_p_full": 0.05722557863314392,
+    "expected_p_descend": 0.0006085186425911297
   },
   {
     "path": "<gamedir>/kidgame/config",
@@ -4152,10 +4152,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.27453980297009223,
-    "expected_p_route": 0.20462980118430743,
-    "expected_p_full": 0.004121712955052953,
-    "expected_p_descend": 8.979942018880748e-07
+    "expected_p_text": 0.238414604311709,
+    "expected_p_route": 0.20433187838847333,
+    "expected_p_full": 0.009478258529598512,
+    "expected_p_descend": 2.885906825630992e-11
   },
   {
     "path": "<mygames>/blazerush",
@@ -4185,10 +4185,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.5331246576934294,
-    "expected_p_route": 0.5866256096985538,
-    "expected_p_full": 0.0009718913005131848,
-    "expected_p_descend": 3.354134641443854e-15
+    "expected_p_text": 0.5047007500951567,
+    "expected_p_route": 0.5751212130019686,
+    "expected_p_full": 0.0027114393641024985,
+    "expected_p_descend": 3.7857998473359466e-14
   },
   {
     "path": "<mygames>/life is strange/lifeisstrangegame/config",
@@ -4218,10 +4218,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.38703087068158754,
-    "expected_p_route": 0.3331202303640213,
-    "expected_p_full": 0.0010710584693358108,
-    "expected_p_descend": 1.2771710574115249e-12
+    "expected_p_text": 0.33765257943791704,
+    "expected_p_route": 0.31481552998149714,
+    "expected_p_full": 0.001560207346547137,
+    "expected_p_descend": 3.832298404894704e-12
   },
   {
     "path": "<macappsupport>/feral interactive/life is strange/vfs/local/my games/life is strange/config",
@@ -4251,10 +4251,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3112954031912454,
-    "expected_p_route": 0.06981941772165366,
-    "expected_p_full": 0.0036349861250676912,
-    "expected_p_descend": 3.0818624277204626e-19
+    "expected_p_text": 0.1805660575911744,
+    "expected_p_route": 0.025782950614688365,
+    "expected_p_full": 0.008029273479866548,
+    "expected_p_descend": 1.1789329902544677e-18
   },
   {
     "path": "<locallow>/giant army/universe sandbox",
@@ -4284,10 +4284,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3125878066383134,
-    "expected_p_route": 0.6535377882860066,
-    "expected_p_full": 0.9675760038862571,
-    "expected_p_descend": 2.7744690358128928e-14
+    "expected_p_text": 0.2616848458009899,
+    "expected_p_route": 0.5856033586393022,
+    "expected_p_full": 0.9489901809511685,
+    "expected_p_descend": 4.134500650191631e-15
   },
   {
     "path": "<xdgconfig>/unity3d/giant army/universe sandbox",
@@ -4317,10 +4317,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.34998367918278467,
-    "expected_p_route": 0.6559647589394219,
-    "expected_p_full": 0.30364700801900807,
-    "expected_p_descend": 0.9877335383221825
+    "expected_p_text": 0.4045951102725026,
+    "expected_p_route": 0.6893480833925382,
+    "expected_p_full": 0.2553802429045885,
+    "expected_p_descend": 0.7762169752539853
   },
   {
     "path": "<gamedir>/bms/cfg",
@@ -4350,10 +4350,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.25872988798829183,
-    "expected_p_route": 0.48213241228041315,
-    "expected_p_full": 0.030525339837259077,
-    "expected_p_descend": 7.023329199564169e-19
+    "expected_p_text": 0.21032306753044078,
+    "expected_p_route": 0.45890930302728694,
+    "expected_p_full": 0.028569826049247016,
+    "expected_p_descend": 3.937004677833777e-16
   },
   {
     "path": "<localappdata>/silenthill2/saved/config/windows",
@@ -4383,10 +4383,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.00599024722460877,
-    "expected_p_route": 0.006186636098009891,
-    "expected_p_full": 0.01175484305445924,
-    "expected_p_descend": 6.351593311429442e-19
+    "expected_p_text": 0.012306585657718862,
+    "expected_p_route": 0.007688422152117539,
+    "expected_p_full": 0.026988477222912408,
+    "expected_p_descend": 2.266161564973317e-19
   },
   {
     "path": "<localappdata>/silenthill2/saved/config/wingdk",
@@ -4416,10 +4416,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.011458582424586845,
-    "expected_p_route": 0.008120783732854577,
-    "expected_p_full": 0.011338671474236187,
-    "expected_p_descend": 4.5711875376758036e-17
+    "expected_p_text": 0.01691996918569644,
+    "expected_p_route": 0.015572552662435289,
+    "expected_p_full": 0.0345608566301346,
+    "expected_p_descend": 6.704143599493466e-18
   },
   {
     "path": "<locallow>/freehold games/cavesofqud/local",
@@ -4449,10 +4449,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.6048945945074075,
-    "expected_p_route": 0.8793872871025611,
-    "expected_p_full": 0.010012538954097025,
-    "expected_p_descend": 3.3019534710003442e-19
+    "expected_p_text": 0.36007747044168287,
+    "expected_p_route": 0.5806081622513278,
+    "expected_p_full": 0.005883148878508707,
+    "expected_p_descend": 1.812979670060444e-18
   },
   {
     "path": "<xdgconfig>/unity3d/freehold games/cavesofqud/local",
@@ -4482,10 +4482,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.6502436474372454,
-    "expected_p_route": 0.8409983993278954,
-    "expected_p_full": 0.01148388765628369,
-    "expected_p_descend": 1.5683300573987302e-19
+    "expected_p_text": 0.5254443640661726,
+    "expected_p_route": 0.7148109938641305,
+    "expected_p_full": 0.00728956348800037,
+    "expected_p_descend": 1.4947242405382312e-18
   },
   {
     "path": "<localappdata>/solitairica/saved/config/windowsnoeditor",
@@ -4515,10 +4515,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.017626260542716918,
-    "expected_p_route": 0.00805493360081158,
-    "expected_p_full": 0.0019725623383092233,
-    "expected_p_descend": 1.0257430291848878e-10
+    "expected_p_text": 0.021520207097564602,
+    "expected_p_route": 0.011623720965764481,
+    "expected_p_full": 0.006157378882414226,
+    "expected_p_descend": 3.184093451546131e-11
   },
   {
     "path": "<documents>/proxy studios/gladius/configuration",
@@ -4548,10 +4548,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.38230826192638595,
-    "expected_p_route": 0.4352669141417781,
-    "expected_p_full": 0.0009168127339902024,
-    "expected_p_descend": 1.3141141660319793e-09
+    "expected_p_text": 0.3242513091355467,
+    "expected_p_route": 0.38844838184314345,
+    "expected_p_full": 0.0010657172513114628,
+    "expected_p_descend": 6.016856133704712e-10
   },
   {
     "path": "<localappdata>/cd projekt red/cyberpunk 2077",
@@ -4581,10 +4581,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9019760713181302,
-    "expected_p_route": 0.9352919042252533,
-    "expected_p_full": 0.9025453975325354,
-    "expected_p_descend": 9.555196408167731e-12
+    "expected_p_text": 0.9255024732536149,
+    "expected_p_route": 0.8421175956549314,
+    "expected_p_full": 0.9450068829553104,
+    "expected_p_descend": 3.6862276986392475e-12
   },
   {
     "path": "<localappdata>/phantombrigade/settings",
@@ -4614,10 +4614,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.17854169167883183,
-    "expected_p_route": 0.1450132783239888,
-    "expected_p_full": 0.0201216308278458,
-    "expected_p_descend": 0.00029252718125193496
+    "expected_p_text": 0.252754057859976,
+    "expected_p_route": 0.2555121115684323,
+    "expected_p_full": 0.04961564602708053,
+    "expected_p_descend": 5.338844265755148e-06
   },
   {
     "path": "<locallow>/mcc",
@@ -4647,10 +4647,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.2544219820533675,
-    "expected_p_route": 0.03168012938718663,
-    "expected_p_full": 0.040135929188480385,
-    "expected_p_descend": 1.1768938641497361e-10
+    "expected_p_text": 0.16584004741969538,
+    "expected_p_route": 0.06671272542932827,
+    "expected_p_full": 0.1968057122863562,
+    "expected_p_descend": 1.3690257320302475e-10
   },
   {
     "path": "<locallow>/mcc/saved/config/windowsnoeditor",
@@ -4680,10 +4680,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.03638154149801607,
-    "expected_p_route": 0.016210679666097346,
-    "expected_p_full": 0.006046921738827595,
-    "expected_p_descend": 4.748417733206964e-07
+    "expected_p_text": 0.02836889975862698,
+    "expected_p_route": 0.018526560317848516,
+    "expected_p_full": 0.008141378764468162,
+    "expected_p_descend": 0.0013087271386283208
   },
   {
     "path": "<locallow>/mcc",
@@ -4713,10 +4713,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.2544219820533675,
-    "expected_p_route": 0.3721497059283209,
-    "expected_p_full": 0.03206239472425751,
-    "expected_p_descend": 1.2909220360373087e-19
+    "expected_p_text": 0.16584004741969538,
+    "expected_p_route": 0.1586869257152633,
+    "expected_p_full": 0.028564045818079278,
+    "expected_p_descend": 6.222291500509679e-17
   },
   {
     "path": "<localappdata>/mw5mercs/saved/config/windowsnoeditor",
@@ -4746,10 +4746,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.014891576956292563,
-    "expected_p_route": 0.011511321926279057,
-    "expected_p_full": 0.003924134469876175,
-    "expected_p_descend": 8.860360950866321e-13
+    "expected_p_text": 0.023502753663877024,
+    "expected_p_route": 0.016730744152716057,
+    "expected_p_full": 0.011212543252784974,
+    "expected_p_descend": 3.1899608766107133e-13
   },
   {
     "path": "<localappdata>/mw5mercs/saved/savedhotas/hotasmappings.remap",
@@ -4779,10 +4779,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.4742229484174088,
-    "expected_p_route": 0.13993249590842388,
-    "expected_p_full": 0.0115961714846856,
-    "expected_p_descend": 6.975772004169021e-13
+    "expected_p_text": 0.38648395283625975,
+    "expected_p_route": 0.2763518835015433,
+    "expected_p_full": 0.02119590835380118,
+    "expected_p_descend": 5.349747442547563e-13
   },
   {
     "path": "<localappdata>/bandai namco entertainment/tales of arise/config/windowsnoeditor",
@@ -4812,10 +4812,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.04814381985540515,
-    "expected_p_route": 0.025816003975232635,
-    "expected_p_full": 0.0012009375255854916,
-    "expected_p_descend": 9.987039469178457e-14
+    "expected_p_text": 0.05523151271077953,
+    "expected_p_route": 0.025271382407496143,
+    "expected_p_full": 0.0022298530977639818,
+    "expected_p_descend": 1.0977824421695637e-14
   },
   {
     "path": "<mygames>/mortalshell/dungeonhaven/saved/config/windowsnoeditor",
@@ -4845,10 +4845,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.06484533673995452,
-    "expected_p_route": 0.03453143455515955,
-    "expected_p_full": 0.005592946232239419,
-    "expected_p_descend": 4.079483754143232e-11
+    "expected_p_text": 0.050380253218253276,
+    "expected_p_route": 0.022573724093256566,
+    "expected_p_full": 0.005828135224760751,
+    "expected_p_descend": 1.298266681666253e-09
   },
   {
     "path": "<appdata>/kaiko/koa",
@@ -4878,10 +4878,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3098266878462697,
-    "expected_p_route": 0.29689110901600674,
-    "expected_p_full": 0.19748187523885175,
-    "expected_p_descend": 0.0759881209565098
+    "expected_p_text": 0.30558408474225,
+    "expected_p_route": 0.27607078877677205,
+    "expected_p_full": 0.4030629716440588,
+    "expected_p_descend": 0.02533096101277838
   },
   {
     "path": "<localappdata>/highmoon/saved/config/windowsnoeditor",
@@ -4911,10 +4911,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.02094439125171195,
-    "expected_p_route": 0.00805493360081158,
-    "expected_p_full": 0.00044274541477250614,
-    "expected_p_descend": 1.922243491337857e-12
+    "expected_p_text": 0.026778091023106607,
+    "expected_p_route": 0.012878643917338962,
+    "expected_p_full": 0.0009389935164064889,
+    "expected_p_descend": 1.5552748053027446e-14
   },
   {
     "path": "<appdata>/roaming/jagged alliance 3",
@@ -4944,10 +4944,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.7031496486906685,
-    "expected_p_route": 0.8751280423599778,
-    "expected_p_full": 0.0072751884413430196,
-    "expected_p_descend": 1.7567213990397818e-19
+    "expected_p_text": 0.5747555441032376,
+    "expected_p_route": 0.767036658841489,
+    "expected_p_full": 0.0030749598913204683,
+    "expected_p_descend": 8.932135205106783e-19
   },
   {
     "path": "<localappdata>/plagueproject/saved/config/windowsnoeditor",
@@ -4977,10 +4977,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.02156505518698502,
-    "expected_p_route": 0.009074138922494954,
-    "expected_p_full": 0.0009408477050366173,
-    "expected_p_descend": 1.5839285891388402e-20
+    "expected_p_text": 0.029731435198903006,
+    "expected_p_route": 0.022253145425717064,
+    "expected_p_full": 0.007024746962137623,
+    "expected_p_descend": 9.457804562256526e-21
   },
   {
     "path": "<localappdata>/team17/thymesia/saved/config/windowsnoeditor",
@@ -5010,10 +5010,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.02894381387311396,
-    "expected_p_route": 0.018954502574590703,
-    "expected_p_full": 0.0004557539489971729,
-    "expected_p_descend": 5.532163645965379e-16
+    "expected_p_text": 0.035832293333503656,
+    "expected_p_route": 0.026406588699354222,
+    "expected_p_full": 0.0008868323729500292,
+    "expected_p_descend": 5.449483811863943e-15
   },
   {
     "path": "<localappdata>/falcom/kuro",
@@ -5043,10 +5043,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3751563326643573,
-    "expected_p_route": 0.08987262183833229,
-    "expected_p_full": 0.6928545567627803,
-    "expected_p_descend": 1.1992101285959278e-11
+    "expected_p_text": 0.3552715509264182,
+    "expected_p_route": 0.11931348480834054,
+    "expected_p_full": 0.5012916961539999,
+    "expected_p_descend": 2.1926674499558774e-13
   },
   {
     "path": "<savedgames>/hades ii/globalsettingswin.sjson",
@@ -5076,10 +5076,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5876299910027468,
-    "expected_p_route": 0.7903930889447762,
-    "expected_p_full": 0.9226929263293399,
-    "expected_p_descend": 5.869319041612372e-09
+    "expected_p_text": 0.43410835695696864,
+    "expected_p_route": 0.655556846091309,
+    "expected_p_full": 0.9101547404072562,
+    "expected_p_descend": 2.445630206650212e-09
   },
   {
     "path": "<localappdata>/packages/supergiantgamesllc.hadesii_q53c1yqmx7pha/systemappdata/wgs",
@@ -5109,10 +5109,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.8920730151625761,
-    "expected_p_route": 0.9141582354706453,
-    "expected_p_full": 0.013049944301289435,
-    "expected_p_descend": 2.2427393751732955e-08
+    "expected_p_text": 0.8921314893846376,
+    "expected_p_route": 0.896579371233072,
+    "expected_p_full": 0.004210667448562208,
+    "expected_p_descend": 2.998557216782691e-09
   },
   {
     "path": "<localappdata>/belfry/saved/config/wingdkclient",
@@ -5142,10 +5142,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.01474674857062824,
-    "expected_p_route": 0.009547316953480352,
-    "expected_p_full": 0.0006065434265224713,
-    "expected_p_descend": 8.47084413118599e-14
+    "expected_p_text": 0.02386155735006949,
+    "expected_p_route": 0.02000343513756278,
+    "expected_p_full": 0.0012184602182868747,
+    "expected_p_descend": 3.54117998393032e-13
   },
   {
     "path": "<documents>/koeitecmo/dynasty warriors origins/ini/<uid>",
@@ -5175,10 +5175,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.8642565538738807,
-    "expected_p_route": 0.6687026177311526,
-    "expected_p_full": 0.01389270349430815,
-    "expected_p_descend": 2.2150276754778355e-13
+    "expected_p_text": 0.6162235711463748,
+    "expected_p_route": 0.2259674733693973,
+    "expected_p_full": 0.022209662332579597,
+    "expected_p_descend": 2.9490413953477662e-15
   },
   {
     "path": "<localappdata>/habitat/saved/config/windows",
@@ -5208,10 +5208,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.0031591918891730056,
-    "expected_p_route": 0.005712053761676603,
-    "expected_p_full": 0.001261788290172275,
-    "expected_p_descend": 2.9360754094360095e-19
+    "expected_p_text": 0.008794746750978636,
+    "expected_p_route": 0.008508317509082021,
+    "expected_p_full": 0.00792412854082405,
+    "expected_p_descend": 4.759703555212323e-19
   },
   {
     "path": "<localappdata>/while_we_wait_here/saved/config/windows",
@@ -5241,10 +5241,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.005195070624298004,
-    "expected_p_route": 0.0062794263997320195,
-    "expected_p_full": 0.0019405001761830468,
-    "expected_p_descend": 5.619841367442509e-10
+    "expected_p_text": 0.010623970024734761,
+    "expected_p_route": 0.009948313592108586,
+    "expected_p_full": 0.01886365263952671,
+    "expected_p_descend": 2.699229997620304e-08
   },
   {
     "path": "<localappdata>/swzerocompany/saved",
@@ -5274,10 +5274,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.1637158127316087,
-    "expected_p_route": 0.16298944403847496,
-    "expected_p_full": 0.002460801337586675,
-    "expected_p_descend": 5.798587821161597e-10
+    "expected_p_text": 0.1960310031709868,
+    "expected_p_route": 0.29692905856824103,
+    "expected_p_full": 0.006082705869692996,
+    "expected_p_descend": 0.0007714787324797276
   },
   {
     "path": "<xdgdata>/yacht club games/mina the hollower/gameprefs.yc",
@@ -5307,10 +5307,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3001555192009759,
-    "expected_p_route": 0.08464152257695913,
-    "expected_p_full": 0.10351568204271226,
-    "expected_p_descend": 3.0065210632837136e-18
+    "expected_p_text": 0.2866526841270672,
+    "expected_p_route": 0.06625238019974261,
+    "expected_p_full": 0.06728587661416272,
+    "expected_p_descend": 1.77642828721687e-17
   },
   {
     "path": "<localappdata>/little nightmares enhanced edition/saved/config/windowsnoeditor",
@@ -5340,10 +5340,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.08767797836937483,
-    "expected_p_route": 0.05357498745915857,
-    "expected_p_full": 0.0006472970883340388,
-    "expected_p_descend": 9.349865392211455e-16
+    "expected_p_text": 0.07435797742264834,
+    "expected_p_route": 0.05469588229914765,
+    "expected_p_full": 0.001612469772569181,
+    "expected_p_descend": 4.724468644658845e-13
   },
   {
     "path": "<savedgames>/thegamebakers/cairn_retail/persistent/player",
@@ -5373,10 +5373,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.7103444907786821,
-    "expected_p_route": 0.8032526817524642,
-    "expected_p_full": 0.0037928000472523104,
-    "expected_p_descend": 1.9348454637283847e-11
+    "expected_p_text": 0.2735216739550572,
+    "expected_p_route": 0.44128837635599677,
+    "expected_p_full": 0.003839342935932763,
+    "expected_p_descend": 9.851815915573538e-12
   },
   {
     "path": "<localappdata>/townfall/saved/config/windows",
@@ -5406,10 +5406,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.003288789159545943,
-    "expected_p_route": 0.0062794263997320195,
-    "expected_p_full": 0.0005097154672798927,
-    "expected_p_descend": 6.690668972453855e-15
+    "expected_p_text": 0.007303130525916779,
+    "expected_p_route": 0.007448773033636044,
+    "expected_p_full": 0.0016839935832921777,
+    "expected_p_descend": 8.675313308698795e-15
   },
   {
     "path": "<localappdata>/retrorewind/saved/config",
@@ -5439,10 +5439,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.020960366609611366,
-    "expected_p_route": 0.0054034839009777106,
-    "expected_p_full": 0.0004141945693507767,
-    "expected_p_descend": 2.064648611289205e-20
+    "expected_p_text": 0.04206348189647702,
+    "expected_p_route": 0.01436693625007764,
+    "expected_p_full": 0.004297508113601213,
+    "expected_p_descend": 6.941657601070941e-19
   },
   {
     "path": "<documents>/assassin's creed black flag resynced",
@@ -5472,10 +5472,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.7945024156533261,
-    "expected_p_route": 0.7161168613566036,
-    "expected_p_full": 0.0033995780012014785,
-    "expected_p_descend": 5.882882812208298e-15
+    "expected_p_text": 0.7489710405947204,
+    "expected_p_route": 0.7276227634337309,
+    "expected_p_full": 0.004496133550699166,
+    "expected_p_descend": 1.2861427006048761e-16
   },
   {
     "path": "<localappdata>/iris/saved_steam_<uid>]]/config/windows/|",
@@ -5505,10 +5505,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.1725103598031497,
-    "expected_p_route": 0.07302277438448948,
-    "expected_p_full": 0.009703824087521079,
-    "expected_p_descend": 0.0012774867736488097
+    "expected_p_text": 0.14312974913581575,
+    "expected_p_route": 0.10092438002198006,
+    "expected_p_full": 0.025393711635296874,
+    "expected_p_descend": 0.1336183513274031
   },
   {
     "path": "<savedgames>/kingdomcome2/profiles/default",
@@ -5538,10 +5538,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.8211473652316666,
-    "expected_p_route": 0.9217605234450819,
-    "expected_p_full": 0.2570900877249649,
-    "expected_p_descend": 2.931570783923454e-19
+    "expected_p_text": 0.72375155722466,
+    "expected_p_route": 0.766617236827409,
+    "expected_p_full": 0.20638172486431963,
+    "expected_p_descend": 1.8338333595995613e-17
   },
   {
     "path": "<xdgconfig>/unity3d/osmoticstudios/orwell/prefs",
@@ -5571,10 +5571,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.26278565021638994,
-    "expected_p_route": 0.04301604790658846,
-    "expected_p_full": 0.007848465987976757,
-    "expected_p_descend": 6.015186035209615e-07
+    "expected_p_text": 0.19576225548086437,
+    "expected_p_route": 0.032026980245087704,
+    "expected_p_full": 0.006527552638938693,
+    "expected_p_descend": 3.572050843414527e-09
   },
   {
     "path": "<mygames>/a plague tale requiem/enginesettings",
@@ -5604,10 +5604,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.6281654633604347,
-    "expected_p_route": 0.8412426735082239,
-    "expected_p_full": 0.005313322313821225,
-    "expected_p_descend": 1.088428863471231e-07
+    "expected_p_text": 0.3372445434013838,
+    "expected_p_route": 0.6112597446064388,
+    "expected_p_full": 0.0027386199648188896,
+    "expected_p_descend": 1.0965874441075753e-08
   },
   {
     "path": "<appdata>/a plague tale requiem/enginesettings",
@@ -5637,10 +5637,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5668481267045485,
-    "expected_p_route": 0.8230789598929176,
-    "expected_p_full": 0.7185511658625346,
-    "expected_p_descend": 0.9871419529051924
+    "expected_p_text": 0.35383564826053904,
+    "expected_p_route": 0.6225162922877985,
+    "expected_p_full": 0.10523526338360242,
+    "expected_p_descend": 0.7234851633923088
   },
   {
     "path": "<documents>/timberborn/playerdata",
@@ -5670,10 +5670,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6838270254688683,
-    "expected_p_route": 0.7779458260825873,
-    "expected_p_full": 0.1911413280681088,
-    "expected_p_descend": 0.9016484761293073
+    "expected_p_text": 0.5526866326387012,
+    "expected_p_route": 0.6888382906719244,
+    "expected_p_full": 0.2535328215265141,
+    "expected_p_descend": 0.7103858599969063
   },
   {
     "path": "<mygames>/ghost recon wildlands",
@@ -5703,10 +5703,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.743323528616817,
-    "expected_p_route": 0.17792636562070618,
-    "expected_p_full": 0.0024070808800999133,
-    "expected_p_descend": 2.4642686590489046e-07
+    "expected_p_text": 0.6766605860967951,
+    "expected_p_route": 0.10109645330219007,
+    "expected_p_full": 0.003752137688905821,
+    "expected_p_descend": 1.1863415024383283e-06
   },
   {
     "path": "<localappdata>/bloodstainedrotn/saved/config/windowsnoeditor",
@@ -5736,10 +5736,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.019520559830541368,
-    "expected_p_route": 0.01493313399941497,
-    "expected_p_full": 0.0019763586587574914,
-    "expected_p_descend": 8.50191622123833e-21
+    "expected_p_text": 0.0322063142220275,
+    "expected_p_route": 0.021807301316774448,
+    "expected_p_full": 0.0051954589683339755,
+    "expected_p_descend": 4.943218981599719e-19
   },
   {
     "path": "<localappdata>/gears5/saved/config/pc",
@@ -5769,10 +5769,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.054288503772498733,
-    "expected_p_route": 0.020104822713576682,
-    "expected_p_full": 0.002729117106639583,
-    "expected_p_descend": 2.251168463814955e-09
+    "expected_p_text": 0.08529595248019234,
+    "expected_p_route": 0.09654502776580072,
+    "expected_p_full": 0.02202972267043226,
+    "expected_p_descend": 8.111433625706455e-06
   },
   {
     "path": "<localappdata>/packages/microsoft.halifaxbasegame_8wekyb3d8bbwe/settings",
@@ -5802,10 +5802,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.13993541286630307,
-    "expected_p_route": 0.05904273696295448,
-    "expected_p_full": 0.051125308151634706,
-    "expected_p_descend": 3.1522616454421596e-08
+    "expected_p_text": 0.21494550211472963,
+    "expected_p_route": 0.0887048383691315,
+    "expected_p_full": 0.16379288055208763,
+    "expected_p_descend": 6.272883160087819e-10
   },
   {
     "path": "<mygames>/octopath_traveler/config/windowsnoeditor",
@@ -5835,10 +5835,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.03902876500493908,
-    "expected_p_route": 0.008409264873793313,
-    "expected_p_full": 0.0012364673815417216,
-    "expected_p_descend": 2.4467081932222776e-20
+    "expected_p_text": 0.036900328830945524,
+    "expected_p_route": 0.014619855223726969,
+    "expected_p_full": 0.007780114479426766,
+    "expected_p_descend": 1.4267832846135055e-19
   },
   {
     "path": "<localappdata>/thequarry/saved/config/windowsnoeditor",
@@ -5868,10 +5868,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.018582678025499264,
-    "expected_p_route": 0.013212711312322514,
-    "expected_p_full": 0.0003583067538880247,
-    "expected_p_descend": 5.853839336446212e-16
+    "expected_p_text": 0.02156006236922612,
+    "expected_p_route": 0.017613785171426255,
+    "expected_p_full": 0.0010016724517858593,
+    "expected_p_descend": 6.797630670735853e-16
   },
   {
     "path": "<gamedir>/saintsrow/sr5",
@@ -5901,10 +5901,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.547474182639799,
-    "expected_p_route": 0.45534348752723985,
-    "expected_p_full": 0.10029319773402298,
-    "expected_p_descend": 0.24040320185358025
+    "expected_p_text": 0.47396011145161443,
+    "expected_p_route": 0.4959894218994886,
+    "expected_p_full": 0.1339020964486102,
+    "expected_p_descend": 0.00303477524607704
   },
   {
     "path": "<locallow>/thqnordic/saintsrow",
@@ -5934,10 +5934,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.45464102188014344,
-    "expected_p_route": 0.6508281932121769,
-    "expected_p_full": 0.9209175804267278,
-    "expected_p_descend": 3.4883404894226944e-12
+    "expected_p_text": 0.28298045361297763,
+    "expected_p_route": 0.5112997539507026,
+    "expected_p_full": 0.9393681081652548,
+    "expected_p_descend": 2.3967347610760106e-13
   },
   {
     "path": "<localappdata>/beatshooter/saved/config/windowsnoeditor",
@@ -5967,10 +5967,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.025205017287312587,
-    "expected_p_route": 0.00931185917734638,
-    "expected_p_full": 0.0020409947033415052,
-    "expected_p_descend": 5.780961613067039e-14
+    "expected_p_text": 0.03076265656577761,
+    "expected_p_route": 0.012156673756057293,
+    "expected_p_full": 0.0067368735398297425,
+    "expected_p_descend": 3.172809496222934e-16
   },
   {
     "path": "<locallow>/excellent rectangle/tape to tape/config.es3",
@@ -6000,10 +6000,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.5694556915937024,
-    "expected_p_route": 0.8438901709143718,
-    "expected_p_full": 0.017125164801159866,
-    "expected_p_descend": 4.001613917156596e-14
+    "expected_p_text": 0.3985586037381784,
+    "expected_p_route": 0.6793543894125195,
+    "expected_p_full": 0.034338160664786864,
+    "expected_p_descend": 3.956824508185075e-15
   },
   {
     "path": "<locallow>/excellent rectangle/tape to tape/gameplaysettings.es3",
@@ -6033,10 +6033,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6913887889941228,
-    "expected_p_route": 0.8625630466108324,
-    "expected_p_full": 0.9735503085275993,
-    "expected_p_descend": 1.411531277572834e-18
+    "expected_p_text": 0.4286881581409142,
+    "expected_p_route": 0.6008982422707789,
+    "expected_p_full": 0.9753556520808171,
+    "expected_p_descend": 1.7371253899319618e-17
   },
   {
     "path": "<localappdata>/gunbrella/gun_mods.data",
@@ -6066,10 +6066,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.17835170166085962,
-    "expected_p_route": 0.3530743821418872,
-    "expected_p_full": 0.03208578337062576,
-    "expected_p_descend": 2.8668093677176833e-19
+    "expected_p_text": 0.19507658313713727,
+    "expected_p_route": 0.42713971210326335,
+    "expected_p_full": 0.04060577377731243,
+    "expected_p_descend": 9.246555734228212e-18
   },
   {
     "path": "<localappdata>/gunbrella/options.data",
@@ -6099,10 +6099,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.28069619147705976,
-    "expected_p_route": 0.09178676383427889,
-    "expected_p_full": 0.3667969069783972,
-    "expected_p_descend": 0.0017660173428845286
+    "expected_p_text": 0.26917619673956383,
+    "expected_p_route": 0.1293685268312451,
+    "expected_p_full": 0.414274760701826,
+    "expected_p_descend": 0.004127317238659943
   },
   {
     "path": "<localappdata>/luto/saved/config/windows",
@@ -6132,10 +6132,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.0018504352478918371,
-    "expected_p_route": 0.006083806093014843,
-    "expected_p_full": 0.0006962429788604546,
-    "expected_p_descend": 6.343943743134302e-16
+    "expected_p_text": 0.005019433737175388,
+    "expected_p_route": 0.007448773033636044,
+    "expected_p_full": 0.0017908615781944497,
+    "expected_p_descend": 8.606525625852835e-19
   },
   {
     "path": "<mygames>/bravely_default_ii/steam/<uid>/saved/config",
@@ -6165,10 +6165,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.15167128516370082,
-    "expected_p_route": 0.06413522693807082,
-    "expected_p_full": 0.002559779668489479,
-    "expected_p_descend": 3.4163688771792217e-16
+    "expected_p_text": 0.09593363790454956,
+    "expected_p_route": 0.07786764108905592,
+    "expected_p_full": 0.0032379358667993683,
+    "expected_p_descend": 1.7718546982074532e-17
   },
   {
     "path": "<gamedir>/story of seasons pioneers of olive town/config",
@@ -6198,10 +6198,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3631954112880545,
-    "expected_p_route": 0.2871082203654789,
-    "expected_p_full": 0.006806551596990189,
-    "expected_p_descend": 1.7328231828891879e-19
+    "expected_p_text": 0.1806478451304283,
+    "expected_p_route": 0.20515623762898938,
+    "expected_p_full": 0.022071803758938417,
+    "expected_p_descend": 2.6249132742948658e-18
   },
   {
     "path": "<localappdata>/codevein2/saved/config/windows",
@@ -6231,10 +6231,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.0022414072518605064,
-    "expected_p_route": 0.006202881846677306,
-    "expected_p_full": 0.001637844938952858,
-    "expected_p_descend": 2.0880406148528213e-11
+    "expected_p_text": 0.00469759062794324,
+    "expected_p_route": 0.006390401893501266,
+    "expected_p_full": 0.012514732325800755,
+    "expected_p_descend": 2.988579412639016e-10
   },
   {
     "path": "<appdata>/warner bros. interactive entertainment/lego city undercover",
@@ -6264,10 +6264,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6613455351615135,
-    "expected_p_route": 0.8479468595326373,
-    "expected_p_full": 0.5838037409893105,
-    "expected_p_descend": 0.9949142598840522
+    "expected_p_text": 0.6560197707285884,
+    "expected_p_route": 0.7721155520575305,
+    "expected_p_full": 0.41581907318695954,
+    "expected_p_descend": 0.9654966725447561
   },
   {
     "path": "<savedgames>/frontier developments/planet zoo/<uid>/config",
@@ -6297,10 +6297,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.4068611945232349,
-    "expected_p_route": 0.2979281536339687,
-    "expected_p_full": 0.02058714123706821,
-    "expected_p_descend": 2.6342265052149076e-19
+    "expected_p_text": 0.12905474272307713,
+    "expected_p_route": 0.09940793223103901,
+    "expected_p_full": 0.020883407345611563,
+    "expected_p_descend": 3.730482100354031e-19
   },
   {
     "path": "<localappdata>/frontier developments/planet zoo",
@@ -6330,10 +6330,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.21714383370067802,
-    "expected_p_route": 0.4454532997149897,
-    "expected_p_full": 0.7807168459855484,
-    "expected_p_descend": 0.0007906150069326872
+    "expected_p_text": 0.10744427598391044,
+    "expected_p_route": 0.1860926023633132,
+    "expected_p_full": 0.833666312900835,
+    "expected_p_descend": 5.08851074093626e-06
   },
   {
     "path": "<other>/%localappdata%/bbqgame/saved/config",
@@ -6363,10 +6363,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.06357105722853894,
-    "expected_p_route": 0.007055188881140471,
-    "expected_p_full": 0.005639311952932688,
-    "expected_p_descend": 2.2498016808344125e-14
+    "expected_p_text": 0.1182938127053933,
+    "expected_p_route": 0.0396576249636547,
+    "expected_p_full": 0.008843390727609384,
+    "expected_p_descend": 2.32586353029159e-16
   },
   {
     "path": "<localappdata>/solarpunk/saved/config/windows",
@@ -6396,10 +6396,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.0044024062596594886,
-    "expected_p_route": 0.0062794263997320195,
-    "expected_p_full": 0.0035070327471142643,
-    "expected_p_descend": 1.6713748285230813e-08
+    "expected_p_text": 0.008612626403183509,
+    "expected_p_route": 0.008191661411300146,
+    "expected_p_full": 0.014505454570137208,
+    "expected_p_descend": 3.2320185853773994e-12
   },
   {
     "path": "<localappdata>/solarpunk/saved/config/wingdk",
@@ -6429,10 +6429,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.008408677112650947,
-    "expected_p_route": 0.0062794263997320195,
-    "expected_p_full": 0.0013228318885230902,
-    "expected_p_descend": 3.86969171620426e-13
+    "expected_p_text": 0.011779916544638419,
+    "expected_p_route": 0.010707334280179592,
+    "expected_p_full": 0.0046452421452662625,
+    "expected_p_descend": 3.2320185853773994e-12
   },
   {
     "path": "<documents>/assassin's creed origins",
@@ -6462,10 +6462,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5403650375243872,
-    "expected_p_route": 0.7721358685930219,
-    "expected_p_full": 0.9053122289265817,
-    "expected_p_descend": 3.434716695358253e-10
+    "expected_p_text": 0.5052526303914447,
+    "expected_p_route": 0.7673262143222955,
+    "expected_p_full": 0.9549907895561178,
+    "expected_p_descend": 6.115823801220654e-13
   },
   {
     "path": "<localappdata>/packages/giantssoftware.farmingsimulator25pc_fa8jxm5fj0esw/localcache/local",
@@ -6495,10 +6495,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.0963187237796382,
-    "expected_p_route": 0.012284462334482243,
-    "expected_p_full": 0.00038451580821976654,
-    "expected_p_descend": 2.1292829205693726e-16
+    "expected_p_text": 0.09772631738043232,
+    "expected_p_route": 0.046489236195675666,
+    "expected_p_full": 0.0018630283217356373,
+    "expected_p_descend": 1.1795519653840276e-17
   },
   {
     "path": "<localappdata>/astro/saved/config/wingdk",
@@ -6528,10 +6528,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.010559395727230445,
-    "expected_p_route": 0.008120783732854577,
-    "expected_p_full": 0.0003510977920247259,
-    "expected_p_descend": 1.7001950172858266e-15
+    "expected_p_text": 0.014901393346523701,
+    "expected_p_route": 0.011519531155433863,
+    "expected_p_full": 0.0010747791746916935,
+    "expected_p_descend": 1.2685402146123041e-15
   },
   {
     "path": "<localappdata>/astro/saved/config/windowsnoeditor",
@@ -6561,10 +6561,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.031087704496308738,
-    "expected_p_route": 0.01962884141671615,
-    "expected_p_full": 0.004462857214066312,
-    "expected_p_descend": 1.739213779043229e-20
+    "expected_p_text": 0.03414763994040551,
+    "expected_p_route": 0.021162030871013933,
+    "expected_p_full": 0.004949445454832382,
+    "expected_p_descend": 1.0010017106407905e-19
   },
   {
     "path": "<xdgconfig>/unity3d/awesome games studio/fury unleashed",
@@ -6594,9 +6594,9 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6661269566565295,
-    "expected_p_route": 0.8501573275661374,
-    "expected_p_full": 0.9948365118952855,
-    "expected_p_descend": 1.1317465996606753e-19
+    "expected_p_text": 0.6270873904019513,
+    "expected_p_route": 0.813999091605038,
+    "expected_p_full": 0.9978925061887628,
+    "expected_p_descend": 2.888992262395672e-19
   }
 ]

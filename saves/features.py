@@ -12,7 +12,7 @@ from typing import Dict, Iterable, List, Optional, Tuple
 
 NUM_HASH_BUCKETS = 16384
 FEATURE_SCHEMA_VERSION = 4
-MODEL_BUILD_ID = 202612293
+MODEL_BUILD_ID = 202612301
 
 # ---- canonical root kinds (indices must match rust/src/features.rs)
 ROOT_UNKNOWN = 0
