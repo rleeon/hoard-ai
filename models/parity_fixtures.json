@@ -27,10 +27,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9213854858462314,
-    "expected_p_route": 0.4910542347889669,
-    "expected_p_full": 0.4522494277101982,
-    "expected_p_descend": 1.3606634731657231e-12
+    "expected_p_text": 0.9366469875017734,
+    "expected_p_route": 0.7344618139225453,
+    "expected_p_full": 0.27260456414131534,
+    "expected_p_descend": 8.849786177681819e-11
   },
   {
     "path": "<documents>/paradox interactive/age of wonders planetfall/saves",
@@ -60,10 +60,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8526232238205353,
-    "expected_p_route": 0.9107478590050774,
-    "expected_p_full": 0.9985622684289645,
-    "expected_p_descend": 5.045505397354358e-13
+    "expected_p_text": 0.9165209491774823,
+    "expected_p_route": 0.9781693915846756,
+    "expected_p_full": 0.9998764395956112,
+    "expected_p_descend": 6.662345532473797e-12,
+    "files": [
+      [
+        "options",
+        0
+      ],
+      [
+        "world1.db",
+        112648
+      ]
+    ]
   },
   {
     "path": "<documents>/remedy/americannightmare",
@@ -93,10 +103,24 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.6680417602732501,
-    "expected_p_route": 0.7406608746997972,
-    "expected_p_full": 0.9982688354689543,
-    "expected_p_descend": 1.1244835537844768e-18
+    "expected_p_text": 0.755753656937701,
+    "expected_p_route": 0.8234308867568729,
+    "expected_p_full": 0.9998717433113936,
+    "expected_p_descend": 5.115113205535984e-18,
+    "files": [
+      [
+        "slot_1/profile.bak",
+        0
+      ],
+      [
+        "76561198000000001/data_backup2.ini",
+        120567
+      ],
+      [
+        "Saves/autosave4.json",
+        225296
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -126,10 +150,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.17809854188014645,
-    "expected_p_route": 0.38721870863404406,
-    "expected_p_full": 0.9951441576839538,
-    "expected_p_descend": 2.672261828373007e-14
+    "expected_p_text": 0.19170928697481615,
+    "expected_p_route": 0.30233662134335043,
+    "expected_p_full": 0.9848830958838811,
+    "expected_p_descend": 9.455431873936289e-14
   },
   {
     "path": "<home>/.frictionalgames/amnesia/pig",
@@ -159,10 +183,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7153448231360771,
-    "expected_p_route": 0.10581285676471297,
-    "expected_p_full": 0.9745704023362192,
-    "expected_p_descend": 2.735894560083041e-13
+    "expected_p_text": 0.6820981407887058,
+    "expected_p_route": 0.14129102332292573,
+    "expected_p_full": 0.9599009510081713,
+    "expected_p_descend": 6.406745845021689e-15,
+    "files": [
+      [
+        "Saves/autosave.log",
+        0
+      ],
+      [
+        "Player4",
+        136405
+      ],
+      [
+        "Saves/world8.json",
+        241134
+      ],
+      [
+        "save12.dat",
+        345863
+      ],
+      [
+        "Saves/セーブ3.sav",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/asgardsfall/save files",
@@ -192,10 +238,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8704153828679427,
-    "expected_p_route": 0.9186494155712767,
-    "expected_p_full": 0.9977897609108657,
-    "expected_p_descend": 1.005131316299887e-18
+    "expected_p_text": 0.8987547046267744,
+    "expected_p_route": 0.9770126257667049,
+    "expected_p_full": 0.9999410113629439,
+    "expected_p_descend": 2.5674795741422465e-20,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/world.ini",
+        0
+      ],
+      [
+        "76561198000000001/slot5.ini",
+        144324
+      ],
+      [
+        "save10.ini",
+        249053
+      ],
+      [
+        "94f078e7d8354e7a/logs/data_backup2.ini",
+        353782
+      ],
+      [
+        "76561198000000001/セーブ7.ini",
+        0
+      ],
+      [
+        "crash12.ini",
+        563240
+      ]
+    ]
   },
   {
     "path": "<localappdata>/ubisoft/assassin's creed black flag resynced/save",
@@ -225,10 +297,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9367351965546068,
-    "expected_p_route": 0.9193113399475361,
-    "expected_p_full": 0.8228288489513584,
-    "expected_p_descend": 2.8231861860561255e-14
+    "expected_p_text": 0.9739921887733818,
+    "expected_p_route": 0.9841512604164626,
+    "expected_p_full": 0.9876650284677825,
+    "expected_p_descend": 8.834634649808632e-14
   },
   {
     "path": "<localappdata>/astlibra/save",
@@ -258,10 +330,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7606762385050004,
-    "expected_p_route": 0.8949350238984073,
-    "expected_p_full": 0.9987052618375346,
-    "expected_p_descend": 1.3231265134388549e-17
+    "expected_p_text": 0.8717473181151204,
+    "expected_p_route": 0.9533936676264253,
+    "expected_p_full": 0.9999526599173502,
+    "expected_p_descend": 6.526732736288509e-18,
+    "files": [
+      [
+        "config",
+        0
+      ],
+      [
+        "autosave7.ini",
+        160162
+      ],
+      [
+        "options1.png",
+        264891
+      ],
+      [
+        "crash8.db",
+        369620
+      ],
+      [
+        "セーブ2.dat",
+        0
+      ],
+      [
+        "data_backup9",
+        579078
+      ],
+      [
+        "save3.ini",
+        683807
+      ],
+      [
+        "slot10.png",
+        788536
+      ]
+    ]
   },
   {
     "path": "<localappdata>/astro/saved/savegames",
@@ -291,10 +397,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.940222481745946,
-    "expected_p_route": 0.8423945169675688,
-    "expected_p_full": 0.9967229770810887,
-    "expected_p_descend": 2.7559788360454494e-15
+    "expected_p_text": 0.9717388046214176,
+    "expected_p_route": 0.9405485594721137,
+    "expected_p_full": 0.9998910327583119,
+    "expected_p_descend": 5.323336506030029e-15,
+    "files": [
+      [
+        "slot_1/slot.sav",
+        0
+      ],
+      [
+        "76561198000000001/profile8",
+        168081
+      ],
+      [
+        "Saves/config3.save",
+        272810
+      ],
+      [
+        "94f078e7d8354e7a/logs/options11.db",
+        377539
+      ],
+      [
+        "セーブ6.json",
+        0
+      ],
+      [
+        "save1.ini",
+        586997
+      ],
+      [
+        "slot_1/world9.bak",
+        691726
+      ],
+      [
+        "76561198000000001/Player4.dat",
+        796455
+      ],
+      [
+        "Saves/autosave12.log",
+        0
+      ]
+    ]
   },
   {
     "path": "<locallow>/atomteam/atom",
@@ -324,10 +468,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8609566713620423,
-    "expected_p_route": 0.7595577633178618,
-    "expected_p_full": 0.9960976388446451,
-    "expected_p_descend": 5.774021922406314e-15
+    "expected_p_text": 0.9034149785505823,
+    "expected_p_route": 0.9258422630990553,
+    "expected_p_full": 0.9985355457193996,
+    "expected_p_descend": 1.829547314981913e-17
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -357,10 +501,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.17809854188014645,
-    "expected_p_route": 0.3553136380993729,
-    "expected_p_full": 0.9922510140077758,
-    "expected_p_descend": 1.0639702430624156e-11
+    "expected_p_text": 0.19170928697481615,
+    "expected_p_route": 0.30233662134335043,
+    "expected_p_full": 0.9852136593207574,
+    "expected_p_descend": 1.1998649587873126e-12,
+    "files": [
+      [
+        "Saves/Player.sav",
+        0
+      ],
+      [
+        "crash10.ini",
+        183919
+      ]
+    ]
   },
   {
     "path": "<savedgames>/beyond good & evil - 20th anniversary edition",
@@ -390,10 +544,24 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.7097980518078922,
-    "expected_p_route": 0.7283671188023993,
-    "expected_p_full": 0.9423524957152913,
-    "expected_p_descend": 0.007235111471272723
+    "expected_p_text": 0.7086416351471407,
+    "expected_p_route": 0.7495783007341328,
+    "expected_p_full": 0.9965741399844691,
+    "expected_p_descend": 0.017585560957657013,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/save",
+        0
+      ],
+      [
+        "76561198000000001/config11.db",
+        191838
+      ],
+      [
+        "data_backup9.ini",
+        296567
+      ]
+    ]
   },
   {
     "path": "<localappdata>/bloodstainedrotn/saved/savegames",
@@ -423,10 +591,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.912660228911501,
-    "expected_p_route": 0.8252665507599145,
-    "expected_p_full": 0.9842301562183849,
-    "expected_p_descend": 3.973501715462205e-11
+    "expected_p_text": 0.9461112899512892,
+    "expected_p_route": 0.9105710405653237,
+    "expected_p_full": 0.9978311114046206,
+    "expected_p_descend": 4.505394451274145e-09
   },
   {
     "path": "<appdata>/blue-revolver-double-action",
@@ -456,10 +624,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.619596478835181,
-    "expected_p_route": 0.7555916083885136,
-    "expected_p_full": 0.9977367667771381,
-    "expected_p_descend": 6.917776852387206e-15
+    "expected_p_text": 0.46302970208995897,
+    "expected_p_route": 0.7027415058656566,
+    "expected_p_full": 0.9997661062047272,
+    "expected_p_descend": 5.322654614221425e-17,
+    "files": [
+      [
+        "profile.ini",
+        0
+      ],
+      [
+        "data_backup",
+        207676
+      ],
+      [
+        "autosave.dat",
+        312405
+      ],
+      [
+        "world.db",
+        417134
+      ],
+      [
+        "セーブ.png",
+        0
+      ]
+    ]
   },
   {
     "path": "<locallow>/stress level zero/bonelab/saves",
@@ -489,10 +679,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9241522541361483,
-    "expected_p_route": 0.9085594663481815,
-    "expected_p_full": 0.997025940230698,
-    "expected_p_descend": 9.409470905034962e-12
+    "expected_p_text": 0.9637490016134361,
+    "expected_p_route": 0.9840349404305953,
+    "expected_p_full": 0.9998292621504806,
+    "expected_p_descend": 1.9334796808176842e-12,
+    "files": [
+      [
+        "slot_1/data_backup.log",
+        0
+      ],
+      [
+        "76561198000000001/options1",
+        215595
+      ],
+      [
+        "Saves/Player2.json",
+        320324
+      ],
+      [
+        "94f078e7d8354e7a/logs/slot3.dat",
+        425053
+      ],
+      [
+        "セーブ4.sav",
+        0
+      ],
+      [
+        "autosave5.db",
+        634511
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -522,10 +738,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.17809854188014645,
-    "expected_p_route": 0.3174775837618252,
-    "expected_p_full": 0.9902885691416039,
-    "expected_p_descend": 4.169762048566295e-11
+    "expected_p_text": 0.19170928697481615,
+    "expected_p_route": 0.2743816391144043,
+    "expected_p_full": 0.9951259559312402,
+    "expected_p_descend": 6.249275499152618e-11
   },
   {
     "path": "<mygames>/bravely_default_ii/steam/<uid>/saved/savegames",
@@ -555,10 +771,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9096195999790049,
-    "expected_p_route": 0.802449863153788,
-    "expected_p_full": 0.966552629269394,
-    "expected_p_descend": 4.2084049574161813e-10
+    "expected_p_text": 0.9648747300411054,
+    "expected_p_route": 0.9116956091581258,
+    "expected_p_full": 0.9991740679876586,
+    "expected_p_descend": 5.707073510241095e-09,
+    "files": [
+      [
+        "Saves/world.bak",
+        0
+      ],
+      [
+        "slot3.db",
+        231433
+      ],
+      [
+        "Saves/save6.sav",
+        336162
+      ],
+      [
+        "data_backup9.dat",
+        440891
+      ],
+      [
+        "Saves/セーブ12.json",
+        0
+      ],
+      [
+        "crash2",
+        650349
+      ],
+      [
+        "Saves/options5.log",
+        755078
+      ],
+      [
+        "autosave8.ini",
+        859807
+      ]
+    ]
   },
   {
     "path": "<home>/brawlhallareplays",
@@ -588,10 +838,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7414480546236517,
-    "expected_p_route": 0.7207470927904202,
-    "expected_p_full": 0.9833571801001514,
-    "expected_p_descend": 2.7081301723324555e-19
+    "expected_p_text": 0.7209239379136405,
+    "expected_p_route": 0.8159113809891362,
+    "expected_p_full": 0.9953700531668223,
+    "expected_p_descend": 1.6064290758055079e-19,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/セーブ",
+        0
+      ],
+      [
+        "76561198000000001/セーブ4.ini",
+        239352
+      ],
+      [
+        "セーブ8.png",
+        344081
+      ],
+      [
+        "94f078e7d8354e7a/logs/セーブ12.db",
+        448810
+      ],
+      [
+        "76561198000000001/セーブ3.dat",
+        0
+      ],
+      [
+        "セーブ7",
+        658268
+      ],
+      [
+        "94f078e7d8354e7a/logs/セーブ11.ini",
+        762997
+      ],
+      [
+        "76561198000000001/セーブ2.png",
+        867726
+      ],
+      [
+        "セーブ6.db",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/brickadia/saved",
@@ -621,10 +909,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.20035731413316366,
-    "expected_p_route": 0.2987393835072266,
-    "expected_p_full": 0.8532129841692412,
-    "expected_p_descend": 1.4898400035884715e-12
+    "expected_p_text": 0.19113485287985885,
+    "expected_p_route": 0.25891236070471596,
+    "expected_p_full": 0.9032644700848966,
+    "expected_p_descend": 1.2368478201637506e-10
   },
   {
     "path": "<appdata>/brotato/<uid>",
@@ -654,10 +942,20 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.7578236675569723,
-    "expected_p_route": 0.7631067313270056,
-    "expected_p_full": 0.97901875551785,
-    "expected_p_descend": 7.210342711883496e-17
+    "expected_p_text": 0.8729153277880932,
+    "expected_p_route": 0.8857114585155722,
+    "expected_p_full": 0.9997327213975445,
+    "expected_p_descend": 3.554340948175369e-17,
+    "files": [
+      [
+        "slot.db",
+        0
+      ],
+      [
+        "profile6",
+        255190
+      ]
+    ]
   },
   {
     "path": "<xdgdata>/brotato/<uid>",
@@ -687,10 +985,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6474558719640332,
-    "expected_p_route": 0.12455355697890828,
-    "expected_p_full": 0.538992111986641,
-    "expected_p_descend": 3.508495617598281e-17
+    "expected_p_text": 0.8097682684371204,
+    "expected_p_route": 0.3125169173059526,
+    "expected_p_full": 0.9903460766350852,
+    "expected_p_descend": 3.176011553487608e-18,
+    "files": [
+      [
+        "slot_1/crash.sav",
+        0
+      ],
+      [
+        "76561198000000001/save7.ini",
+        263109
+      ],
+      [
+        "Saves/profile1.sav",
+        367838
+      ]
+    ]
   },
   {
     "path": "<locallow>/wombat brawler/cast n chill/journals",
@@ -720,10 +1032,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5786618742942452,
-    "expected_p_route": 0.7572955713202085,
-    "expected_p_full": 0.9816160792442691,
-    "expected_p_descend": 1.1551869911668558e-08
+    "expected_p_text": 0.7066900222728171,
+    "expected_p_route": 0.8619550085395346,
+    "expected_p_full": 0.9948964680718364,
+    "expected_p_descend": 1.922227183712112e-08
   },
   {
     "path": "<xdgconfig>/unity3d/freehold games/cavesofqud/synced/saves",
@@ -753,10 +1065,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9380980065499013,
-    "expected_p_route": 0.9329725404179842,
-    "expected_p_full": 0.9898045252948331,
-    "expected_p_descend": 8.242979435274494e-15
+    "expected_p_text": 0.9576817350626978,
+    "expected_p_route": 0.9798834925547611,
+    "expected_p_full": 0.9995435350879518,
+    "expected_p_descend": 2.0557369782717043e-13,
+    "files": [
+      [
+        "Saves/save.bak",
+        0
+      ],
+      [
+        "config9.ini",
+        278947
+      ],
+      [
+        "Saves/data_backup5.json",
+        383676
+      ],
+      [
+        "Player1.db",
+        488405
+      ],
+      [
+        "Saves/セーブ10.save",
+        0
+      ]
+    ]
   },
   {
     "path": "<macappsupport>/com.freeholdgames.cavesofqud/synced/saves",
@@ -786,10 +1120,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9253191630535478,
-    "expected_p_route": 0.963262818726208,
-    "expected_p_full": 0.9888664665454143,
-    "expected_p_descend": 2.3895769608736596e-14
+    "expected_p_text": 0.9319108838693707,
+    "expected_p_route": 0.9800294608904085,
+    "expected_p_full": 0.9994512563173368,
+    "expected_p_descend": 1.0106983826753007e-13,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/options.ini",
+        0
+      ],
+      [
+        "76561198000000001/world10",
+        286866
+      ],
+      [
+        "crash7.dat",
+        391595
+      ],
+      [
+        "94f078e7d8354e7a/logs/profile4.db",
+        496324
+      ],
+      [
+        "76561198000000001/セーブ1.png",
+        0
+      ],
+      [
+        "Player11.ini",
+        705782
+      ]
+    ]
   },
   {
     "path": "<localappdata>/codevein2/saved/savegames",
@@ -819,10 +1179,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8508378794446754,
-    "expected_p_route": 0.8227124747955346,
-    "expected_p_full": 0.994904090212162,
-    "expected_p_descend": 5.146924737517356e-11
+    "expected_p_text": 0.9218237446566883,
+    "expected_p_route": 0.9105710405653237,
+    "expected_p_full": 0.997437159669147,
+    "expected_p_descend": 4.846878874649419e-12
   },
   {
     "path": "<savedgames>/cd projekt red/cyberpunk 2077",
@@ -852,10 +1212,44 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9605865826528719,
-    "expected_p_route": 0.8261501846325073,
-    "expected_p_full": 0.953447875968476,
-    "expected_p_descend": 1.1601532532419544e-08
+    "expected_p_text": 0.9910956222908934,
+    "expected_p_route": 0.96235901050265,
+    "expected_p_full": 0.9988267181925192,
+    "expected_p_descend": 1.1786159690121145e-07,
+    "files": [
+      [
+        "data_backup.ini",
+        0
+      ],
+      [
+        "options12.ini",
+        302704
+      ],
+      [
+        "Player11.ini",
+        407433
+      ],
+      [
+        "slot10.ini",
+        512162
+      ],
+      [
+        "セーブ9.ini",
+        0
+      ],
+      [
+        "autosave8.ini",
+        721620
+      ],
+      [
+        "profile7.ini",
+        826349
+      ],
+      [
+        "save6.ini",
+        931078
+      ]
+    ]
   },
   {
     "path": "<localappdata>/cygni/saved/savegames",
@@ -885,10 +1279,48 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8835014700178127,
-    "expected_p_route": 0.9177234337043513,
-    "expected_p_full": 0.9969321156317652,
-    "expected_p_descend": 2.547203883069889e-19
+    "expected_p_text": 0.9341516832349869,
+    "expected_p_route": 0.976891476611118,
+    "expected_p_full": 0.9999535256323847,
+    "expected_p_descend": 3.3318502424066866e-19,
+    "files": [
+      [
+        "slot_1/autosave.bak",
+        0
+      ],
+      [
+        "76561198000000001/Player.db",
+        310623
+      ],
+      [
+        "Saves/world.sav",
+        415352
+      ],
+      [
+        "94f078e7d8354e7a/logs/save.dat",
+        520081
+      ],
+      [
+        "セーブ.json",
+        0
+      ],
+      [
+        "options",
+        729539
+      ],
+      [
+        "slot_1/config.log",
+        834268
+      ],
+      [
+        "76561198000000001/profile.ini",
+        938997
+      ],
+      [
+        "Saves/slot.save",
+        0
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/win64_save",
@@ -918,10 +1350,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9747300637262388,
-    "expected_p_route": 0.8201542478131362,
-    "expected_p_full": 0.9736191204299816,
-    "expected_p_descend": 4.1700076930654223e-14
+    "expected_p_text": 0.978539975747742,
+    "expected_p_route": 0.87150578050149,
+    "expected_p_full": 0.9189746400932687,
+    "expected_p_descend": 4.6051374320590606e-14
   },
   {
     "path": "<mygames>/distance/profiles",
@@ -951,10 +1383,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5840212287759238,
-    "expected_p_route": 0.37945374110541713,
-    "expected_p_full": 0.9735386144187561,
-    "expected_p_descend": 1.0875623783921501e-17
+    "expected_p_text": 0.5148828418686102,
+    "expected_p_route": 0.42914274013189035,
+    "expected_p_full": 0.9935888151895984,
+    "expected_p_descend": 2.6950876667367207e-17,
+    "files": [
+      [
+        "Saves/セーブ.sav",
+        0
+      ],
+      [
+        "セーブ2",
+        326461
+      ]
+    ]
   },
   {
     "path": "<xdgconfig>/refract/distance/profiles",
@@ -984,10 +1426,24 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.46141093617360973,
-    "expected_p_route": 0.6340291936559409,
-    "expected_p_full": 0.9987739884062573,
-    "expected_p_descend": 9.181402363065797e-21
+    "expected_p_text": 0.3573245512089645,
+    "expected_p_route": 0.5623227205015902,
+    "expected_p_full": 0.9998318567907211,
+    "expected_p_descend": 1.2628937676038309e-20,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/config.db",
+        0
+      ],
+      [
+        "76561198000000001/autosave3",
+        334380
+      ],
+      [
+        "options6.png",
+        439109
+      ]
+    ]
   },
   {
     "path": "<mygames>/dragon quest vii/steam/<uid>/release/saved/savegames",
@@ -1017,10 +1473,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8844271756593944,
-    "expected_p_route": 0.9000440013443971,
-    "expected_p_full": 0.9982911771604241,
-    "expected_p_descend": 3.865805425164445e-13
+    "expected_p_text": 0.9479047834826511,
+    "expected_p_route": 0.9741294020051237,
+    "expected_p_full": 0.9996835405853917,
+    "expected_p_descend": 6.451402081084849e-12
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -1050,10 +1506,32 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8600669120928015,
-    "expected_p_full": 0.9807438783860017,
-    "expected_p_descend": 1.9927291448431883e-18
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.9042566211296932,
+    "expected_p_full": 0.9980328150351139,
+    "expected_p_descend": 5.013565244365864e-18,
+    "files": [
+      [
+        "crash",
+        0
+      ],
+      [
+        "save5.db",
+        350218
+      ],
+      [
+        "profile10.ini",
+        454947
+      ],
+      [
+        "autosave2.dat",
+        559676
+      ],
+      [
+        "セーブ7.png",
+        0
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -1083,10 +1561,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8146847232429971,
-    "expected_p_full": 0.9948519915031936,
-    "expected_p_descend": 2.7274614192069255e-15
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.8820448689699564,
+    "expected_p_full": 0.9987149103256948,
+    "expected_p_descend": 8.379069497557346e-16,
+    "files": [
+      [
+        "slot_1/Player.bak",
+        0
+      ],
+      [
+        "76561198000000001/crash6.ini",
+        358137
+      ],
+      [
+        "Saves/slot12.json",
+        462866
+      ],
+      [
+        "94f078e7d8354e7a/logs/config5.db",
+        567595
+      ],
+      [
+        "セーブ11.save",
+        0
+      ],
+      [
+        "world4",
+        777053
+      ]
+    ]
   },
   {
     "path": "<localappdata>/jackbox games/drawful 2",
@@ -1116,10 +1620,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.4839570056132697,
-    "expected_p_route": 0.7064517993231644,
-    "expected_p_full": 0.9919185383789275,
-    "expected_p_descend": 6.466870646365904e-11
+    "expected_p_text": 0.5224660216932208,
+    "expected_p_route": 0.7589575509380837,
+    "expected_p_full": 0.9958419268940495,
+    "expected_p_descend": 3.6280916716622736e-11
   },
   {
     "path": "<locallow>/cozy lives/dressmaker",
@@ -1149,10 +1653,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5633484740626749,
-    "expected_p_route": 0.7377797130071785,
-    "expected_p_full": 0.9915130065924566,
-    "expected_p_descend": 3.249356665238359e-19
+    "expected_p_text": 0.517259177032148,
+    "expected_p_route": 0.83547274993485,
+    "expected_p_full": 0.9988183159608507,
+    "expected_p_descend": 3.2144512302436054e-20,
+    "files": [
+      [
+        "Saves/options.log",
+        0
+      ],
+      [
+        "world8",
+        373975
+      ],
+      [
+        "Saves/crash3.json",
+        478704
+      ],
+      [
+        "profile11.dat",
+        583433
+      ],
+      [
+        "Saves/セーブ6.sav",
+        0
+      ],
+      [
+        "Player1.db",
+        792891
+      ],
+      [
+        "Saves/data_backup9.bak",
+        897620
+      ],
+      [
+        "config4.png",
+        1002349
+      ]
+    ]
   },
   {
     "path": "<gamedir>/d4x/save",
@@ -1182,10 +1720,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.887186772531378,
-    "expected_p_route": 0.757675053861631,
-    "expected_p_full": 0.9884250187408898,
-    "expected_p_descend": 3.591030490736921e-15
+    "expected_p_text": 0.9366326189764826,
+    "expected_p_route": 0.7546916627202029,
+    "expected_p_full": 0.995453567171782,
+    "expected_p_descend": 2.362577100434864e-17,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/profile.ini",
+        0
+      ],
+      [
+        "76561198000000001/data_backup9.ini",
+        381894
+      ],
+      [
+        "autosave5.ini",
+        486623
+      ],
+      [
+        "94f078e7d8354e7a/logs/world1.ini",
+        591352
+      ],
+      [
+        "76561198000000001/セーブ10.ini",
+        0
+      ],
+      [
+        "config6.ini",
+        800810
+      ],
+      [
+        "94f078e7d8354e7a/logs/slot2.ini",
+        905539
+      ],
+      [
+        "76561198000000001/crash11.ini",
+        1010268
+      ],
+      [
+        "Player7.ini",
+        0
+      ]
+    ]
   },
   {
     "path": "<locallow>/wildfire/easternexorcist/saves",
@@ -1215,10 +1791,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9536018216630834,
-    "expected_p_route": 0.7879528768399084,
-    "expected_p_full": 0.9903085441767003,
-    "expected_p_descend": 2.981866566249868e-10
+    "expected_p_text": 0.9743325533699942,
+    "expected_p_route": 0.914895026260384,
+    "expected_p_full": 0.9984184422293843,
+    "expected_p_descend": 6.127589827807488e-09
   },
   {
     "path": "<xdgconfig>/epic/rsg/saved/savegames",
@@ -1248,10 +1824,20 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.7245669368083314,
-    "expected_p_route": 0.5868277083305223,
-    "expected_p_full": 0.9889014869565455,
-    "expected_p_descend": 1.2834115585207763e-19
+    "expected_p_text": 0.8454251867783843,
+    "expected_p_route": 0.5356889920387925,
+    "expected_p_full": 0.9898450478334165,
+    "expected_p_descend": 2.308123031798832e-19,
+    "files": [
+      [
+        "autosave",
+        0
+      ],
+      [
+        "Player11.ini",
+        397732
+      ]
+    ]
   },
   {
     "path": "<savedgames>/farthest frontier/save",
@@ -1281,10 +1867,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8365938432036515,
-    "expected_p_route": 0.9131428579435994,
-    "expected_p_full": 0.9989406638105517,
-    "expected_p_descend": 1.647011956514495e-19
+    "expected_p_text": 0.9541007224598363,
+    "expected_p_route": 0.984308258991974,
+    "expected_p_full": 0.9999636400768724,
+    "expected_p_descend": 1.9189241874147996e-20,
+    "files": [
+      [
+        "slot_1/world.sav",
+        0
+      ],
+      [
+        "76561198000000001/slot12",
+        405651
+      ],
+      [
+        "Saves/save11.save",
+        510380
+      ]
+    ]
   },
   {
     "path": "<mygames>/final fantasy vii remake/eos",
@@ -1314,10 +1914,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.632362320018451,
-    "expected_p_route": 0.7237604548309154,
-    "expected_p_full": 0.9974216653533772,
-    "expected_p_descend": 3.1926276265927876e-18
+    "expected_p_text": 0.6874989130712795,
+    "expected_p_route": 0.7143976099398268,
+    "expected_p_full": 0.9997977680121173,
+    "expected_p_descend": 3.2381590997032145e-17
   },
   {
     "path": "<mygames>/final fantasy xvi",
@@ -1347,10 +1947,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7447625763831193,
-    "expected_p_route": 0.07845927962912282,
-    "expected_p_full": 0.956229766237106,
-    "expected_p_descend": 1.661311461496392e-11
+    "expected_p_text": 0.7856412702213917,
+    "expected_p_route": 0.1298645330053197,
+    "expected_p_full": 0.9864870318212605,
+    "expected_p_descend": 7.834106117893554e-12,
+    "files": [
+      [
+        "Saves/config.sav",
+        0
+      ],
+      [
+        "autosave1.ini",
+        421489
+      ],
+      [
+        "Saves/options2.sav",
+        526218
+      ],
+      [
+        "crash3.ini",
+        630947
+      ],
+      [
+        "Saves/セーブ4.sav",
+        0
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/saves",
@@ -1380,10 +2002,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9257560923191999,
-    "expected_p_route": 0.8973367048439269,
-    "expected_p_full": 0.9836283049780469,
-    "expected_p_descend": 1.2133361046157664e-13
+    "expected_p_text": 0.9336307119457382,
+    "expected_p_route": 0.9122282981418689,
+    "expected_p_full": 0.9987232688983667,
+    "expected_p_descend": 8.456245196106228e-14,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/slot",
+        0
+      ],
+      [
+        "76561198000000001/profile2.db",
+        429408
+      ],
+      [
+        "config4.ini",
+        534137
+      ],
+      [
+        "94f078e7d8354e7a/logs/options6.dat",
+        638866
+      ],
+      [
+        "76561198000000001/セーブ8.png",
+        0
+      ],
+      [
+        "save10",
+        848324
+      ]
+    ]
   },
   {
     "path": "<appdata>/11bitstudios/frostpunk/default/saves",
@@ -1413,10 +2061,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.874344946975987,
-    "expected_p_route": 0.9175497836729514,
-    "expected_p_full": 0.9989124101934611,
-    "expected_p_descend": 9.288519052366642e-19
+    "expected_p_text": 0.9142076825693509,
+    "expected_p_route": 0.9756090782169571,
+    "expected_p_full": 0.9997513952303988,
+    "expected_p_descend": 2.4743735333824268e-18
   },
   {
     "path": "<locallow>/awesome games studio/fury unleashed",
@@ -1446,10 +2094,44 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.42441485029666387,
-    "expected_p_route": 0.71393858505165,
-    "expected_p_full": 0.9992140736317471,
-    "expected_p_descend": 1.0253041228969714e-19
+    "expected_p_text": 0.371099467105547,
+    "expected_p_route": 0.7802781944071434,
+    "expected_p_full": 0.9999344791281752,
+    "expected_p_descend": 1.716975471745132e-19,
+    "files": [
+      [
+        "Player.ini",
+        0
+      ],
+      [
+        "crash4",
+        445246
+      ],
+      [
+        "slot8.dat",
+        549975
+      ],
+      [
+        "config12.db",
+        654704
+      ],
+      [
+        "セーブ3.png",
+        0
+      ],
+      [
+        "world7.ini",
+        864162
+      ],
+      [
+        "autosave11",
+        968891
+      ],
+      [
+        "data_backup2.dat",
+        1073620
+      ]
+    ]
   },
   {
     "path": "<mygames>/hacknet/accounts",
@@ -1479,10 +2161,48 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.5254165381245869,
-    "expected_p_route": 0.24259139339705157,
-    "expected_p_full": 0.9910832926185968,
-    "expected_p_descend": 2.0260129904880978e-20
+    "expected_p_text": 0.5573519866871182,
+    "expected_p_route": 0.3574379174024529,
+    "expected_p_full": 0.9993670020974934,
+    "expected_p_descend": 1.3792232164677418e-20,
+    "files": [
+      [
+        "slot_1/save.log",
+        0
+      ],
+      [
+        "76561198000000001/config5",
+        453165
+      ],
+      [
+        "Saves/data_backup10.json",
+        557894
+      ],
+      [
+        "94f078e7d8354e7a/logs/Player2.dat",
+        662623
+      ],
+      [
+        "セーブ7.sav",
+        0
+      ],
+      [
+        "profile12.db",
+        872081
+      ],
+      [
+        "slot_1/crash4.bak",
+        976810
+      ],
+      [
+        "76561198000000001/world9.png",
+        1081539
+      ],
+      [
+        "Saves/options1.save",
+        0
+      ]
+    ]
   },
   {
     "path": "<savedgames>/hades ii",
@@ -1512,10 +2232,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6966746967105816,
-    "expected_p_route": 0.6519015661825586,
-    "expected_p_full": 0.9942089745664651,
-    "expected_p_descend": 2.8567631155711086e-15
+    "expected_p_text": 0.8107653874918668,
+    "expected_p_route": 0.754408374862498,
+    "expected_p_full": 0.9967618458444122,
+    "expected_p_descend": 2.8838701984953127e-16
   },
   {
     "path": "<appdata>/sega/project diva mega39's/steam/<uid>",
@@ -1545,10 +2265,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7919448694910096,
-    "expected_p_route": 0.826282077282289,
-    "expected_p_full": 0.9637101424515617,
-    "expected_p_descend": 6.884013206337499e-16
+    "expected_p_text": 0.8318558122031494,
+    "expected_p_route": 0.8925570777440243,
+    "expected_p_full": 0.9958338595929246,
+    "expected_p_descend": 1.1340509341385964e-14,
+    "files": [
+      [
+        "Saves/profile.bak",
+        0
+      ],
+      [
+        "data_backup7.db",
+        469003
+      ]
+    ]
   },
   {
     "path": "<savedgames>/heavyrain",
@@ -1578,10 +2308,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7944662100671284,
-    "expected_p_route": 0.6975391489778964,
-    "expected_p_full": 0.9980241282573276,
-    "expected_p_descend": 3.314835623795724e-12
+    "expected_p_text": 0.8053289829342815,
+    "expected_p_route": 0.754408374862498,
+    "expected_p_full": 0.9997915007028396,
+    "expected_p_descend": 3.535488738192198e-10,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/data_backup",
+        0
+      ],
+      [
+        "76561198000000001/options8.ini",
+        476922
+      ],
+      [
+        "Player3.png",
+        581651
+      ]
+    ]
   },
   {
     "path": "<savedgames>/hellmaiden",
@@ -1611,10 +2355,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.42485139686116447,
-    "expected_p_route": 0.028004078070427915,
-    "expected_p_full": 0.7077353588200108,
-    "expected_p_descend": 3.885646948008147e-06
+    "expected_p_text": 0.4478913699669138,
+    "expected_p_route": 0.044309660741615624,
+    "expected_p_full": 0.9732957741614995,
+    "expected_p_descend": 1.4624474970789788e-06
   },
   {
     "path": "<localappdata>/hellbound/saved/savegames",
@@ -1644,10 +2388,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8769764170095521,
-    "expected_p_route": 0.9186494155712767,
-    "expected_p_full": 0.9946582425023739,
-    "expected_p_descend": 0.0005143367557811241
+    "expected_p_text": 0.9402898754414389,
+    "expected_p_route": 0.9779945977345791,
+    "expected_p_full": 0.9998328242789543,
+    "expected_p_descend": 6.850723838862468e-05,
+    "files": [
+      [
+        "world.db",
+        0
+      ],
+      [
+        "slot10",
+        492760
+      ],
+      [
+        "save7.png",
+        597489
+      ],
+      [
+        "data_backup4.dat",
+        702218
+      ],
+      [
+        "セーブ1.ini",
+        0
+      ]
+    ]
   },
   {
     "path": "<gamedir>/heroes of hammerwatch 2/saves",
@@ -1677,10 +2443,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9194255939350373,
-    "expected_p_route": 0.9418547368482278,
-    "expected_p_full": 0.998673472659318,
-    "expected_p_descend": 4.1524992859932464e-18
+    "expected_p_text": 0.9382175362428178,
+    "expected_p_route": 0.9769059105866789,
+    "expected_p_full": 0.9999661300341498,
+    "expected_p_descend": 8.163505118796491e-20,
+    "files": [
+      [
+        "slot_1/セーブ.sav",
+        0
+      ],
+      [
+        "76561198000000001/セーブ11.ini",
+        500679
+      ],
+      [
+        "Saves/セーブ9.sav",
+        605408
+      ],
+      [
+        "94f078e7d8354e7a/logs/セーブ7.ini",
+        710137
+      ],
+      [
+        "セーブ5.sav",
+        0
+      ],
+      [
+        "セーブ3.ini",
+        919595
+      ]
+    ]
   },
   {
     "path": "<localappdata>/heroesofhammerwatch2/save_backups",
@@ -1710,10 +2502,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.02535933861169664,
-    "expected_p_route": 0.02231663917020067,
-    "expected_p_full": 0.00288285344682557,
-    "expected_p_descend": 1.967006178472092e-15
+    "expected_p_text": 0.03229896329210355,
+    "expected_p_route": 0.035372519474123613,
+    "expected_p_full": 0.00018332642926947805,
+    "expected_p_descend": 8.136212103612695e-14
   },
   {
     "path": "<locallow>/team cherry/hollow knight silksong",
@@ -1743,10 +2535,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9649815139223819,
-    "expected_p_route": 0.524016416473016,
-    "expected_p_full": 0.9680988181760726,
-    "expected_p_descend": 1.588168971944411e-17
+    "expected_p_text": 0.9969509369510604,
+    "expected_p_route": 0.8970324643361806,
+    "expected_p_full": 0.9987825368970056,
+    "expected_p_descend": 3.771042089048373e-17,
+    "files": [
+      [
+        "Saves/slot.bak",
+        0
+      ],
+      [
+        "profile.ini",
+        516517
+      ],
+      [
+        "Saves/config.json",
+        621246
+      ],
+      [
+        "options.db",
+        725975
+      ],
+      [
+        "Saves/セーブ.save",
+        0
+      ],
+      [
+        "save",
+        935433
+      ],
+      [
+        "Saves/world.sav",
+        1040162
+      ],
+      [
+        "Player.png",
+        1144891
+      ]
+    ]
   },
   {
     "path": "<locallow>/weappy/hollywood animal/saves",
@@ -1776,10 +2602,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9143051106292523,
-    "expected_p_route": 0.9147647392114566,
-    "expected_p_full": 0.9939692431874164,
-    "expected_p_descend": 0.00014705942957075693
+    "expected_p_text": 0.9594943237035456,
+    "expected_p_route": 0.9849400244303689,
+    "expected_p_full": 0.9997850330328893,
+    "expected_p_descend": 0.0022009836420538603,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/crash.ini",
+        0
+      ],
+      [
+        "76561198000000001/save1",
+        524436
+      ],
+      [
+        "profile2.dat",
+        629165
+      ],
+      [
+        "94f078e7d8354e7a/logs/autosave3.db",
+        733894
+      ],
+      [
+        "76561198000000001/セーブ4.png",
+        0
+      ],
+      [
+        "slot5.ini",
+        943352
+      ],
+      [
+        "94f078e7d8354e7a/logs/Player6",
+        1048081
+      ],
+      [
+        "76561198000000001/options7.dat",
+        1152810
+      ],
+      [
+        "data_backup8.db",
+        0
+      ]
+    ]
   },
   {
     "path": "<xdgdata>/hotlinemiami",
@@ -1809,10 +2673,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6209423873927218,
-    "expected_p_route": 0.6223473840463186,
-    "expected_p_full": 0.992884670324912,
-    "expected_p_descend": 1.3338314502089174e-14
+    "expected_p_text": 0.5912421320510435,
+    "expected_p_route": 0.6536614296275703,
+    "expected_p_full": 0.9993700079715032,
+    "expected_p_descend": 7.879142739084365e-13
   },
   {
     "path": "<localappdata>/hyperlightdrifter",
@@ -1842,10 +2706,20 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.5499917129403388,
-    "expected_p_route": 0.7137952334170938,
-    "expected_p_full": 0.6836015936154901,
-    "expected_p_descend": 0.9999447256655739
+    "expected_p_text": 0.5013516260210318,
+    "expected_p_route": 0.7198249504754786,
+    "expected_p_full": 0.9880653774997636,
+    "expected_p_descend": 0.9996074388032683,
+    "files": [
+      [
+        "save.ini",
+        0
+      ],
+      [
+        "config3.ini",
+        540274
+      ]
+    ]
   },
   {
     "path": "<localappdata>/indika/saved/savegames",
@@ -1875,10 +2749,24 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9189361899431743,
-    "expected_p_route": 0.8338466424660955,
-    "expected_p_full": 0.9772779696886397,
-    "expected_p_descend": 2.6348561646717476e-16
+    "expected_p_text": 0.9591218385240966,
+    "expected_p_route": 0.942315868252515,
+    "expected_p_full": 0.9988520130535624,
+    "expected_p_descend": 1.216934860886052e-14,
+    "files": [
+      [
+        "slot_1/options.bak",
+        0
+      ],
+      [
+        "76561198000000001/world4.db",
+        548193
+      ],
+      [
+        "Saves/crash8.sav",
+        652922
+      ]
+    ]
   },
   {
     "path": "<documents>/klei/invisibleinc/saves",
@@ -1908,10 +2796,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8159398865685412,
-    "expected_p_route": 0.9035774023257588,
-    "expected_p_full": 0.9855123793127019,
-    "expected_p_descend": 7.632139592759034e-06
+    "expected_p_text": 0.8700834837108549,
+    "expected_p_route": 0.9592790275438018,
+    "expected_p_full": 0.9994090548066319,
+    "expected_p_descend": 2.6441162976698773e-08
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -1941,10 +2829,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8413421321148193,
-    "expected_p_full": 0.9298095448522309,
-    "expected_p_descend": 2.8136996624020266e-18
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.8904315535353224,
+    "expected_p_full": 0.9891262575709766,
+    "expected_p_descend": 3.6648179069445155e-19,
+    "files": [
+      [
+        "Saves/data_backup.sav",
+        0
+      ],
+      [
+        "options6",
+        564031
+      ],
+      [
+        "Saves/Player12.save",
+        668760
+      ],
+      [
+        "slot5.db",
+        773489
+      ],
+      [
+        "Saves/セーブ11.json",
+        0
+      ]
+    ]
   },
   {
     "path": "<mygames>/juiced2_hin",
@@ -1974,10 +2884,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5826800472578927,
-    "expected_p_route": 0.5379206500233045,
-    "expected_p_full": 0.9851791674397782,
-    "expected_p_descend": 2.727420018353088e-18
+    "expected_p_text": 0.5619757975948234,
+    "expected_p_route": 0.5123175277314952,
+    "expected_p_full": 0.9985603249041576,
+    "expected_p_descend": 1.600452602282613e-20,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/autosave.db",
+        0
+      ],
+      [
+        "76561198000000001/Player7",
+        571950
+      ],
+      [
+        "world1.png",
+        676679
+      ],
+      [
+        "94f078e7d8354e7a/logs/save8.dat",
+        781408
+      ],
+      [
+        "76561198000000001/セーブ2.ini",
+        0
+      ],
+      [
+        "options9.db",
+        990866
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/550/remote",
@@ -2007,10 +2943,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.6279417405465348,
-    "expected_p_route": 0.7040134780547235,
-    "expected_p_full": 0.965959915004101,
-    "expected_p_descend": 3.429385440271779e-20
+    "expected_p_text": 0.6509314144381926,
+    "expected_p_route": 0.5957110850091348,
+    "expected_p_full": 0.9638270744394889,
+    "expected_p_descend": 1.579787306648937e-20
   },
   {
     "path": "<mygames>/legend of mana/steam/<uid>",
@@ -2040,10 +2976,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7933477786466904,
-    "expected_p_route": 0.7850497994362656,
-    "expected_p_full": 0.9980991019087386,
-    "expected_p_descend": 8.29130690941333e-18
+    "expected_p_text": 0.8953985801185556,
+    "expected_p_route": 0.9112050652734072,
+    "expected_p_full": 0.9996146455722774,
+    "expected_p_descend": 3.4005577459150576e-18,
+    "files": [
+      [
+        "セーブ",
+        0
+      ],
+      [
+        "セーブ9.db",
+        587788
+      ],
+      [
+        "セーブ5.ini",
+        692517
+      ],
+      [
+        "セーブ1.dat",
+        797246
+      ],
+      [
+        "セーブ10.png",
+        0
+      ],
+      [
+        "セーブ6",
+        1006704
+      ],
+      [
+        "セーブ2.db",
+        1111433
+      ],
+      [
+        "セーブ11.ini",
+        1216162
+      ]
+    ]
   },
   {
     "path": "<mygames>/life is strange/saves",
@@ -2073,10 +3043,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8379383283497637,
-    "expected_p_route": 0.9063955299367936,
-    "expected_p_full": 0.9977804198027231,
-    "expected_p_descend": 1.4694416263656243e-14
+    "expected_p_text": 0.883723138755524,
+    "expected_p_route": 0.9564973812507589,
+    "expected_p_full": 0.9999473826960896,
+    "expected_p_descend": 8.217465092803364e-16,
+    "files": [
+      [
+        "slot_1/config.bak",
+        0
+      ],
+      [
+        "76561198000000001/autosave10.ini",
+        595707
+      ],
+      [
+        "Saves/options7.json",
+        700436
+      ],
+      [
+        "94f078e7d8354e7a/logs/crash4.db",
+        805165
+      ],
+      [
+        "セーブ1.save",
+        0
+      ],
+      [
+        "data_backup11",
+        1014623
+      ],
+      [
+        "slot_1/save8.sav",
+        1119352
+      ],
+      [
+        "76561198000000001/slot5.png",
+        1224081
+      ],
+      [
+        "Saves/world2.log",
+        0
+      ]
+    ]
   },
   {
     "path": "<mygames>/lifeisstrangereunion/steam/saved",
@@ -2106,10 +3114,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.20048698746223828,
-    "expected_p_route": 0.27890962473240827,
-    "expected_p_full": 0.9646111830847142,
-    "expected_p_descend": 5.499319266846367e-16
+    "expected_p_text": 0.14444347708803265,
+    "expected_p_route": 0.2000447048052541,
+    "expected_p_full": 0.997542378200669,
+    "expected_p_descend": 5.066557506491811e-17
   },
   {
     "path": "<localappdata>/little nightmares enhanced edition/saved/savegames",
@@ -2139,10 +3147,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9434332969700562,
-    "expected_p_route": 0.7930958261515039,
-    "expected_p_full": 0.990163660829172,
-    "expected_p_descend": 0.00026121504022250683
+    "expected_p_text": 0.9670782777089701,
+    "expected_p_route": 0.9138384754931148,
+    "expected_p_full": 0.9984034195927504,
+    "expected_p_descend": 0.0002869202132800957,
+    "files": [
+      [
+        "Saves/crash.log",
+        0
+      ],
+      [
+        "save12",
+        611545
+      ]
+    ]
   },
   {
     "path": "<localappdata>/luto/saved/savegames",
@@ -2172,10 +3190,24 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8829841521553915,
-    "expected_p_route": 0.9127535384768836,
-    "expected_p_full": 0.9957906778880251,
-    "expected_p_descend": 1.927262515237256e-19
+    "expected_p_text": 0.9365311725185534,
+    "expected_p_route": 0.9767619810354617,
+    "expected_p_full": 0.9998773642038926,
+    "expected_p_descend": 2.9568547237212183e-19,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/Player.ini",
+        0
+      ],
+      [
+        "76561198000000001/crash.ini",
+        619464
+      ],
+      [
+        "slot.ini",
+        724193
+      ]
+    ]
   },
   {
     "path": "<localappdata>/mw5mercs/saved/savegames",
@@ -2205,10 +3237,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9028270192929645,
-    "expected_p_route": 0.8356584160483843,
-    "expected_p_full": 0.894025578767473,
-    "expected_p_descend": 3.3240630516154514e-12
+    "expected_p_text": 0.9443380750368465,
+    "expected_p_route": 0.8793162195188632,
+    "expected_p_full": 0.8462583270621971,
+    "expected_p_descend": 2.2465409978521313e-10
   },
   {
     "path": "<savedgames>/metro exodus",
@@ -2238,10 +3270,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9358220280055077,
-    "expected_p_route": 0.7362203633788932,
-    "expected_p_full": 0.9979511826313704,
-    "expected_p_descend": 5.078263909660166e-16
+    "expected_p_text": 0.9624064290293469,
+    "expected_p_route": 0.9447705411864797,
+    "expected_p_full": 0.9998008892575052,
+    "expected_p_descend": 1.1559567140211269e-17,
+    "files": [
+      [
+        "options",
+        0
+      ],
+      [
+        "world2.ini",
+        635302
+      ],
+      [
+        "crash4.png",
+        740031
+      ],
+      [
+        "profile6.db",
+        844760
+      ],
+      [
+        "セーブ8.dat",
+        0
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2271,10 +3325,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8210092383656534,
-    "expected_p_full": 0.9974563116212486,
-    "expected_p_descend": 1.6242932809338806e-15
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.887152620076554,
+    "expected_p_full": 0.9998375487823623,
+    "expected_p_descend": 1.6288465937480603e-14,
+    "files": [
+      [
+        "slot_1/profile.sav",
+        0
+      ],
+      [
+        "76561198000000001/data_backup3",
+        643221
+      ],
+      [
+        "Saves/autosave6.save",
+        747950
+      ],
+      [
+        "94f078e7d8354e7a/logs/world9.db",
+        852679
+      ],
+      [
+        "セーブ12.json",
+        0
+      ],
+      [
+        "config2.ini",
+        1062137
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2304,10 +3384,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8600669120928015,
-    "expected_p_full": 0.9582126396847942,
-    "expected_p_descend": 2.9509677539798047e-18
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.9042566211296932,
+    "expected_p_full": 0.9854695070135581,
+    "expected_p_descend": 1.2310938472749606e-18
   },
   {
     "path": "<localappdata>/wb games/shadow of war",
@@ -2337,10 +3417,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6366142044639466,
-    "expected_p_route": 0.7855879623161235,
-    "expected_p_full": 0.9980005286106128,
-    "expected_p_descend": 1.7668786133052987e-19
+    "expected_p_text": 0.7790765474299542,
+    "expected_p_route": 0.8315545009856257,
+    "expected_p_full": 0.9998646969077328,
+    "expected_p_descend": 1.3057015515693463e-20,
+    "files": [
+      [
+        "Saves/autosave.sav",
+        0
+      ],
+      [
+        "Player5.ini",
+        659059
+      ],
+      [
+        "Saves/world10.sav",
+        763788
+      ],
+      [
+        "save2.ini",
+        868517
+      ],
+      [
+        "Saves/セーブ7.sav",
+        0
+      ],
+      [
+        "options12.ini",
+        1077975
+      ],
+      [
+        "Saves/config4.sav",
+        1182704
+      ],
+      [
+        "profile9.ini",
+        1287433
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/win64_save",
@@ -2370,10 +3484,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9747300637262388,
-    "expected_p_route": 0.8227304527823116,
-    "expected_p_full": 0.9778757454867064,
-    "expected_p_descend": 3.0033548244284534e-19
+    "expected_p_text": 0.978539975747742,
+    "expected_p_route": 0.864524970563288,
+    "expected_p_full": 0.9883238633183296,
+    "expected_p_descend": 8.981993295851533e-20,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/world",
+        0
+      ],
+      [
+        "76561198000000001/slot6.db",
+        666978
+      ],
+      [
+        "save12.ini",
+        771707
+      ],
+      [
+        "94f078e7d8354e7a/logs/data_backup5.dat",
+        876436
+      ],
+      [
+        "76561198000000001/セーブ11.png",
+        0
+      ],
+      [
+        "crash4",
+        1085894
+      ],
+      [
+        "94f078e7d8354e7a/logs/options10.db",
+        1190623
+      ],
+      [
+        "76561198000000001/autosave3.ini",
+        1295352
+      ],
+      [
+        "config9.dat",
+        0
+      ]
+    ]
   },
   {
     "path": "<locallow>/fumi games/mouse/save",
@@ -2403,10 +3555,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8352741233611813,
-    "expected_p_route": 0.7963455067792133,
-    "expected_p_full": 0.9947097699115534,
-    "expected_p_descend": 4.708178224196675e-16
+    "expected_p_text": 0.9159784497456284,
+    "expected_p_route": 0.8683169640274409,
+    "expected_p_full": 0.992581235408786,
+    "expected_p_descend": 4.795137110104017e-17
   },
   {
     "path": "<locallow>/the game kitchen/ninja gaiden ragebound",
@@ -2436,10 +3588,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.49865552372734795,
-    "expected_p_route": 0.7477142420082307,
-    "expected_p_full": 0.9824254594877998,
-    "expected_p_descend": 3.3753933799058e-10
+    "expected_p_text": 0.5374512383053397,
+    "expected_p_route": 0.8386194565273871,
+    "expected_p_full": 0.9976037752465184,
+    "expected_p_descend": 1.5866887188977867e-08,
+    "files": [
+      [
+        "config.ini",
+        0
+      ],
+      [
+        "autosave8",
+        682816
+      ]
+    ]
   },
   {
     "path": "<localappdata>/nuclearthrone",
@@ -2469,10 +3631,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.701390815776453,
-    "expected_p_route": 0.7199124147072147,
-    "expected_p_full": 0.9979745629869888,
-    "expected_p_descend": 1.1034285321341348e-13
+    "expected_p_text": 0.6773159186887716,
+    "expected_p_route": 0.7439415240498729,
+    "expected_p_full": 0.9989153965103131,
+    "expected_p_descend": 5.171644966380986e-14,
+    "files": [
+      [
+        "slot_1/slot.log",
+        0
+      ],
+      [
+        "76561198000000001/profile9",
+        690735
+      ],
+      [
+        "Saves/config5.json",
+        795464
+      ]
+    ]
   },
   {
     "path": "<xdgconfig>/nuclearthrone",
@@ -2502,10 +3678,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.4979987403326068,
-    "expected_p_route": 0.6920741462205217,
-    "expected_p_full": 0.9992039226295717,
-    "expected_p_descend": 5.54828255518755e-16
+    "expected_p_text": 0.4640732400261299,
+    "expected_p_route": 0.7114528562196645,
+    "expected_p_full": 0.9996836103578768,
+    "expected_p_descend": 3.372917944285087e-17
   },
   {
     "path": "<mygames>/octopath_traveler/<uid>/savegames",
@@ -2535,10 +3711,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7911873905382174,
-    "expected_p_route": 0.8177757933987987,
-    "expected_p_full": 0.9914048149929047,
-    "expected_p_descend": 6.594460719937053e-17
+    "expected_p_text": 0.8561110660707308,
+    "expected_p_route": 0.8694998473514318,
+    "expected_p_full": 0.990117248739074,
+    "expected_p_descend": 7.72543719246287e-16,
+    "files": [
+      [
+        "Saves/Player.bak",
+        0
+      ],
+      [
+        "crash11.db",
+        706573
+      ],
+      [
+        "Saves/slot9.sav",
+        811302
+      ],
+      [
+        "config7.dat",
+        916031
+      ],
+      [
+        "Saves/セーブ5.json",
+        0
+      ]
+    ]
   },
   {
     "path": "<home>/my games/orwell",
@@ -2568,10 +3766,36 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.7648507256910508,
-    "expected_p_route": 0.7842166197621345,
-    "expected_p_full": 0.9990446330194257,
-    "expected_p_descend": 1.788926121773309e-20
+    "expected_p_text": 0.7261382993466216,
+    "expected_p_route": 0.820567660965277,
+    "expected_p_full": 0.9998870160425465,
+    "expected_p_descend": 5.872983645083045e-21,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/save",
+        0
+      ],
+      [
+        "76561198000000001/config12.ini",
+        714492
+      ],
+      [
+        "data_backup11.png",
+        819221
+      ],
+      [
+        "94f078e7d8354e7a/logs/Player10.db",
+        923950
+      ],
+      [
+        "76561198000000001/セーブ9.dat",
+        0
+      ],
+      [
+        "profile8",
+        1133408
+      ]
+    ]
   },
   {
     "path": "<localappdata>/payday 2/saves/<uid>",
@@ -2601,10 +3825,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.6878842867390533,
-    "expected_p_route": 0.8148702979114397,
-    "expected_p_full": 0.9980843992854924,
-    "expected_p_descend": 9.814519895476992e-19
+    "expected_p_text": 0.9291844467943502,
+    "expected_p_route": 0.9526311204879824,
+    "expected_p_full": 0.9998428622104053,
+    "expected_p_descend": 1.7598466065193295e-19
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2634,10 +3858,44 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8514640910795581,
-    "expected_p_full": 0.9828695036183898,
-    "expected_p_descend": 1.4117813778080312e-17
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.89320313587197,
+    "expected_p_full": 0.9993760777462497,
+    "expected_p_descend": 3.1244055669370567e-16,
+    "files": [
+      [
+        "profile.db",
+        0
+      ],
+      [
+        "data_backup1",
+        730330
+      ],
+      [
+        "autosave2.png",
+        835059
+      ],
+      [
+        "world3.dat",
+        939788
+      ],
+      [
+        "セーブ4.ini",
+        0
+      ],
+      [
+        "config5.db",
+        1149246
+      ],
+      [
+        "slot6",
+        1253975
+      ],
+      [
+        "crash7.png",
+        1358704
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -2667,10 +3925,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.17809854188014645,
-    "expected_p_route": 0.12207600044852178,
-    "expected_p_full": 0.954258820600521,
-    "expected_p_descend": 2.2646025494695773e-08
+    "expected_p_text": 0.19170928697481615,
+    "expected_p_route": 0.18933773005083587,
+    "expected_p_full": 0.971254617691347,
+    "expected_p_descend": 2.4233421569194604e-08,
+    "files": [
+      [
+        "slot_1/data_backup.sav",
+        0
+      ],
+      [
+        "76561198000000001/options2.ini",
+        738249
+      ],
+      [
+        "Saves/Player4.sav",
+        842978
+      ],
+      [
+        "94f078e7d8354e7a/logs/slot6.ini",
+        947707
+      ],
+      [
+        "セーブ8.sav",
+        0
+      ],
+      [
+        "autosave10.ini",
+        1157165
+      ],
+      [
+        "slot_1/profile12.sav",
+        1261894
+      ],
+      [
+        "76561198000000001/save1.ini",
+        1366623
+      ],
+      [
+        "Saves/crash3.sav",
+        0
+      ]
+    ]
   },
   {
     "path": "<savedgames>/frontier developments/planet zoo/<uid>/saves",
@@ -2700,10 +3996,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7904955482654759,
-    "expected_p_route": 0.8886846255603089,
-    "expected_p_full": 0.9983641322166045,
-    "expected_p_descend": 9.890015104716345e-16
+    "expected_p_text": 0.9356289486614816,
+    "expected_p_route": 0.9735897832798388,
+    "expected_p_full": 0.9996035697667276,
+    "expected_p_descend": 5.219986471731732e-16
   },
   {
     "path": "<locallow>/oxymoron games/project hospital",
@@ -2733,10 +4029,20 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.6127957352949103,
-    "expected_p_route": 0.7914276712342974,
-    "expected_p_full": 0.9987983589372407,
-    "expected_p_descend": 3.3349819817954676e-15
+    "expected_p_text": 0.5497330017818862,
+    "expected_p_route": 0.8483190944565718,
+    "expected_p_full": 0.9998979458884603,
+    "expected_p_descend": 6.0454568764537776e-15,
+    "files": [
+      [
+        "Saves/world.bak",
+        0
+      ],
+      [
+        "slot4.ini",
+        754087
+      ]
+    ]
   },
   {
     "path": "<localappdata>/queensdomain/saved/savegames",
@@ -2766,10 +4072,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.909747583338964,
-    "expected_p_route": 0.9200350383949634,
-    "expected_p_full": 0.9966736242131318,
-    "expected_p_descend": 1.109811083429186e-08
+    "expected_p_text": 0.9496445278092359,
+    "expected_p_route": 0.9779945977345791,
+    "expected_p_full": 0.9995207576158205,
+    "expected_p_descend": 1.5140247229893564e-08,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/セーブ.ini",
+        0
+      ],
+      [
+        "76561198000000001/セーブ5",
+        762006
+      ],
+      [
+        "セーブ10.dat",
+        866735
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2799,10 +4119,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8210092383656534,
-    "expected_p_full": 0.9941702684236666,
-    "expected_p_descend": 3.0521982960605226e-19
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.887152620076554,
+    "expected_p_full": 0.9963621401681845,
+    "expected_p_descend": 3.6331719132179186e-18
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote",
@@ -2832,10 +4152,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8965036342648347,
-    "expected_p_route": 0.8600669120928015,
-    "expected_p_full": 0.9693036775023697,
-    "expected_p_descend": 0.019603064965778454
+    "expected_p_text": 0.9343554092005493,
+    "expected_p_route": 0.9042566211296932,
+    "expected_p_full": 0.9888032651774483,
+    "expected_p_descend": 0.024337933597456472,
+    "files": [
+      [
+        "slot.ini",
+        0
+      ],
+      [
+        "profile7.ini",
+        777844
+      ],
+      [
+        "config1.ini",
+        882573
+      ],
+      [
+        "options8.ini",
+        987302
+      ],
+      [
+        "セーブ2.ini",
+        0
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/win64_save",
@@ -2865,10 +4207,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9747300637262388,
-    "expected_p_route": 0.8201542478131362,
-    "expected_p_full": 0.9567480593771317,
-    "expected_p_descend": 6.287884024608382e-14
+    "expected_p_text": 0.978539975747742,
+    "expected_p_route": 0.87150578050149,
+    "expected_p_full": 0.9911126309744128,
+    "expected_p_descend": 6.48666706294958e-13,
+    "files": [
+      [
+        "slot_1/crash.bak",
+        0
+      ],
+      [
+        "76561198000000001/save8.db",
+        785763
+      ],
+      [
+        "Saves/profile3.sav",
+        890492
+      ],
+      [
+        "94f078e7d8354e7a/logs/autosave11.dat",
+        995221
+      ],
+      [
+        "セーブ6.json",
+        0
+      ],
+      [
+        "slot1",
+        1204679
+      ]
+    ]
   },
   {
     "path": "<localappdata>/retrorewind/saved/savegames",
@@ -2898,10 +4266,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8945214900200456,
-    "expected_p_route": 0.9191234399862173,
-    "expected_p_full": 0.9963170533126009,
-    "expected_p_descend": 2.122509221142331e-11
+    "expected_p_text": 0.9484654453224896,
+    "expected_p_route": 0.976891476611118,
+    "expected_p_full": 0.999819257651355,
+    "expected_p_descend": 9.673379841147795e-10
   },
   {
     "path": "<localappdata>/silenthill2/saved/savegames/<uid>",
@@ -2931,10 +4299,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9126124129334101,
-    "expected_p_route": 0.6814479577039858,
-    "expected_p_full": 0.9961017410981081,
-    "expected_p_descend": 2.2073468335109425e-18
+    "expected_p_text": 0.9840152653083073,
+    "expected_p_route": 0.8767038215516868,
+    "expected_p_full": 0.9980524573601286,
+    "expected_p_descend": 1.0887051302013947e-17,
+    "files": [
+      [
+        "Saves/save.sav",
+        0
+      ],
+      [
+        "config10",
+        801601
+      ],
+      [
+        "Saves/data_backup7.save",
+        906330
+      ],
+      [
+        "Player4.db",
+        1011059
+      ],
+      [
+        "Saves/セーブ1.json",
+        0
+      ],
+      [
+        "profile11.ini",
+        1220517
+      ],
+      [
+        "Saves/crash8.bak",
+        1325246
+      ],
+      [
+        "world5.dat",
+        1429975
+      ]
+    ]
   },
   {
     "path": "<localappdata>/townfall/saved/savegames",
@@ -2964,10 +4366,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9053557984693451,
-    "expected_p_route": 0.9200350383949634,
-    "expected_p_full": 0.9976047753135705,
-    "expected_p_descend": 7.753168369098743e-20
+    "expected_p_text": 0.9498686924778198,
+    "expected_p_route": 0.9779945977345791,
+    "expected_p_full": 0.9999172391564264,
+    "expected_p_descend": 1.7780120484243688e-19,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/options.db",
+        0
+      ],
+      [
+        "76561198000000001/world11",
+        809520
+      ],
+      [
+        "crash9.png",
+        914249
+      ],
+      [
+        "94f078e7d8354e7a/logs/profile7.dat",
+        1018978
+      ],
+      [
+        "76561198000000001/セーブ5.ini",
+        0
+      ],
+      [
+        "Player3.db",
+        1228436
+      ],
+      [
+        "94f078e7d8354e7a/logs/data_backup1",
+        1333165
+      ],
+      [
+        "76561198000000001/config12.png",
+        1437894
+      ],
+      [
+        "save10.dat",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/sniper elite 5/pc_profilesaves",
@@ -2997,10 +4437,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8856067634142687,
-    "expected_p_route": 0.8505422493995972,
-    "expected_p_full": 0.9906905046959179,
-    "expected_p_descend": 1.177763033095962e-10
+    "expected_p_text": 0.9733294822603179,
+    "expected_p_route": 0.9657703571103623,
+    "expected_p_full": 0.999661360047699,
+    "expected_p_descend": 1.6195800950495478e-08
   },
   {
     "path": "<localappdata>/sniper3/pc_profilesaves",
@@ -3030,10 +4470,20 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.8328769520335136,
-    "expected_p_route": 0.8505422493995972,
-    "expected_p_full": 0.9963997671387153,
-    "expected_p_descend": 1.1374940044789303e-18
+    "expected_p_text": 0.9557379735591268,
+    "expected_p_route": 0.9552053178425163,
+    "expected_p_full": 0.9984463350537451,
+    "expected_p_descend": 1.1998602268526116e-18,
+    "files": [
+      [
+        "data_backup",
+        0
+      ],
+      [
+        "options.db",
+        825358
+      ]
+    ]
   },
   {
     "path": "<localappdata>/solarpunk/saved/savegames",
@@ -3063,10 +4513,24 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9114867571857637,
-    "expected_p_route": 0.8190593120256758,
-    "expected_p_full": 0.9919166741656228,
-    "expected_p_descend": 3.2012418445467756e-16
+    "expected_p_text": 0.9528871236577326,
+    "expected_p_route": 0.9390284609829612,
+    "expected_p_full": 0.999819044567838,
+    "expected_p_descend": 1.5653835723813898e-13,
+    "files": [
+      [
+        "slot_1/autosave.bak",
+        0
+      ],
+      [
+        "76561198000000001/Player1.ini",
+        833277
+      ],
+      [
+        "Saves/world2.json",
+        938006
+      ]
+    ]
   },
   {
     "path": "<xdgdata>/steamworlddig",
@@ -3096,10 +4560,10 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.4693767263629693,
-    "expected_p_route": 0.5949047711854042,
-    "expected_p_full": 0.9967169872102846,
-    "expected_p_descend": 2.6080279155642393e-11
+    "expected_p_text": 0.7189426074008014,
+    "expected_p_route": 0.7100978554062172,
+    "expected_p_full": 0.9996974879549108,
+    "expected_p_descend": 9.296628779951935e-13
   },
   {
     "path": "<documents>/paradox interactive/stellaris",
@@ -3129,10 +4593,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.39617588392666975,
-    "expected_p_route": 0.6448985844748512,
-    "expected_p_full": 0.9966601358495737,
-    "expected_p_descend": 1.7571746911204567e-15
+    "expected_p_text": 0.3652049817808209,
+    "expected_p_route": 0.6157528583092657,
+    "expected_p_full": 0.9981052914670671,
+    "expected_p_descend": 1.4017088765416173e-15,
+    "files": [
+      [
+        "Saves/セーブ.log",
+        0
+      ],
+      [
+        "セーブ3",
+        849115
+      ],
+      [
+        "Saves/セーブ6.json",
+        953844
+      ],
+      [
+        "セーブ9.dat",
+        1058573
+      ],
+      [
+        "Saves/セーブ12.sav",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/habitat/saved",
@@ -3162,10 +4648,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.14717749274585695,
-    "expected_p_route": 0.12487121627583049,
-    "expected_p_full": 0.16116407708695366,
-    "expected_p_descend": 0.0003735876218541667
+    "expected_p_text": 0.14061462389447285,
+    "expected_p_route": 0.13600099220599793,
+    "expected_p_full": 0.49117649085254816,
+    "expected_p_descend": 2.1120279793026663e-06,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/config.ini",
+        0
+      ],
+      [
+        "76561198000000001/autosave4.ini",
+        857034
+      ],
+      [
+        "options8.ini",
+        961763
+      ],
+      [
+        "94f078e7d8354e7a/logs/crash12.ini",
+        1066492
+      ],
+      [
+        "76561198000000001/セーブ3.ini",
+        0
+      ],
+      [
+        "data_backup7.ini",
+        1275950
+      ]
+    ]
   },
   {
     "path": "<appdata>/sospoot/<uid>",
@@ -3195,10 +4707,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5687393359605686,
-    "expected_p_route": 0.1721492914114101,
-    "expected_p_full": 0.9800732414652714,
-    "expected_p_descend": 3.8571560526040546e-11
+    "expected_p_text": 0.7008105898887426,
+    "expected_p_route": 0.422705114763293,
+    "expected_p_full": 0.9947712745515627,
+    "expected_p_descend": 4.30640492266699e-12
   },
   {
     "path": "<localappdata>/aether/saved/savegames",
@@ -3228,10 +4740,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.938089882423654,
-    "expected_p_route": 0.8350759938209288,
-    "expected_p_full": 0.9039973401807044,
-    "expected_p_descend": 1.4133976512808152e-11
+    "expected_p_text": 0.9654283658938057,
+    "expected_p_route": 0.9038533171184144,
+    "expected_p_full": 0.8962279152048088,
+    "expected_p_descend": 7.341291959733946e-12,
+    "files": [
+      [
+        "crash",
+        0
+      ],
+      [
+        "save6.ini",
+        872872
+      ],
+      [
+        "profile12.png",
+        977601
+      ],
+      [
+        "autosave5.db",
+        1082330
+      ],
+      [
+        "セーブ11.dat",
+        0
+      ],
+      [
+        "slot4",
+        1291788
+      ],
+      [
+        "Player10.ini",
+        1396517
+      ],
+      [
+        "options3.png",
+        1501246
+      ]
+    ]
   },
   {
     "path": "<localappdata>/bandai namco entertainment/tales of arise/saved/savegames",
@@ -3261,10 +4807,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8841086436333848,
-    "expected_p_route": 0.9144704759942751,
-    "expected_p_full": 0.8753292101811636,
-    "expected_p_descend": 7.993664245020573e-18
+    "expected_p_text": 0.9406623443352751,
+    "expected_p_route": 0.9747126284745792,
+    "expected_p_full": 0.9983685572477528,
+    "expected_p_descend": 1.9862702131963743e-17,
+    "files": [
+      [
+        "slot_1/Player.sav",
+        0
+      ],
+      [
+        "76561198000000001/crash7",
+        880791
+      ],
+      [
+        "Saves/slot1.save",
+        985520
+      ],
+      [
+        "94f078e7d8354e7a/logs/config8.db",
+        1090249
+      ],
+      [
+        "セーブ2.json",
+        0
+      ],
+      [
+        "world9.ini",
+        1299707
+      ],
+      [
+        "slot_1/autosave3.bak",
+        1404436
+      ],
+      [
+        "76561198000000001/data_backup10.dat",
+        1509165
+      ],
+      [
+        "Saves/profile4.log",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/11bitstudios/thealters/steam/saved/savegames/<uid>",
@@ -3294,10 +4878,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8686837656315236,
-    "expected_p_route": 0.8550787002188912,
-    "expected_p_full": 0.9961798256338481,
-    "expected_p_descend": 1.227534965898145e-15
+    "expected_p_text": 0.9633259295839994,
+    "expected_p_route": 0.9714876363670123,
+    "expected_p_full": 0.999762471507039,
+    "expected_p_descend": 4.378183148989072e-16
   },
   {
     "path": "<localappdata>/jackbox games/the jackbox party pack 12",
@@ -3327,10 +4911,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8054846855729902,
-    "expected_p_route": 0.5006787652127014,
-    "expected_p_full": 0.9879982074287894,
-    "expected_p_descend": 2.099646251825751e-14
+    "expected_p_text": 0.883449369682953,
+    "expected_p_route": 0.5565490141624369,
+    "expected_p_full": 0.9866992767693827,
+    "expected_p_descend": 2.0897882567016e-14,
+    "files": [
+      [
+        "Saves/options.sav",
+        0
+      ],
+      [
+        "world9.ini",
+        896629
+      ]
+    ]
   },
   {
     "path": "<localappdata>/thequarry/saved/savegames",
@@ -3360,10 +4954,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8909023346387978,
-    "expected_p_route": 0.9175497836729514,
-    "expected_p_full": 0.9986721348163711,
-    "expected_p_descend": 3.2242976524350585e-18
+    "expected_p_text": 0.9417696371708706,
+    "expected_p_route": 0.9778250925615034,
+    "expected_p_full": 0.9999534634169261,
+    "expected_p_descend": 4.030162024918063e-17,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/profile",
+        0
+      ],
+      [
+        "76561198000000001/data_backup10.db",
+        904548
+      ],
+      [
+        "autosave7.ini",
+        1009277
+      ]
+    ]
   },
   {
     "path": "<documents>/timberborn/experimentalsaves",
@@ -3393,10 +5001,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.8251266542835196,
-    "expected_p_route": 0.796330770707584,
-    "expected_p_full": 0.998504977541986,
-    "expected_p_descend": 9.441561325864037e-19
+    "expected_p_text": 0.8982715995747965,
+    "expected_p_route": 0.9519496984214512,
+    "expected_p_full": 0.9998654868979306,
+    "expected_p_descend": 9.255539631320828e-19
   },
   {
     "path": "<localappdata>/belfry/saved/savegames/<uid>",
@@ -3426,10 +5034,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8330319023448244,
-    "expected_p_route": 0.7150117160083791,
-    "expected_p_full": 0.8688779637593503,
-    "expected_p_descend": 7.706427670468231e-05
+    "expected_p_text": 0.9649645543941113,
+    "expected_p_route": 0.8728785172481301,
+    "expected_p_full": 0.967353187968285,
+    "expected_p_descend": 0.0006434490145244549,
+    "files": [
+      [
+        "autosave.ini",
+        0
+      ],
+      [
+        "Player12",
+        920386
+      ],
+      [
+        "world11.dat",
+        1025115
+      ],
+      [
+        "save10.db",
+        1129844
+      ],
+      [
+        "セーブ9.png",
+        0
+      ]
+    ]
   },
   {
     "path": "<documents>/trackmania/profiles",
@@ -3459,10 +5089,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6038784286891352,
-    "expected_p_route": 0.43788863454840216,
-    "expected_p_full": 0.982418539487877,
-    "expected_p_descend": 1.3126872966016462e-07
+    "expected_p_text": 0.5571896176961229,
+    "expected_p_route": 0.4032051468787201,
+    "expected_p_full": 0.9982920672967855,
+    "expected_p_descend": 7.350039313178716e-08,
+    "files": [
+      [
+        "slot_1/world.log",
+        0
+      ],
+      [
+        "76561198000000001/slot",
+        928305
+      ],
+      [
+        "Saves/save.json",
+        1033034
+      ],
+      [
+        "94f078e7d8354e7a/logs/data_backup.dat",
+        1137763
+      ],
+      [
+        "セーブ.sav",
+        0
+      ],
+      [
+        "crash.db",
+        1347221
+      ]
+    ]
   },
   {
     "path": "<mygames>/transformers/transgame/savedata",
@@ -3492,10 +5148,10 @@
       1.0,
       0.0
     ],
-    "expected_p_text": 0.9080929245729823,
-    "expected_p_route": 0.9128206163125355,
-    "expected_p_full": 0.9972388920044412,
-    "expected_p_descend": 6.461893900667273e-18
+    "expected_p_text": 0.9199096691518627,
+    "expected_p_route": 0.976736180532191,
+    "expected_p_full": 0.9998051158097945,
+    "expected_p_descend": 2.209051986367645e-18
   },
   {
     "path": "<steamcloud>/<uid>/<numid>",
@@ -3525,10 +5181,44 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.17809854188014645,
-    "expected_p_route": 0.32538300214331384,
-    "expected_p_full": 0.9064931040318961,
-    "expected_p_descend": 2.7162045459437155e-16
+    "expected_p_text": 0.19170928697481615,
+    "expected_p_route": 0.2743816391144043,
+    "expected_p_full": 0.9951062696583973,
+    "expected_p_descend": 4.609383778726936e-17,
+    "files": [
+      [
+        "Saves/config.bak",
+        0
+      ],
+      [
+        "autosave2.db",
+        944143
+      ],
+      [
+        "Saves/options4.sav",
+        1048872
+      ],
+      [
+        "crash6.dat",
+        1153601
+      ],
+      [
+        "Saves/セーブ8.json",
+        0
+      ],
+      [
+        "data_backup10",
+        1363059
+      ],
+      [
+        "Saves/save12.log",
+        1467788
+      ],
+      [
+        "slot1.ini",
+        1572517
+      ]
+    ]
   },
   {
     "path": "<steamcloud>/<uid>/<numid>/remote/save",
@@ -3558,10 +5248,48 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8959129397037722,
-    "expected_p_route": 0.8364169104908499,
-    "expected_p_full": 0.9902484803803528,
-    "expected_p_descend": 2.8808855133512945e-13
+    "expected_p_text": 0.9317225474735917,
+    "expected_p_route": 0.9033163814889292,
+    "expected_p_full": 0.999485434309124,
+    "expected_p_descend": 1.3748257144000935e-11,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/slot",
+        0
+      ],
+      [
+        "76561198000000001/profile3.ini",
+        952062
+      ],
+      [
+        "config6.png",
+        1056791
+      ],
+      [
+        "94f078e7d8354e7a/logs/options9.db",
+        1161520
+      ],
+      [
+        "76561198000000001/セーブ12.dat",
+        0
+      ],
+      [
+        "save2",
+        1370978
+      ],
+      [
+        "94f078e7d8354e7a/logs/world5.ini",
+        1475707
+      ],
+      [
+        "76561198000000001/Player8.png",
+        1580436
+      ],
+      [
+        "autosave11.db",
+        0
+      ]
+    ]
   },
   {
     "path": "<locallow>/house house/untitled goose game",
@@ -3591,10 +5319,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5980081406167226,
-    "expected_p_route": 0.45138736659931894,
-    "expected_p_full": 0.9767704170028556,
-    "expected_p_descend": 3.883986386350624e-16
+    "expected_p_text": 0.692345898302011,
+    "expected_p_route": 0.6336009611705332,
+    "expected_p_full": 0.9949821653629076,
+    "expected_p_descend": 7.730873526793479e-16
   },
   {
     "path": "<localappdata>/while_we_wait_here/saved/savegames",
@@ -3624,10 +5352,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8957436534086758,
-    "expected_p_route": 0.9191234399862173,
-    "expected_p_full": 0.9972697981318556,
-    "expected_p_descend": 7.317892088367081e-13
+    "expected_p_text": 0.9346707435025039,
+    "expected_p_route": 0.976891476611118,
+    "expected_p_full": 0.9998316141476863,
+    "expected_p_descend": 7.282014470871732e-12,
+    "files": [
+      [
+        "Player.db",
+        0
+      ],
+      [
+        "crash5",
+        967900
+      ]
+    ]
   },
   {
     "path": "<locallow>/emberheart games/wizordum/saves",
@@ -3657,10 +5395,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8603707690964372,
-    "expected_p_route": 0.9102914442403099,
-    "expected_p_full": 0.9990378526878729,
-    "expected_p_descend": 1.5517392267660703e-13
+    "expected_p_text": 0.9186771759025512,
+    "expected_p_route": 0.9785280749729502,
+    "expected_p_full": 0.9999649642288455,
+    "expected_p_descend": 1.215385331404582e-13,
+    "files": [
+      [
+        "slot_1/save.sav",
+        0
+      ],
+      [
+        "76561198000000001/config6.ini",
+        975819
+      ],
+      [
+        "Saves/data_backup12.sav",
+        1080548
+      ]
+    ]
   },
   {
     "path": "<gamedir>/wonderful everyday down the rabbit-hole/userdata",
@@ -3690,10 +5442,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8465798632529683,
-    "expected_p_route": 0.7825474562481445,
-    "expected_p_full": 0.9672779617927137,
-    "expected_p_descend": 4.173345844320929e-17
+    "expected_p_text": 0.763949003510645,
+    "expected_p_route": 0.7640878554609545,
+    "expected_p_full": 0.9928353990332986,
+    "expected_p_descend": 3.8857726712852545e-19
   },
   {
     "path": "<documents>/wolverine/wgame/savedata",
@@ -3723,10 +5475,32 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.9147989123884316,
-    "expected_p_route": 0.7924331374755662,
-    "expected_p_full": 0.9945999332152853,
-    "expected_p_descend": 1.6345634407472538e-12
+    "expected_p_text": 0.9217440967127769,
+    "expected_p_route": 0.876634763065371,
+    "expected_p_full": 0.9992238497415443,
+    "expected_p_descend": 2.0914566638849802e-11,
+    "files": [
+      [
+        "Saves/profile.bak",
+        0
+      ],
+      [
+        "data_backup8.ini",
+        991657
+      ],
+      [
+        "Saves/autosave3.json",
+        1096386
+      ],
+      [
+        "world11.db",
+        1201115
+      ],
+      [
+        "Saves/セーブ6.save",
+        0
+      ]
+    ]
   },
   {
     "path": "<mygames>/xcom - enemy unknown/xcomgame/savedata",
@@ -3756,10 +5530,36 @@
       0.0,
       0.0
     ],
-    "expected_p_text": 0.8398725648985905,
-    "expected_p_route": 0.9084944149719473,
-    "expected_p_full": 0.995525566144979,
-    "expected_p_descend": 1.1245887639846662e-18
+    "expected_p_text": 0.8267727233169119,
+    "expected_p_route": 0.9577346485331202,
+    "expected_p_full": 0.9999252924190736,
+    "expected_p_descend": 4.341920563996929e-19,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/data_backup.ini",
+        0
+      ],
+      [
+        "76561198000000001/options9",
+        999576
+      ],
+      [
+        "Player5.dat",
+        1104305
+      ],
+      [
+        "94f078e7d8354e7a/logs/slot1.db",
+        1209034
+      ],
+      [
+        "76561198000000001/セーブ10.png",
+        0
+      ],
+      [
+        "autosave6.ini",
+        1418492
+      ]
+    ]
   },
   {
     "path": "<mygames>/xcom - enemy within/xcomgame/savedata",
@@ -3789,10 +5589,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.8465438847126666,
-    "expected_p_route": 0.9084944149719473,
-    "expected_p_full": 0.9822453729421579,
-    "expected_p_descend": 3.585122059331611e-15
+    "expected_p_text": 0.8445410906898152,
+    "expected_p_route": 0.9577346485331202,
+    "expected_p_full": 0.9994644304359942,
+    "expected_p_descend": 1.1669385007661642e-16
   },
   {
     "path": "<gamedir>/left4dead2/cfg",
@@ -3822,10 +5622,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.15592668894221834,
-    "expected_p_route": 0.21102009453547302,
-    "expected_p_full": 0.0706566116777692,
-    "expected_p_descend": 3.9204735242908964e-17
+    "expected_p_text": 0.1584089796549113,
+    "expected_p_route": 0.17133676120670036,
+    "expected_p_full": 0.7926417400600666,
+    "expected_p_descend": 4.4583143535665995e-17,
+    "files": [
+      [
+        "world.ini",
+        0
+      ],
+      [
+        "slot11.ini",
+        1015414
+      ],
+      [
+        "save9.ini",
+        1120143
+      ],
+      [
+        "data_backup7.ini",
+        1224872
+      ],
+      [
+        "セーブ5.ini",
+        0
+      ],
+      [
+        "crash3.ini",
+        1434330
+      ],
+      [
+        "options1.ini",
+        1539059
+      ],
+      [
+        "autosave12.ini",
+        1643788
+      ]
+    ]
   },
   {
     "path": "<gamedir>/vampire/cfg",
@@ -3855,10 +5689,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.2790538241097845,
-    "expected_p_route": 0.04576762948784597,
-    "expected_p_full": 0.1568857347553556,
-    "expected_p_descend": 9.828608739375441e-07
+    "expected_p_text": 0.3330424444342734,
+    "expected_p_route": 0.059185702563949484,
+    "expected_p_full": 0.1773820460875164,
+    "expected_p_descend": 3.258852046563874e-07,
+    "files": [
+      [
+        "slot_1/セーブ.bak",
+        0
+      ],
+      [
+        "76561198000000001/セーブ12.db",
+        1023333
+      ],
+      [
+        "Saves/セーブ11.sav",
+        1128062
+      ],
+      [
+        "94f078e7d8354e7a/logs/セーブ10.dat",
+        1232791
+      ],
+      [
+        "セーブ9.json",
+        0
+      ],
+      [
+        "セーブ8",
+        1442249
+      ],
+      [
+        "slot_1/セーブ7.log",
+        1546978
+      ],
+      [
+        "76561198000000001/セーブ6.ini",
+        1651707
+      ],
+      [
+        "Saves/セーブ5.save",
+        0
+      ]
+    ]
   },
   {
     "path": "<mygames>/xcom - enemy unknown/xcomgame/config",
@@ -3888,10 +5760,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.18643979561212962,
-    "expected_p_route": 0.15160889204739786,
-    "expected_p_full": 0.10705080370641244,
-    "expected_p_descend": 1.1579994868831549e-06
+    "expected_p_text": 0.14674036218495573,
+    "expected_p_route": 0.09385515168404034,
+    "expected_p_full": 0.01749502572804264,
+    "expected_p_descend": 2.6743156442869302e-06
   },
   {
     "path": "<mygames>/xcom - enemy within/xcomgame/config",
@@ -3921,10 +5793,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.1945199997375332,
-    "expected_p_route": 0.16153918412185345,
-    "expected_p_full": 0.07248590568071031,
-    "expected_p_descend": 5.3823788011139505e-05
+    "expected_p_text": 0.16446008040613838,
+    "expected_p_route": 0.13579722559825705,
+    "expected_p_full": 0.5992388670647385,
+    "expected_p_descend": 2.2463524406310634e-05,
+    "files": [
+      [
+        "Saves/slot.sav",
+        0
+      ],
+      [
+        "profile1",
+        1039171
+      ]
+    ]
   },
   {
     "path": "<xdgdata>/feral-interactive/xcom/writablefiles",
@@ -3954,10 +5836,24 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.18865301500956222,
-    "expected_p_route": 0.32589795135992206,
-    "expected_p_full": 0.022196928035961204,
-    "expected_p_descend": 6.019861566063485e-19
+    "expected_p_text": 0.19812529646720675,
+    "expected_p_route": 0.3997246251456147,
+    "expected_p_full": 0.400495994456451,
+    "expected_p_descend": 4.372888372127785e-18,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/crash.db",
+        0
+      ],
+      [
+        "76561198000000001/save2",
+        1047090
+      ],
+      [
+        "profile4.png",
+        1151819
+      ]
+    ]
   },
   {
     "path": "<mygames>/unrealengine3/remembermegame/config",
@@ -3987,10 +5883,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.22807303878844712,
-    "expected_p_route": 0.05358908927405171,
-    "expected_p_full": 0.05250685940695316,
-    "expected_p_descend": 1.7988300460077863e-18
+    "expected_p_text": 0.13333719052208032,
+    "expected_p_route": 0.03422034798448048,
+    "expected_p_full": 0.006951410829856607,
+    "expected_p_descend": 1.8179337784696833e-18
   },
   {
     "path": "<xdgdata>/.local/share/starbreeze/payday2",
@@ -4020,10 +5916,32 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.2080245926347454,
-    "expected_p_route": 0.2593751947094371,
-    "expected_p_full": 0.02047077846472588,
-    "expected_p_descend": 2.934492328911814e-19
+    "expected_p_text": 0.2176984814134758,
+    "expected_p_route": 0.2633552869779225,
+    "expected_p_full": 0.2196096614878995,
+    "expected_p_descend": 2.5288638554721125e-20,
+    "files": [
+      [
+        "save",
+        0
+      ],
+      [
+        "config4.db",
+        1062928
+      ],
+      [
+        "data_backup8.ini",
+        1167657
+      ],
+      [
+        "Player12.dat",
+        1272386
+      ],
+      [
+        "セーブ3.png",
+        0
+      ]
+    ]
   },
   {
     "path": "<appdata>/warner bros. interactive entertainment/lego marvel super heroes",
@@ -4053,10 +5971,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7341960570219864,
-    "expected_p_route": 0.7801713942581328,
-    "expected_p_full": 0.3047855785847533,
-    "expected_p_descend": 0.6332359189041775
+    "expected_p_text": 0.6825049172859363,
+    "expected_p_route": 0.8177912644005219,
+    "expected_p_full": 0.9530669376721141,
+    "expected_p_descend": 0.8323602337705571,
+    "files": [
+      [
+        "slot_1/options.bak",
+        0
+      ],
+      [
+        "76561198000000001/world5.ini",
+        1070847
+      ],
+      [
+        "Saves/crash10.json",
+        1175576
+      ],
+      [
+        "94f078e7d8354e7a/logs/profile2.db",
+        1280305
+      ],
+      [
+        "セーブ7.save",
+        0
+      ],
+      [
+        "Player12",
+        1489763
+      ]
+    ]
   },
   {
     "path": "<gamedir>/bmgame/config",
@@ -4086,10 +6030,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.1405117475623221,
-    "expected_p_route": 0.14237539957838874,
-    "expected_p_full": 0.007838797970028219,
-    "expected_p_descend": 2.3004993106507154e-18
+    "expected_p_text": 0.08411700395377994,
+    "expected_p_route": 0.10713818880102215,
+    "expected_p_full": 0.0033150991773737053,
+    "expected_p_descend": 9.413414046044656e-18
   },
   {
     "path": "<documents>/wb games/batman arkham knight",
@@ -4119,10 +6063,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.7738693998667512,
-    "expected_p_route": 0.4074077434773506,
-    "expected_p_full": 0.05722557863314392,
-    "expected_p_descend": 0.0006085186425911297
+    "expected_p_text": 0.85915240711645,
+    "expected_p_route": 0.44316396808098396,
+    "expected_p_full": 0.9494340213916866,
+    "expected_p_descend": 0.0011090561932931375,
+    "files": [
+      [
+        "Saves/data_backup.log",
+        0
+      ],
+      [
+        "options7",
+        1086685
+      ],
+      [
+        "Saves/Player1.json",
+        1191414
+      ],
+      [
+        "slot8.dat",
+        1296143
+      ],
+      [
+        "Saves/セーブ2.sav",
+        0
+      ],
+      [
+        "autosave9.db",
+        1505601
+      ],
+      [
+        "Saves/profile3.bak",
+        1610330
+      ],
+      [
+        "save10.png",
+        1715059
+      ]
+    ]
   },
   {
     "path": "<gamedir>/kidgame/config",
@@ -4152,10 +6130,48 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.238414604311709,
-    "expected_p_route": 0.20433187838847333,
-    "expected_p_full": 0.009478258529598512,
-    "expected_p_descend": 2.885906825630992e-11
+    "expected_p_text": 0.16299598842545615,
+    "expected_p_route": 0.24146477581850367,
+    "expected_p_full": 0.06998423605997624,
+    "expected_p_descend": 2.2368216976792044e-09,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/autosave.ini",
+        0
+      ],
+      [
+        "76561198000000001/Player8.ini",
+        1094604
+      ],
+      [
+        "world3.ini",
+        1199333
+      ],
+      [
+        "94f078e7d8354e7a/logs/save11.ini",
+        1304062
+      ],
+      [
+        "76561198000000001/セーブ6.ini",
+        0
+      ],
+      [
+        "options1.ini",
+        1513520
+      ],
+      [
+        "94f078e7d8354e7a/logs/config9.ini",
+        1618249
+      ],
+      [
+        "76561198000000001/profile4.ini",
+        1722978
+      ],
+      [
+        "slot12.ini",
+        0
+      ]
+    ]
   },
   {
     "path": "<mygames>/blazerush",
@@ -4185,10 +6201,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.5047007500951567,
-    "expected_p_route": 0.5751212130019686,
-    "expected_p_full": 0.0027114393641024985,
-    "expected_p_descend": 3.7857998473359466e-14
+    "expected_p_text": 0.4743622339230524,
+    "expected_p_route": 0.5430457005210187,
+    "expected_p_full": 0.000449680683325639,
+    "expected_p_descend": 6.360150491805681e-15
   },
   {
     "path": "<mygames>/life is strange/lifeisstrangegame/config",
@@ -4218,10 +6234,20 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.33765257943791704,
-    "expected_p_route": 0.31481552998149714,
-    "expected_p_full": 0.001560207346547137,
-    "expected_p_descend": 3.832298404894704e-12
+    "expected_p_text": 0.2640352058133046,
+    "expected_p_route": 0.21451937554079614,
+    "expected_p_full": 0.0006930969970999596,
+    "expected_p_descend": 3.1437408926682173e-13,
+    "files": [
+      [
+        "セーブ",
+        0
+      ],
+      [
+        "セーブ10.ini",
+        1110442
+      ]
+    ]
   },
   {
     "path": "<macappsupport>/feral interactive/life is strange/vfs/local/my games/life is strange/config",
@@ -4251,10 +6277,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.1805660575911744,
-    "expected_p_route": 0.025782950614688365,
-    "expected_p_full": 0.008029273479866548,
-    "expected_p_descend": 1.1789329902544677e-18
+    "expected_p_text": 0.11583073075438624,
+    "expected_p_route": 0.0240344690202589,
+    "expected_p_full": 0.09422774757298233,
+    "expected_p_descend": 1.5127315470600584e-18,
+    "files": [
+      [
+        "slot_1/config.sav",
+        0
+      ],
+      [
+        "76561198000000001/autosave11",
+        1118361
+      ],
+      [
+        "Saves/options9.save",
+        1223090
+      ]
+    ]
   },
   {
     "path": "<locallow>/giant army/universe sandbox",
@@ -4284,10 +6324,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.2616848458009899,
-    "expected_p_route": 0.5856033586393022,
-    "expected_p_full": 0.9489901809511685,
-    "expected_p_descend": 4.134500650191631e-15
+    "expected_p_text": 0.24622415671480605,
+    "expected_p_route": 0.6384602176298976,
+    "expected_p_full": 0.9954590963240589,
+    "expected_p_descend": 1.3688508030007372e-15
   },
   {
     "path": "<xdgconfig>/unity3d/giant army/universe sandbox",
@@ -4317,10 +6357,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.4045951102725026,
-    "expected_p_route": 0.6893480833925382,
-    "expected_p_full": 0.2553802429045885,
-    "expected_p_descend": 0.7762169752539853
+    "expected_p_text": 0.3367962039919299,
+    "expected_p_route": 0.6746598124230039,
+    "expected_p_full": 0.8657266930692493,
+    "expected_p_descend": 0.6978852218447169,
+    "files": [
+      [
+        "Saves/crash.sav",
+        0
+      ],
+      [
+        "save.ini",
+        1134199
+      ],
+      [
+        "Saves/profile.sav",
+        1238928
+      ],
+      [
+        "autosave.ini",
+        1343657
+      ],
+      [
+        "Saves/セーブ.sav",
+        0
+      ]
+    ]
   },
   {
     "path": "<gamedir>/bms/cfg",
@@ -4350,10 +6412,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.21032306753044078,
-    "expected_p_route": 0.45890930302728694,
-    "expected_p_full": 0.028569826049247016,
-    "expected_p_descend": 3.937004677833777e-16
+    "expected_p_text": 0.260549696769028,
+    "expected_p_route": 0.30428903953018266,
+    "expected_p_full": 0.09868911075968942,
+    "expected_p_descend": 4.591993768131981e-17,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/Player",
+        0
+      ],
+      [
+        "76561198000000001/crash1.db",
+        1142118
+      ],
+      [
+        "slot2.ini",
+        1246847
+      ],
+      [
+        "94f078e7d8354e7a/logs/config3.dat",
+        1351576
+      ],
+      [
+        "76561198000000001/セーブ4.png",
+        0
+      ],
+      [
+        "world5",
+        1561034
+      ]
+    ]
   },
   {
     "path": "<localappdata>/silenthill2/saved/config/windows",
@@ -4383,10 +6471,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.012306585657718862,
-    "expected_p_route": 0.007688422152117539,
-    "expected_p_full": 0.026988477222912408,
-    "expected_p_descend": 2.266161564973317e-19
+    "expected_p_text": 0.003617168354722309,
+    "expected_p_route": 0.007348628480423194,
+    "expected_p_full": 0.015353640766708832,
+    "expected_p_descend": 1.0450609332979762e-18
   },
   {
     "path": "<localappdata>/silenthill2/saved/config/wingdk",
@@ -4416,10 +6504,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.01691996918569644,
-    "expected_p_route": 0.015572552662435289,
-    "expected_p_full": 0.0345608566301346,
-    "expected_p_descend": 6.704143599493466e-18
+    "expected_p_text": 0.007715732829546997,
+    "expected_p_route": 0.00832223689549307,
+    "expected_p_full": 0.3380039612082,
+    "expected_p_descend": 4.0942599566265896e-17,
+    "files": [
+      [
+        "options.ini",
+        0
+      ],
+      [
+        "world3",
+        1157956
+      ],
+      [
+        "crash6.dat",
+        1262685
+      ],
+      [
+        "profile9.db",
+        1367414
+      ],
+      [
+        "セーブ12.png",
+        0
+      ],
+      [
+        "Player2.ini",
+        1576872
+      ],
+      [
+        "data_backup5",
+        1681601
+      ],
+      [
+        "config8.dat",
+        1786330
+      ]
+    ]
   },
   {
     "path": "<locallow>/freehold games/cavesofqud/local",
@@ -4449,10 +6571,48 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.36007747044168287,
-    "expected_p_route": 0.5806081622513278,
-    "expected_p_full": 0.005883148878508707,
-    "expected_p_descend": 1.812979670060444e-18
+    "expected_p_text": 0.3938516633156672,
+    "expected_p_route": 0.6905494477381975,
+    "expected_p_full": 0.295627529422166,
+    "expected_p_descend": 1.1204925258827387e-18,
+    "files": [
+      [
+        "slot_1/profile.log",
+        0
+      ],
+      [
+        "76561198000000001/data_backup4",
+        1165875
+      ],
+      [
+        "Saves/autosave8.json",
+        1270604
+      ],
+      [
+        "94f078e7d8354e7a/logs/world12.dat",
+        1375333
+      ],
+      [
+        "セーブ3.sav",
+        0
+      ],
+      [
+        "config7.db",
+        1584791
+      ],
+      [
+        "slot_1/slot11.bak",
+        1689520
+      ],
+      [
+        "76561198000000001/crash2.png",
+        1794249
+      ],
+      [
+        "Saves/Player6.save",
+        0
+      ]
+    ]
   },
   {
     "path": "<xdgconfig>/unity3d/freehold games/cavesofqud/local",
@@ -4482,10 +6642,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.5254443640661726,
-    "expected_p_route": 0.7148109938641305,
-    "expected_p_full": 0.00728956348800037,
-    "expected_p_descend": 1.4947242405382312e-18
+    "expected_p_text": 0.46722300341616096,
+    "expected_p_route": 0.688253284188944,
+    "expected_p_full": 0.0013395397195690272,
+    "expected_p_descend": 1.1204925258827387e-18
   },
   {
     "path": "<localappdata>/solitairica/saved/config/windowsnoeditor",
@@ -4515,10 +6675,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.021520207097564602,
-    "expected_p_route": 0.011623720965764481,
-    "expected_p_full": 0.006157378882414226,
-    "expected_p_descend": 3.184093451546131e-11
+    "expected_p_text": 0.007123029624007093,
+    "expected_p_route": 0.007584659092998875,
+    "expected_p_full": 0.25089557666668294,
+    "expected_p_descend": 1.197337706635197e-12,
+    "files": [
+      [
+        "Saves/autosave.bak",
+        0
+      ],
+      [
+        "Player6.db",
+        1181713
+      ]
+    ]
   },
   {
     "path": "<documents>/proxy studios/gladius/configuration",
@@ -4548,10 +6718,24 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.3242513091355467,
-    "expected_p_route": 0.38844838184314345,
-    "expected_p_full": 0.0010657172513114628,
-    "expected_p_descend": 6.016856133704712e-10
+    "expected_p_text": 0.257185561254754,
+    "expected_p_route": 0.33787304554370623,
+    "expected_p_full": 0.038298064051233684,
+    "expected_p_descend": 4.2055236893140794e-10,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/world",
+        0
+      ],
+      [
+        "76561198000000001/slot7.ini",
+        1189632
+      ],
+      [
+        "save1.png",
+        1294361
+      ]
+    ]
   },
   {
     "path": "<localappdata>/cd projekt red/cyberpunk 2077",
@@ -4581,10 +6765,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.9255024732536149,
-    "expected_p_route": 0.8421175956549314,
-    "expected_p_full": 0.9450068829553104,
-    "expected_p_descend": 3.6862276986392475e-12
+    "expected_p_text": 0.9788243233339532,
+    "expected_p_route": 0.953766676441335,
+    "expected_p_full": 0.9848836995276009,
+    "expected_p_descend": 2.8018789160854527e-12
   },
   {
     "path": "<localappdata>/phantombrigade/settings",
@@ -4614,10 +6798,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.252754057859976,
-    "expected_p_route": 0.2555121115684323,
-    "expected_p_full": 0.04961564602708053,
-    "expected_p_descend": 5.338844265755148e-06
+    "expected_p_text": 0.2286862429996598,
+    "expected_p_route": 0.23043931807418674,
+    "expected_p_full": 0.7176995083601178,
+    "expected_p_descend": 3.6414085641451913e-06,
+    "files": [
+      [
+        "config.db",
+        0
+      ],
+      [
+        "autosave9",
+        1205470
+      ],
+      [
+        "options5.png",
+        1310199
+      ],
+      [
+        "crash1.dat",
+        1414928
+      ],
+      [
+        "セーブ10.ini",
+        0
+      ]
+    ]
   },
   {
     "path": "<locallow>/mcc",
@@ -4647,10 +6853,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.16584004741969538,
-    "expected_p_route": 0.06671272542932827,
-    "expected_p_full": 0.1968057122863562,
-    "expected_p_descend": 1.3690257320302475e-10
+    "expected_p_text": 0.15301061605964522,
+    "expected_p_route": 0.04295431509169067,
+    "expected_p_full": 0.7185606504699138,
+    "expected_p_descend": 1.2423539770848844e-10,
+    "files": [
+      [
+        "slot_1/slot.sav",
+        0
+      ],
+      [
+        "76561198000000001/profile10.ini",
+        1213389
+      ],
+      [
+        "Saves/config7.sav",
+        1318118
+      ],
+      [
+        "94f078e7d8354e7a/logs/options4.ini",
+        1422847
+      ],
+      [
+        "セーブ1.sav",
+        0
+      ],
+      [
+        "save11.ini",
+        1632305
+      ]
+    ]
   },
   {
     "path": "<locallow>/mcc/saved/config/windowsnoeditor",
@@ -4680,10 +6912,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.02836889975862698,
-    "expected_p_route": 0.018526560317848516,
-    "expected_p_full": 0.008141378764468162,
-    "expected_p_descend": 0.0013087271386283208
+    "expected_p_text": 0.009254959052291165,
+    "expected_p_route": 0.007821454173282538,
+    "expected_p_full": 0.007130620083290472,
+    "expected_p_descend": 4.698945515906576e-06
   },
   {
     "path": "<locallow>/mcc",
@@ -4713,10 +6945,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.16584004741969538,
-    "expected_p_route": 0.1586869257152633,
-    "expected_p_full": 0.028564045818079278,
-    "expected_p_descend": 6.222291500509679e-17
+    "expected_p_text": 0.15301061605964522,
+    "expected_p_route": 0.20819504283597692,
+    "expected_p_full": 0.8673019452195181,
+    "expected_p_descend": 9.812577742195268e-18,
+    "files": [
+      [
+        "Saves/Player.bak",
+        0
+      ],
+      [
+        "crash12.ini",
+        1229227
+      ],
+      [
+        "Saves/slot11.json",
+        1333956
+      ],
+      [
+        "config10.db",
+        1438685
+      ],
+      [
+        "Saves/セーブ9.save",
+        0
+      ],
+      [
+        "world8",
+        1648143
+      ],
+      [
+        "Saves/autosave7.sav",
+        1752872
+      ],
+      [
+        "data_backup6.png",
+        1857601
+      ]
+    ]
   },
   {
     "path": "<localappdata>/mw5mercs/saved/config/windowsnoeditor",
@@ -4746,10 +7012,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.023502753663877024,
-    "expected_p_route": 0.016730744152716057,
-    "expected_p_full": 0.011212543252784974,
-    "expected_p_descend": 3.1899608766107133e-13
+    "expected_p_text": 0.006968140242615314,
+    "expected_p_route": 0.007821454173282538,
+    "expected_p_full": 0.09743589558833513,
+    "expected_p_descend": 1.4570081302934606e-14,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/save.ini",
+        0
+      ],
+      [
+        "76561198000000001/config",
+        1237146
+      ],
+      [
+        "data_backup.dat",
+        1341875
+      ],
+      [
+        "94f078e7d8354e7a/logs/Player.db",
+        1446604
+      ],
+      [
+        "76561198000000001/セーブ.png",
+        0
+      ],
+      [
+        "profile.ini",
+        1656062
+      ],
+      [
+        "94f078e7d8354e7a/logs/crash",
+        1760791
+      ],
+      [
+        "76561198000000001/world.dat",
+        1865520
+      ],
+      [
+        "options.db",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/mw5mercs/saved/savedhotas/hotasmappings.remap",
@@ -4779,10 +7083,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.38648395283625975,
-    "expected_p_route": 0.2763518835015433,
-    "expected_p_full": 0.02119590835380118,
-    "expected_p_descend": 5.349747442547563e-13
+    "expected_p_text": 0.44633545212979525,
+    "expected_p_route": 0.2156955662137953,
+    "expected_p_full": 0.0008066247397957814,
+    "expected_p_descend": 2.0917552064680177e-13
   },
   {
     "path": "<localappdata>/bandai namco entertainment/tales of arise/config/windowsnoeditor",
@@ -4812,10 +7116,20 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.05523151271077953,
-    "expected_p_route": 0.025271382407496143,
-    "expected_p_full": 0.0022298530977639818,
-    "expected_p_descend": 1.0977824421695637e-14
+    "expected_p_text": 0.024120726095725346,
+    "expected_p_route": 0.01671040746615807,
+    "expected_p_full": 0.02992287464104559,
+    "expected_p_descend": 7.103597167894415e-15,
+    "files": [
+      [
+        "profile.ini",
+        0
+      ],
+      [
+        "data_backup2.ini",
+        1252984
+      ]
+    ]
   },
   {
     "path": "<mygames>/mortalshell/dungeonhaven/saved/config/windowsnoeditor",
@@ -4845,10 +7159,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.050380253218253276,
-    "expected_p_route": 0.022573724093256566,
-    "expected_p_full": 0.005828135224760751,
-    "expected_p_descend": 1.298266681666253e-09
+    "expected_p_text": 0.017272006040820787,
+    "expected_p_route": 0.007395958142002965,
+    "expected_p_full": 0.2606573560015138,
+    "expected_p_descend": 6.191073162608363e-12,
+    "files": [
+      [
+        "slot_1/data_backup.bak",
+        0
+      ],
+      [
+        "76561198000000001/options3.db",
+        1260903
+      ],
+      [
+        "Saves/Player6.sav",
+        1365632
+      ]
+    ]
   },
   {
     "path": "<appdata>/kaiko/koa",
@@ -4878,10 +7206,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.30558408474225,
-    "expected_p_route": 0.27607078877677205,
-    "expected_p_full": 0.4030629716440588,
-    "expected_p_descend": 0.02533096101277838
+    "expected_p_text": 0.2762978442501433,
+    "expected_p_route": 0.2830798954544135,
+    "expected_p_full": 0.3183955976522381,
+    "expected_p_descend": 0.15632016815888056
   },
   {
     "path": "<localappdata>/highmoon/saved/config/windowsnoeditor",
@@ -4911,10 +7239,32 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.026778091023106607,
-    "expected_p_route": 0.012878643917338962,
-    "expected_p_full": 0.0009389935164064889,
-    "expected_p_descend": 1.5552748053027446e-14
+    "expected_p_text": 0.00924256928679323,
+    "expected_p_route": 0.007502408207039019,
+    "expected_p_full": 0.02714106169741356,
+    "expected_p_descend": 1.4280859242965067e-15,
+    "files": [
+      [
+        "Saves/world.sav",
+        0
+      ],
+      [
+        "slot5",
+        1276741
+      ],
+      [
+        "Saves/save10.save",
+        1381470
+      ],
+      [
+        "data_backup2.db",
+        1486199
+      ],
+      [
+        "Saves/セーブ7.json",
+        0
+      ]
+    ]
   },
   {
     "path": "<appdata>/roaming/jagged alliance 3",
@@ -4944,10 +7294,36 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.5747555441032376,
-    "expected_p_route": 0.767036658841489,
-    "expected_p_full": 0.0030749598913204683,
-    "expected_p_descend": 8.932135205106783e-19
+    "expected_p_text": 0.6129828087899193,
+    "expected_p_route": 0.8239288601273853,
+    "expected_p_full": 0.0036842172554145754,
+    "expected_p_descend": 1.5984579487273704e-18,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/セーブ.db",
+        0
+      ],
+      [
+        "76561198000000001/セーブ6",
+        1284660
+      ],
+      [
+        "セーブ12.png",
+        1389389
+      ],
+      [
+        "94f078e7d8354e7a/logs/セーブ5.dat",
+        1494118
+      ],
+      [
+        "76561198000000001/セーブ11.ini",
+        0
+      ],
+      [
+        "セーブ4.db",
+        1703576
+      ]
+    ]
   },
   {
     "path": "<localappdata>/plagueproject/saved/config/windowsnoeditor",
@@ -4977,10 +7353,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.029731435198903006,
-    "expected_p_route": 0.022253145425717064,
-    "expected_p_full": 0.007024746962137623,
-    "expected_p_descend": 9.457804562256526e-21
+    "expected_p_text": 0.00791341086025069,
+    "expected_p_route": 0.007078502846812675,
+    "expected_p_full": 0.0037016789143270684,
+    "expected_p_descend": 6.3073702788457e-20
   },
   {
     "path": "<localappdata>/team17/thymesia/saved/config/windowsnoeditor",
@@ -5010,10 +7386,44 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.035832293333503656,
-    "expected_p_route": 0.026406588699354222,
-    "expected_p_full": 0.0008868323729500292,
-    "expected_p_descend": 5.449483811863943e-15
+    "expected_p_text": 0.012267632054752722,
+    "expected_p_route": 0.00845134834765429,
+    "expected_p_full": 0.020859264984054555,
+    "expected_p_descend": 1.748868652890157e-16,
+    "files": [
+      [
+        "slot",
+        0
+      ],
+      [
+        "profile8.db",
+        1300498
+      ],
+      [
+        "config3.ini",
+        1405227
+      ],
+      [
+        "options11.dat",
+        1509956
+      ],
+      [
+        "セーブ6.png",
+        0
+      ],
+      [
+        "save1",
+        1719414
+      ],
+      [
+        "world9.db",
+        1824143
+      ],
+      [
+        "Player4.ini",
+        1928872
+      ]
+    ]
   },
   {
     "path": "<localappdata>/falcom/kuro",
@@ -5043,10 +7453,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.3552715509264182,
-    "expected_p_route": 0.11931348480834054,
-    "expected_p_full": 0.5012916961539999,
-    "expected_p_descend": 2.1926674499558774e-13
+    "expected_p_text": 0.3378039986429253,
+    "expected_p_route": 0.11990795194223225,
+    "expected_p_full": 0.8796136043744303,
+    "expected_p_descend": 3.819537636865971e-14,
+    "files": [
+      [
+        "slot_1/crash.bak",
+        0
+      ],
+      [
+        "76561198000000001/save9.ini",
+        1308417
+      ],
+      [
+        "Saves/profile5.json",
+        1413146
+      ],
+      [
+        "94f078e7d8354e7a/logs/autosave1.db",
+        1517875
+      ],
+      [
+        "セーブ10.save",
+        0
+      ],
+      [
+        "slot6",
+        1727333
+      ],
+      [
+        "slot_1/Player2.sav",
+        1832062
+      ],
+      [
+        "76561198000000001/options11.png",
+        1936791
+      ],
+      [
+        "Saves/data_backup7.log",
+        0
+      ]
+    ]
   },
   {
     "path": "<savedgames>/hades ii/globalsettingswin.sjson",
@@ -5076,10 +7524,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.43410835695696864,
-    "expected_p_route": 0.655556846091309,
-    "expected_p_full": 0.9101547404072562,
-    "expected_p_descend": 2.445630206650212e-09
+    "expected_p_text": 0.5609360002872735,
+    "expected_p_route": 0.7510856773758607,
+    "expected_p_full": 0.9572569001880971,
+    "expected_p_descend": 1.5779404684960866e-10
   },
   {
     "path": "<localappdata>/packages/supergiantgamesllc.hadesii_q53c1yqmx7pha/systemappdata/wgs",
@@ -5109,10 +7557,20 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.8921314893846376,
-    "expected_p_route": 0.896579371233072,
-    "expected_p_full": 0.004210667448562208,
-    "expected_p_descend": 2.998557216782691e-09
+    "expected_p_text": 0.8845329439086381,
+    "expected_p_route": 0.9190022336399932,
+    "expected_p_full": 0.4791377840621733,
+    "expected_p_descend": 1.2278577445072069e-09,
+    "files": [
+      [
+        "Saves/save.log",
+        0
+      ],
+      [
+        "config11",
+        1324255
+      ]
+    ]
   },
   {
     "path": "<localappdata>/belfry/saved/config/wingdkclient",
@@ -5142,10 +7600,24 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.02386155735006949,
-    "expected_p_route": 0.02000343513756278,
-    "expected_p_full": 0.0012184602182868747,
-    "expected_p_descend": 3.54117998393032e-13
+    "expected_p_text": 0.009732677227792452,
+    "expected_p_route": 0.007283192874208427,
+    "expected_p_full": 0.0005315778177247885,
+    "expected_p_descend": 2.1698640886936725e-14,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/options.ini",
+        0
+      ],
+      [
+        "76561198000000001/world12.ini",
+        1332174
+      ],
+      [
+        "crash11.ini",
+        1436903
+      ]
+    ]
   },
   {
     "path": "<documents>/koeitecmo/dynasty warriors origins/ini/<uid>",
@@ -5175,10 +7647,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.6162235711463748,
-    "expected_p_route": 0.2259674733693973,
-    "expected_p_full": 0.022209662332579597,
-    "expected_p_descend": 2.9490413953477662e-15
+    "expected_p_text": 0.7371318538367296,
+    "expected_p_route": 0.2641548634575563,
+    "expected_p_full": 0.002108878774881807,
+    "expected_p_descend": 9.73317819008603e-15
   },
   {
     "path": "<localappdata>/habitat/saved/config/windows",
@@ -5208,10 +7680,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.008794746750978636,
-    "expected_p_route": 0.008508317509082021,
-    "expected_p_full": 0.00792412854082405,
-    "expected_p_descend": 4.759703555212323e-19
+    "expected_p_text": 0.0023111141018424485,
+    "expected_p_route": 0.0073569932179277835,
+    "expected_p_full": 0.2602361260972485,
+    "expected_p_descend": 4.408830871730573e-19,
+    "files": [
+      [
+        "data_backup",
+        0
+      ],
+      [
+        "options1.ini",
+        1348012
+      ],
+      [
+        "Player2.png",
+        1452741
+      ],
+      [
+        "slot3.db",
+        1557470
+      ],
+      [
+        "セーブ4.dat",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/while_we_wait_here/saved/config/windows",
@@ -5241,10 +7735,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.010623970024734761,
-    "expected_p_route": 0.009948313592108586,
-    "expected_p_full": 0.01886365263952671,
-    "expected_p_descend": 2.699229997620304e-08
+    "expected_p_text": 0.0025226666048614494,
+    "expected_p_route": 0.0073569932179277835,
+    "expected_p_full": 0.6139100265567041,
+    "expected_p_descend": 3.935868439570792e-09,
+    "files": [
+      [
+        "slot_1/autosave.sav",
+        0
+      ],
+      [
+        "76561198000000001/Player2",
+        1355931
+      ],
+      [
+        "Saves/world4.save",
+        1460660
+      ],
+      [
+        "94f078e7d8354e7a/logs/save6.db",
+        1565389
+      ],
+      [
+        "セーブ8.json",
+        0
+      ],
+      [
+        "options10.ini",
+        1774847
+      ]
+    ]
   },
   {
     "path": "<localappdata>/swzerocompany/saved",
@@ -5274,10 +7794,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.1960310031709868,
-    "expected_p_route": 0.29692905856824103,
-    "expected_p_full": 0.006082705869692996,
-    "expected_p_descend": 0.0007714787324797276
+    "expected_p_text": 0.1832810971693714,
+    "expected_p_route": 0.2704991106479313,
+    "expected_p_full": 0.0005550788002688885,
+    "expected_p_descend": 2.034989255674739e-06
   },
   {
     "path": "<xdgdata>/yacht club games/mina the hollower/gameprefs.yc",
@@ -5307,10 +7827,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.2866526841270672,
-    "expected_p_route": 0.06625238019974261,
-    "expected_p_full": 0.06728587661416272,
-    "expected_p_descend": 1.77642828721687e-17
+    "expected_p_text": 0.28097310674648995,
+    "expected_p_route": 0.07123733737531864,
+    "expected_p_full": 0.62271797113773,
+    "expected_p_descend": 2.7263905470837302e-17,
+    "files": [
+      [
+        "Saves/セーブ.sav",
+        0
+      ],
+      [
+        "セーブ4.ini",
+        1371769
+      ],
+      [
+        "Saves/セーブ8.sav",
+        1476498
+      ],
+      [
+        "セーブ12.ini",
+        1581227
+      ],
+      [
+        "Saves/セーブ3.sav",
+        0
+      ],
+      [
+        "セーブ7.ini",
+        1790685
+      ],
+      [
+        "Saves/セーブ11.sav",
+        1895414
+      ],
+      [
+        "セーブ2.ini",
+        2000143
+      ]
+    ]
   },
   {
     "path": "<localappdata>/little nightmares enhanced edition/saved/config/windowsnoeditor",
@@ -5340,10 +7894,48 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.07435797742264834,
-    "expected_p_route": 0.05469588229914765,
-    "expected_p_full": 0.001612469772569181,
-    "expected_p_descend": 4.724468644658845e-13
+    "expected_p_text": 0.02718882560424061,
+    "expected_p_route": 0.020559876703536078,
+    "expected_p_full": 0.013410986594108196,
+    "expected_p_descend": 2.2319568189621054e-14,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/config",
+        0
+      ],
+      [
+        "76561198000000001/autosave5.db",
+        1379688
+      ],
+      [
+        "options10.ini",
+        1484417
+      ],
+      [
+        "94f078e7d8354e7a/logs/crash2.dat",
+        1589146
+      ],
+      [
+        "76561198000000001/セーブ7.png",
+        0
+      ],
+      [
+        "data_backup12",
+        1798604
+      ],
+      [
+        "94f078e7d8354e7a/logs/save4.db",
+        1903333
+      ],
+      [
+        "76561198000000001/slot9.ini",
+        2008062
+      ],
+      [
+        "world1.dat",
+        0
+      ]
+    ]
   },
   {
     "path": "<savedgames>/thegamebakers/cairn_retail/persistent/player",
@@ -5373,10 +7965,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.2735216739550572,
-    "expected_p_route": 0.44128837635599677,
-    "expected_p_full": 0.003839342935932763,
-    "expected_p_descend": 9.851815915573538e-12
+    "expected_p_text": 0.30418446518244185,
+    "expected_p_route": 0.4013691575422331,
+    "expected_p_full": 0.0005242679969882972,
+    "expected_p_descend": 4.5461840449499346e-12
   },
   {
     "path": "<localappdata>/townfall/saved/config/windows",
@@ -5406,10 +7998,20 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.007303130525916779,
-    "expected_p_route": 0.007448773033636044,
-    "expected_p_full": 0.0016839935832921777,
-    "expected_p_descend": 8.675313308698795e-15
+    "expected_p_text": 0.0017951677584265612,
+    "expected_p_route": 0.0073569932179277835,
+    "expected_p_full": 0.029500547538625018,
+    "expected_p_descend": 1.4265553048600762e-14,
+    "files": [
+      [
+        "crash.ini",
+        0
+      ],
+      [
+        "save7",
+        1395526
+      ]
+    ]
   },
   {
     "path": "<localappdata>/retrorewind/saved/config",
@@ -5439,10 +8041,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.04206348189647702,
-    "expected_p_route": 0.01436693625007764,
-    "expected_p_full": 0.004297508113601213,
-    "expected_p_descend": 6.941657601070941e-19
+    "expected_p_text": 0.028116121889709397,
+    "expected_p_route": 0.011608745726104154,
+    "expected_p_full": 0.0016778863250517782,
+    "expected_p_descend": 5.580568957870418e-19,
+    "files": [
+      [
+        "slot_1/Player.log",
+        0
+      ],
+      [
+        "76561198000000001/crash8",
+        1403445
+      ],
+      [
+        "Saves/slot3.json",
+        1508174
+      ]
+    ]
   },
   {
     "path": "<documents>/assassin's creed black flag resynced",
@@ -5472,10 +8088,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.7489710405947204,
-    "expected_p_route": 0.7276227634337309,
-    "expected_p_full": 0.004496133550699166,
-    "expected_p_descend": 1.2861427006048761e-16
+    "expected_p_text": 0.8085838656524681,
+    "expected_p_route": 0.7481608437627678,
+    "expected_p_full": 0.000753352627240752,
+    "expected_p_descend": 1.3155510644180932e-18
   },
   {
     "path": "<localappdata>/iris/saved_steam_<uid>]]/config/windows/|",
@@ -5505,10 +8121,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.14312974913581575,
-    "expected_p_route": 0.10092438002198006,
-    "expected_p_full": 0.025393711635296874,
-    "expected_p_descend": 0.1336183513274031
+    "expected_p_text": 0.10701996001578487,
+    "expected_p_route": 0.07456323206097473,
+    "expected_p_full": 0.23169750442618298,
+    "expected_p_descend": 0.01984980395853393,
+    "files": [
+      [
+        "Saves/options.bak",
+        0
+      ],
+      [
+        "world10.db",
+        1419283
+      ],
+      [
+        "Saves/crash7.sav",
+        1524012
+      ],
+      [
+        "profile4.dat",
+        1628741
+      ],
+      [
+        "Saves/セーブ1.json",
+        0
+      ]
+    ]
   },
   {
     "path": "<savedgames>/kingdomcome2/profiles/default",
@@ -5538,10 +8176,36 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.72375155722466,
-    "expected_p_route": 0.766617236827409,
-    "expected_p_full": 0.20638172486431963,
-    "expected_p_descend": 1.8338333595995613e-17
+    "expected_p_text": 0.7823779377026416,
+    "expected_p_route": 0.8428795526402373,
+    "expected_p_full": 0.5190726599596596,
+    "expected_p_descend": 1.1480038583648375e-18,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/profile",
+        0
+      ],
+      [
+        "76561198000000001/data_backup11.ini",
+        1427202
+      ],
+      [
+        "autosave9.png",
+        1531931
+      ],
+      [
+        "94f078e7d8354e7a/logs/world7.db",
+        1636660
+      ],
+      [
+        "76561198000000001/セーブ5.dat",
+        0
+      ],
+      [
+        "config3",
+        1846118
+      ]
+    ]
   },
   {
     "path": "<xdgconfig>/unity3d/osmoticstudios/orwell/prefs",
@@ -5571,10 +8235,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.19576225548086437,
-    "expected_p_route": 0.032026980245087704,
-    "expected_p_full": 0.006527552638938693,
-    "expected_p_descend": 3.572050843414527e-09
+    "expected_p_text": 0.11191550565489129,
+    "expected_p_route": 0.033984459529949246,
+    "expected_p_full": 0.0025545966665379842,
+    "expected_p_descend": 2.0790436260552896e-08
   },
   {
     "path": "<mygames>/a plague tale requiem/enginesettings",
@@ -5604,10 +8268,44 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.3372445434013838,
-    "expected_p_route": 0.6112597446064388,
-    "expected_p_full": 0.0027386199648188896,
-    "expected_p_descend": 1.0965874441075753e-08
+    "expected_p_text": 0.2909344337658845,
+    "expected_p_route": 0.7426227717336426,
+    "expected_p_full": 0.3045242917026803,
+    "expected_p_descend": 9.901605131478386e-08,
+    "files": [
+      [
+        "autosave.db",
+        0
+      ],
+      [
+        "Player",
+        1443040
+      ],
+      [
+        "world.png",
+        1547769
+      ],
+      [
+        "save.dat",
+        1652498
+      ],
+      [
+        "セーブ.ini",
+        0
+      ],
+      [
+        "options.db",
+        1861956
+      ],
+      [
+        "config",
+        1966685
+      ],
+      [
+        "profile.png",
+        2071414
+      ]
+    ]
   },
   {
     "path": "<appdata>/a plague tale requiem/enginesettings",
@@ -5637,10 +8335,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.35383564826053904,
-    "expected_p_route": 0.6225162922877985,
-    "expected_p_full": 0.10523526338360242,
-    "expected_p_descend": 0.7234851633923088
+    "expected_p_text": 0.3009521704726814,
+    "expected_p_route": 0.6762611780247955,
+    "expected_p_full": 0.933276631620738,
+    "expected_p_descend": 0.419920019040471,
+    "files": [
+      [
+        "slot_1/world.sav",
+        0
+      ],
+      [
+        "76561198000000001/slot1.ini",
+        1450959
+      ],
+      [
+        "Saves/save2.sav",
+        1555688
+      ],
+      [
+        "94f078e7d8354e7a/logs/data_backup3.ini",
+        1660417
+      ],
+      [
+        "セーブ4.sav",
+        0
+      ],
+      [
+        "crash5.ini",
+        1869875
+      ],
+      [
+        "slot_1/options6.sav",
+        1974604
+      ],
+      [
+        "76561198000000001/autosave7.ini",
+        2079333
+      ],
+      [
+        "Saves/config8.sav",
+        0
+      ]
+    ]
   },
   {
     "path": "<documents>/timberborn/playerdata",
@@ -5670,10 +8406,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5526866326387012,
-    "expected_p_route": 0.6888382906719244,
-    "expected_p_full": 0.2535328215265141,
-    "expected_p_descend": 0.7103858599969063
+    "expected_p_text": 0.5569716388110462,
+    "expected_p_route": 0.755258473348816,
+    "expected_p_full": 0.13655476594221327,
+    "expected_p_descend": 0.5420162485648503
   },
   {
     "path": "<mygames>/ghost recon wildlands",
@@ -5703,10 +8439,20 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.6766605860967951,
-    "expected_p_route": 0.10109645330219007,
-    "expected_p_full": 0.003752137688905821,
-    "expected_p_descend": 1.1863415024383283e-06
+    "expected_p_text": 0.6890520088898962,
+    "expected_p_route": 0.08654836666893613,
+    "expected_p_full": 0.029699988908460317,
+    "expected_p_descend": 4.8545183284914604e-08,
+    "files": [
+      [
+        "Saves/config.bak",
+        0
+      ],
+      [
+        "autosave3.ini",
+        1466797
+      ]
+    ]
   },
   {
     "path": "<localappdata>/bloodstainedrotn/saved/config/windowsnoeditor",
@@ -5736,10 +8482,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.0322063142220275,
-    "expected_p_route": 0.021807301316774448,
-    "expected_p_full": 0.0051954589683339755,
-    "expected_p_descend": 4.943218981599719e-19
+    "expected_p_text": 0.009545509917908647,
+    "expected_p_route": 0.0076806029484622115,
+    "expected_p_full": 0.1670310244340642,
+    "expected_p_descend": 1.9392023392465467e-19,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/slot.ini",
+        0
+      ],
+      [
+        "76561198000000001/profile4",
+        1474716
+      ],
+      [
+        "config8.dat",
+        1579445
+      ]
+    ]
   },
   {
     "path": "<localappdata>/gears5/saved/config/pc",
@@ -5769,10 +8529,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.08529595248019234,
-    "expected_p_route": 0.09654502776580072,
-    "expected_p_full": 0.02202972267043226,
-    "expected_p_descend": 8.111433625706455e-06
+    "expected_p_text": 0.06741899472388263,
+    "expected_p_route": 0.03827998000069028,
+    "expected_p_full": 0.005559438790295808,
+    "expected_p_descend": 5.26635545986794e-07
   },
   {
     "path": "<localappdata>/packages/microsoft.halifaxbasegame_8wekyb3d8bbwe/settings",
@@ -5802,10 +8562,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.21494550211472963,
-    "expected_p_route": 0.0887048383691315,
-    "expected_p_full": 0.16379288055208763,
-    "expected_p_descend": 6.272883160087819e-10
+    "expected_p_text": 0.16780550946424233,
+    "expected_p_route": 0.10925386751632621,
+    "expected_p_full": 0.6899693313055196,
+    "expected_p_descend": 6.761835160385741e-09,
+    "files": [
+      [
+        "Player.ini",
+        0
+      ],
+      [
+        "crash6.ini",
+        1490554
+      ],
+      [
+        "slot12.ini",
+        1595283
+      ],
+      [
+        "config5.ini",
+        1700012
+      ],
+      [
+        "セーブ11.ini",
+        0
+      ]
+    ]
   },
   {
     "path": "<mygames>/octopath_traveler/config/windowsnoeditor",
@@ -5835,10 +8617,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.036900328830945524,
-    "expected_p_route": 0.014619855223726969,
-    "expected_p_full": 0.007780114479426766,
-    "expected_p_descend": 1.4267832846135055e-19
+    "expected_p_text": 0.00845500376533103,
+    "expected_p_route": 0.0077383155201482074,
+    "expected_p_full": 0.2997492771758388,
+    "expected_p_descend": 8.424175796548035e-20,
+    "files": [
+      [
+        "slot_1/save.bak",
+        0
+      ],
+      [
+        "76561198000000001/config7.db",
+        1498473
+      ],
+      [
+        "Saves/data_backup1.sav",
+        1603202
+      ],
+      [
+        "94f078e7d8354e7a/logs/Player8.dat",
+        1707931
+      ],
+      [
+        "セーブ2.json",
+        0
+      ],
+      [
+        "profile9",
+        1917389
+      ]
+    ]
   },
   {
     "path": "<localappdata>/thequarry/saved/config/windowsnoeditor",
@@ -5868,10 +8676,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.02156006236922612,
-    "expected_p_route": 0.017613785171426255,
-    "expected_p_full": 0.0010016724517858593,
-    "expected_p_descend": 6.797630670735853e-16
+    "expected_p_text": 0.006914624985676694,
+    "expected_p_route": 0.006922931704070791,
+    "expected_p_full": 0.00022184199023743138,
+    "expected_p_descend": 6.045006855729563e-17
   },
   {
     "path": "<gamedir>/saintsrow/sr5",
@@ -5901,10 +8709,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.47396011145161443,
-    "expected_p_route": 0.4959894218994886,
-    "expected_p_full": 0.1339020964486102,
-    "expected_p_descend": 0.00303477524607704
+    "expected_p_text": 0.34123162808819324,
+    "expected_p_route": 0.27029051006160165,
+    "expected_p_full": 0.891183850169565,
+    "expected_p_descend": 0.0006367265212222317,
+    "files": [
+      [
+        "Saves/profile.sav",
+        0
+      ],
+      [
+        "data_backup9",
+        1514311
+      ],
+      [
+        "Saves/autosave5.save",
+        1619040
+      ],
+      [
+        "world1.db",
+        1723769
+      ],
+      [
+        "Saves/セーブ10.json",
+        0
+      ],
+      [
+        "config6.ini",
+        1933227
+      ],
+      [
+        "Saves/slot2.bak",
+        2037956
+      ],
+      [
+        "crash11.dat",
+        2142685
+      ]
+    ]
   },
   {
     "path": "<locallow>/thqnordic/saintsrow",
@@ -5934,10 +8776,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.28298045361297763,
-    "expected_p_route": 0.5112997539507026,
-    "expected_p_full": 0.9393681081652548,
-    "expected_p_descend": 2.3967347610760106e-13
+    "expected_p_text": 0.2938432294741894,
+    "expected_p_route": 0.5983449422070323,
+    "expected_p_full": 0.9944559399339505,
+    "expected_p_descend": 3.922258343494202e-14,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/data_backup.db",
+        0
+      ],
+      [
+        "76561198000000001/options10",
+        1522230
+      ],
+      [
+        "Player7.png",
+        1626959
+      ],
+      [
+        "94f078e7d8354e7a/logs/slot4.dat",
+        1731688
+      ],
+      [
+        "76561198000000001/セーブ1.ini",
+        0
+      ],
+      [
+        "autosave11.db",
+        1941146
+      ],
+      [
+        "94f078e7d8354e7a/logs/profile8",
+        2045875
+      ],
+      [
+        "76561198000000001/save5.png",
+        2150604
+      ],
+      [
+        "crash2.dat",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/beatshooter/saved/config/windowsnoeditor",
@@ -5967,10 +8847,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.03076265656577761,
-    "expected_p_route": 0.012156673756057293,
-    "expected_p_full": 0.0067368735398297425,
-    "expected_p_descend": 3.172809496222934e-16
+    "expected_p_text": 0.008773369091695774,
+    "expected_p_route": 0.007584659092998875,
+    "expected_p_full": 0.0014109431345205438,
+    "expected_p_descend": 2.0290605153940533e-16
   },
   {
     "path": "<locallow>/excellent rectangle/tape to tape/config.es3",
@@ -6000,10 +8880,20 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.3985586037381784,
-    "expected_p_route": 0.6793543894125195,
-    "expected_p_full": 0.034338160664786864,
-    "expected_p_descend": 3.956824508185075e-15
+    "expected_p_text": 0.36777402131962134,
+    "expected_p_route": 0.6464871343991999,
+    "expected_p_full": 0.023620340719854617,
+    "expected_p_descend": 3.297987946828621e-15,
+    "files": [
+      [
+        "world",
+        0
+      ],
+      [
+        "slot12.db",
+        1538068
+      ]
+    ]
   },
   {
     "path": "<locallow>/excellent rectangle/tape to tape/gameplaysettings.es3",
@@ -6033,10 +8923,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.4286881581409142,
-    "expected_p_route": 0.6008982422707789,
-    "expected_p_full": 0.9753556520808171,
-    "expected_p_descend": 1.7371253899319618e-17
+    "expected_p_text": 0.35829313510113014,
+    "expected_p_route": 0.6118094259854404,
+    "expected_p_full": 0.40734892849917853,
+    "expected_p_descend": 4.5892145654607275e-17,
+    "files": [
+      [
+        "slot_1/セーブ.bak",
+        0
+      ],
+      [
+        "76561198000000001/セーブ.ini",
+        1545987
+      ],
+      [
+        "Saves/セーブ.json",
+        1650716
+      ]
+    ]
   },
   {
     "path": "<localappdata>/gunbrella/gun_mods.data",
@@ -6066,10 +8970,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.19507658313713727,
-    "expected_p_route": 0.42713971210326335,
-    "expected_p_full": 0.04060577377731243,
-    "expected_p_descend": 9.246555734228212e-18
+    "expected_p_text": 0.20193588315202046,
+    "expected_p_route": 0.537970410510912,
+    "expected_p_full": 0.0071763215315947555,
+    "expected_p_descend": 1.0872456273437292e-17
   },
   {
     "path": "<localappdata>/gunbrella/options.data",
@@ -6099,10 +9003,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.26917619673956383,
-    "expected_p_route": 0.1293685268312451,
-    "expected_p_full": 0.414274760701826,
-    "expected_p_descend": 0.004127317238659943
+    "expected_p_text": 0.25761986758020344,
+    "expected_p_route": 0.12617745988254642,
+    "expected_p_full": 0.9135037644515102,
+    "expected_p_descend": 1.35323179976668e-05,
+    "files": [
+      [
+        "Saves/slot.log",
+        0
+      ],
+      [
+        "profile2",
+        1561825
+      ],
+      [
+        "Saves/config4.json",
+        1666554
+      ],
+      [
+        "options6.dat",
+        1771283
+      ],
+      [
+        "Saves/セーブ8.sav",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/luto/saved/config/windows",
@@ -6132,10 +9058,36 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.005019433737175388,
-    "expected_p_route": 0.007448773033636044,
-    "expected_p_full": 0.0017908615781944497,
-    "expected_p_descend": 8.606525625852835e-19
+    "expected_p_text": 0.0011719609715736313,
+    "expected_p_route": 0.0072999107026003604,
+    "expected_p_full": 0.03948751561139867,
+    "expected_p_descend": 6.296483664729105e-19,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/crash.ini",
+        0
+      ],
+      [
+        "76561198000000001/save3.ini",
+        1569744
+      ],
+      [
+        "profile6.ini",
+        1674473
+      ],
+      [
+        "94f078e7d8354e7a/logs/autosave9.ini",
+        1779202
+      ],
+      [
+        "76561198000000001/セーブ12.ini",
+        0
+      ],
+      [
+        "slot2.ini",
+        1988660
+      ]
+    ]
   },
   {
     "path": "<mygames>/bravely_default_ii/steam/<uid>/saved/config",
@@ -6165,10 +9117,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.09593363790454956,
-    "expected_p_route": 0.07786764108905592,
-    "expected_p_full": 0.0032379358667993683,
-    "expected_p_descend": 1.7718546982074532e-17
+    "expected_p_text": 0.09503461445261442,
+    "expected_p_route": 0.07577995299169824,
+    "expected_p_full": 0.0006059371929172538,
+    "expected_p_descend": 4.75369305935731e-16
   },
   {
     "path": "<gamedir>/story of seasons pioneers of olive town/config",
@@ -6198,10 +9150,44 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.1806478451304283,
-    "expected_p_route": 0.20515623762898938,
-    "expected_p_full": 0.022071803758938417,
-    "expected_p_descend": 2.6249132742948658e-18
+    "expected_p_text": 0.18203122875494812,
+    "expected_p_route": 0.2369386295910958,
+    "expected_p_full": 0.5614051480014436,
+    "expected_p_descend": 2.2568372421063074e-18,
+    "files": [
+      [
+        "save",
+        0
+      ],
+      [
+        "config5.ini",
+        1585582
+      ],
+      [
+        "data_backup10.png",
+        1690311
+      ],
+      [
+        "Player2.db",
+        1795040
+      ],
+      [
+        "セーブ7.dat",
+        0
+      ],
+      [
+        "profile12",
+        2004498
+      ],
+      [
+        "crash4.ini",
+        2109227
+      ],
+      [
+        "world9.png",
+        2213956
+      ]
+    ]
   },
   {
     "path": "<localappdata>/codevein2/saved/config/windows",
@@ -6231,10 +9217,48 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.00469759062794324,
-    "expected_p_route": 0.006390401893501266,
-    "expected_p_full": 0.012514732325800755,
-    "expected_p_descend": 2.988579412639016e-10
+    "expected_p_text": 0.0012353667336431112,
+    "expected_p_route": 0.007348628480423194,
+    "expected_p_full": 0.3912918564447047,
+    "expected_p_descend": 2.3599025665572812e-11,
+    "files": [
+      [
+        "slot_1/options.sav",
+        0
+      ],
+      [
+        "76561198000000001/world6",
+        1593501
+      ],
+      [
+        "Saves/crash12.save",
+        1698230
+      ],
+      [
+        "94f078e7d8354e7a/logs/profile5.db",
+        1802959
+      ],
+      [
+        "セーブ11.json",
+        0
+      ],
+      [
+        "Player4.ini",
+        2012417
+      ],
+      [
+        "slot_1/data_backup10.bak",
+        2117146
+      ],
+      [
+        "76561198000000001/config3.dat",
+        2221875
+      ],
+      [
+        "Saves/save9.log",
+        0
+      ]
+    ]
   },
   {
     "path": "<appdata>/warner bros. interactive entertainment/lego city undercover",
@@ -6264,10 +9288,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6560197707285884,
-    "expected_p_route": 0.7721155520575305,
-    "expected_p_full": 0.41581907318695954,
-    "expected_p_descend": 0.9654966725447561
+    "expected_p_text": 0.6094749038077171,
+    "expected_p_route": 0.8112479509590658,
+    "expected_p_full": 0.1017615502363449,
+    "expected_p_descend": 0.9374948242668295
   },
   {
     "path": "<savedgames>/frontier developments/planet zoo/<uid>/config",
@@ -6297,10 +9321,20 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.12905474272307713,
-    "expected_p_route": 0.09940793223103901,
-    "expected_p_full": 0.020883407345611563,
-    "expected_p_descend": 3.730482100354031e-19
+    "expected_p_text": 0.24322769000300104,
+    "expected_p_route": 0.11094229492315391,
+    "expected_p_full": 0.5758906175611976,
+    "expected_p_descend": 1.5122437776492962e-18,
+    "files": [
+      [
+        "Saves/data_backup.sav",
+        0
+      ],
+      [
+        "options8.ini",
+        1609339
+      ]
+    ]
   },
   {
     "path": "<localappdata>/frontier developments/planet zoo",
@@ -6330,10 +9364,24 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.10744427598391044,
-    "expected_p_route": 0.1860926023633132,
-    "expected_p_full": 0.833666312900835,
-    "expected_p_descend": 5.08851074093626e-06
+    "expected_p_text": 0.1272227095473081,
+    "expected_p_route": 0.29950514080912355,
+    "expected_p_full": 0.9793007262390017,
+    "expected_p_descend": 5.3260303118443596e-05,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/autosave",
+        0
+      ],
+      [
+        "76561198000000001/Player9.db",
+        1617258
+      ],
+      [
+        "world5.ini",
+        1721987
+      ]
+    ]
   },
   {
     "path": "<other>/%localappdata%/bbqgame/saved/config",
@@ -6363,10 +9411,10 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.1182938127053933,
-    "expected_p_route": 0.0396576249636547,
-    "expected_p_full": 0.008843390727609384,
-    "expected_p_descend": 2.32586353029159e-16
+    "expected_p_text": 0.044916941678290946,
+    "expected_p_route": 0.017366061505987154,
+    "expected_p_full": 0.0006033934326790622,
+    "expected_p_descend": 2.799129464562304e-15
   },
   {
     "path": "<localappdata>/solarpunk/saved/config/windows",
@@ -6396,10 +9444,32 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.008612626403183509,
-    "expected_p_route": 0.008191661411300146,
-    "expected_p_full": 0.014505454570137208,
-    "expected_p_descend": 3.2320185853773994e-12
+    "expected_p_text": 0.002156060925037951,
+    "expected_p_route": 0.0072999107026003604,
+    "expected_p_full": 0.008103416913144701,
+    "expected_p_descend": 1.1355067513761596e-11,
+    "files": [
+      [
+        "セーブ.ini",
+        0
+      ],
+      [
+        "セーブ11",
+        1633096
+      ],
+      [
+        "セーブ9.dat",
+        1737825
+      ],
+      [
+        "セーブ7.db",
+        1842554
+      ],
+      [
+        "セーブ5.png",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/solarpunk/saved/config/wingdk",
@@ -6429,10 +9499,36 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.011779916544638419,
-    "expected_p_route": 0.010707334280179592,
-    "expected_p_full": 0.0046452421452662625,
-    "expected_p_descend": 3.2320185853773994e-12
+    "expected_p_text": 0.004574167297696235,
+    "expected_p_route": 0.009083053829142772,
+    "expected_p_full": 0.13434822596337734,
+    "expected_p_descend": 1.1355067513761596e-11,
+    "files": [
+      [
+        "slot_1/config.log",
+        0
+      ],
+      [
+        "76561198000000001/autosave12",
+        1641015
+      ],
+      [
+        "Saves/options11.json",
+        1745744
+      ],
+      [
+        "94f078e7d8354e7a/logs/crash10.dat",
+        1850473
+      ],
+      [
+        "セーブ9.sav",
+        0
+      ],
+      [
+        "data_backup8.db",
+        2059931
+      ]
+    ]
   },
   {
     "path": "<documents>/assassin's creed origins",
@@ -6462,10 +9558,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.5052526303914447,
-    "expected_p_route": 0.7673262143222955,
-    "expected_p_full": 0.9549907895561178,
-    "expected_p_descend": 6.115823801220654e-13
+    "expected_p_text": 0.5009256457583036,
+    "expected_p_route": 0.7309934554782308,
+    "expected_p_full": 0.9710811559338989,
+    "expected_p_descend": 1.359524921612096e-11
   },
   {
     "path": "<localappdata>/packages/giantssoftware.farmingsimulator25pc_fa8jxm5fj0esw/localcache/local",
@@ -6495,10 +9591,44 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.09772631738043232,
-    "expected_p_route": 0.046489236195675666,
-    "expected_p_full": 0.0018630283217356373,
-    "expected_p_descend": 1.1795519653840276e-17
+    "expected_p_text": 0.06782095818630224,
+    "expected_p_route": 0.028801713276820396,
+    "expected_p_full": 0.017798905058623908,
+    "expected_p_descend": 6.092866678015816e-19,
+    "files": [
+      [
+        "Saves/crash.bak",
+        0
+      ],
+      [
+        "save1.db",
+        1656853
+      ],
+      [
+        "Saves/profile2.sav",
+        1761582
+      ],
+      [
+        "autosave3.dat",
+        1866311
+      ],
+      [
+        "Saves/セーブ4.json",
+        0
+      ],
+      [
+        "slot5",
+        2075769
+      ],
+      [
+        "Saves/Player6.log",
+        2180498
+      ],
+      [
+        "options7.ini",
+        2285227
+      ]
+    ]
   },
   {
     "path": "<localappdata>/astro/saved/config/wingdk",
@@ -6528,10 +9658,48 @@
       -1.0,
       0.0
     ],
-    "expected_p_text": 0.014901393346523701,
-    "expected_p_route": 0.011519531155433863,
-    "expected_p_full": 0.0010747791746916935,
-    "expected_p_descend": 1.2685402146123041e-15
+    "expected_p_text": 0.006165432052994735,
+    "expected_p_route": 0.009083053829142772,
+    "expected_p_full": 0.03406005785041619,
+    "expected_p_descend": 1.140517897550622e-16,
+    "files": [
+      [
+        "94f078e7d8354e7a/logs/Player",
+        0
+      ],
+      [
+        "76561198000000001/crash2.ini",
+        1664772
+      ],
+      [
+        "slot4.png",
+        1769501
+      ],
+      [
+        "94f078e7d8354e7a/logs/config6.db",
+        1874230
+      ],
+      [
+        "76561198000000001/セーブ8.dat",
+        0
+      ],
+      [
+        "world10",
+        2083688
+      ],
+      [
+        "94f078e7d8354e7a/logs/autosave12.ini",
+        2188417
+      ],
+      [
+        "76561198000000001/data_backup1.png",
+        2293146
+      ],
+      [
+        "profile3.db",
+        0
+      ]
+    ]
   },
   {
     "path": "<localappdata>/astro/saved/config/windowsnoeditor",
@@ -6561,10 +9729,10 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.03414763994040551,
-    "expected_p_route": 0.021162030871013933,
-    "expected_p_full": 0.004949445454832382,
-    "expected_p_descend": 1.0010017106407905e-19
+    "expected_p_text": 0.011652551964962739,
+    "expected_p_route": 0.007067866593687754,
+    "expected_p_full": 0.003310568179487799,
+    "expected_p_descend": 1.0143405751255031e-19
   },
   {
     "path": "<xdgconfig>/unity3d/awesome games studio/fury unleashed",
@@ -6594,9 +9762,19 @@
       null,
       0.0
     ],
-    "expected_p_text": 0.6270873904019513,
-    "expected_p_route": 0.813999091605038,
-    "expected_p_full": 0.9978925061887628,
-    "expected_p_descend": 2.888992262395672e-19
+    "expected_p_text": 0.5382769318558949,
+    "expected_p_route": 0.7853341416594776,
+    "expected_p_full": 0.993140853066752,
+    "expected_p_descend": 2.972114520138392e-20,
+    "files": [
+      [
+        "options.db",
+        0
+      ],
+      [
+        "world4",
+        1680610
+      ]
+    ]
   }
 ]

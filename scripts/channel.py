@@ -7,9 +7,10 @@ often to check, what mode each model runs in and which model builds to hold.
       out_dir and prints the channel entries for them, sha256 included.
   channel.py set <channel.json> [--every MIN] [--saves-mode off|judge|detector]
                  [--percent 0-100|all] [--process on|off] [--compress on|off]
-                 [--models entries.json]
+                 [--models entries.json [--back]]
       Edits the channel in place. Entries replace the ones of the same schema and
-      keep the others, so Hoards built for an older schema keep their model.
+      keep the others, so Hoards built for an older schema keep their model. One
+      older than what the channel holds is refused unless it is on purpose: --back.
 """
 import argparse
 import hashlib
@@ -17,10 +18,32 @@ import json
 import shutil
 import struct
 import sys
+from datetime import datetime, timedelta
 from pathlib import Path
 
 KINDS = {b"HTRG": "saves", b"HPRC": "process", b"HCMP": "compress"}
 FORMAT = 1
+
+
+def check_build(build: int, now: datetime):
+    """A build is a date and the turn of that day, 202612302, so the later one is the
+    larger number. One with a digit too many would be newer than every model to come, and
+    no Hoard would leave it."""
+    try:
+        day = datetime.strptime(str(build)[:8], "%Y%m%d") if len(str(build)) == 9 else None
+    except ValueError:
+        day = None
+    # A day of grace: whoever builds it and the machine that checks can be on other dates.
+    if day is None or not datetime(2026, 1, 1) <= day <= now + timedelta(days=1):
+        raise SystemExit(f"build {build} is not a date and a turn, like {now:%Y%m%d}1")
+
+
+def check_step(kind: str, held, new, back: bool):
+    """`held` is what the channel has for that schema."""
+    if new["build"] == held["build"] and new["sha256"] != held["sha256"]:
+        raise SystemExit(f"{kind}: build {new['build']} is already out with other bytes; give it the next number")
+    if new["build"] < held["build"] and not back:
+        raise SystemExit(f"{kind}: build {new['build']} is older than {held['build']}; --back if that is what you want")
 
 
 def header(raw: bytes):
@@ -38,6 +61,9 @@ def cmd_models(args):
     for p in args.bins:
         raw = Path(p).read_bytes()
         kind, schema, build = header(raw)
+        check_build(build, datetime.now())
+        if any(m["schema"] == schema for m in entries[kind]):
+            raise SystemExit(f"two {kind} models of schema {schema}: a Hoard would not know which")
         name = f"{kind}-s{schema}-b{build}.bin"
         shutil.copyfile(p, out / name)
         entries[kind].append({
@@ -80,6 +106,10 @@ def cmd_set(args):
         new = json.loads(Path(args.models).read_text())
         for kind in ("saves", "process", "compress"):
             for m in new.get(kind, []):
+                check_build(m["build"], datetime.now())
+                for held in ch[kind].get("models", []):
+                    if held["schema"] == m["schema"]:
+                        check_step(kind, held, m, args.back)
                 kept = [o for o in ch[kind].get("models", []) if o["schema"] != m["schema"]]
                 ch[kind]["models"] = sorted(kept + [m], key=lambda o: o["schema"])
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -103,6 +133,7 @@ def main():
     s.add_argument("--process", choices=["on", "off"])
     s.add_argument("--compress", choices=["on", "off"])
     s.add_argument("--models")
+    s.add_argument("--back", action="store_true")
     s.set_defaults(func=cmd_set)
     args = ap.parse_args()
     args.func(args)

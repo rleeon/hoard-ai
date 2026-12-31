@@ -10,8 +10,9 @@ use crate::features::{
     extract_route_tabular_features, is_cache_or_neg_dir, is_dangerous_root_canon,
     is_emulator_root_canon, is_engine_editor_dir, is_engine_userdata_root, is_nongame_app_dir, is_os_internal_dir,
     is_wrapper_root_canon, segment_is_save_named, CanonicalPath, CatalogContext, DiskFeatures, DISK_FEATURE_COUNT, FEATURE_SCHEMA_VERSION,
-    FULL_FEATURE_COUNT, ROOT_GAMEDIR, ROOT_STEAMCLOUD, ROUTE_FEATURE_COUNT,
+    FULL_FEATURE_COUNT, NAMES_SCHEMA_VERSION, ROOT_GAMEDIR, ROOT_STEAMCLOUD, ROUTE_FEATURE_COUNT,
 };
+use crate::names::NamesLayer;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Decision {
@@ -123,6 +124,7 @@ pub struct TriageModel {
     pub route_ensemble: FlatEnsemble,
     pub full_ensemble: FlatEnsemble,
     pub descend_ensemble: FlatEnsemble,
+    pub names: Option<NamesLayer>,
 }
 
 #[derive(Debug, Clone)]
@@ -148,7 +150,7 @@ fn sigmoid_f64(x: f64) -> f64 {
     }
 }
 
-fn read_u32(bytes: &[u8], off: &mut usize) -> Result<u32, String> {
+pub(crate) fn read_u32(bytes: &[u8], off: &mut usize) -> Result<u32, String> {
     if *off + 4 > bytes.len() {
         return Err("unexpected EOF reading u32".into());
     }
@@ -166,7 +168,7 @@ fn read_u16(bytes: &[u8], off: &mut usize) -> Result<u16, String> {
     Ok(v)
 }
 
-fn read_f32(bytes: &[u8], off: &mut usize) -> Result<f32, String> {
+pub(crate) fn read_f32(bytes: &[u8], off: &mut usize) -> Result<f32, String> {
     if *off + 4 > bytes.len() {
         return Err("unexpected EOF reading f32".into());
     }
@@ -219,21 +221,30 @@ impl TriageModel {
         }
         let mut off = 4usize;
         let format_version = read_u32(bytes, &mut off)?;
-        if format_version != 2 {
-            return Err(format!("unsupported container format_version {format_version} (expected 2)"));
-        }
+        // Format 3 is format 2 with the file-name layer at the end, its mark as one more
+        // input of the last head, and then sections: a name of four letters, a length and
+        // that many bytes. The ones a reader does not know are passed over.
+        let (wanted_schema, full_features) = match format_version {
+            2 => (FEATURE_SCHEMA_VERSION, FULL_FEATURE_COUNT),
+            3 => (NAMES_SCHEMA_VERSION, FULL_FEATURE_COUNT + 1),
+            _ => {
+                return Err(format!(
+                    "unsupported container format_version {format_version} (expected 2 or 3)"
+                ))
+            }
+        };
         let schema_version = read_u32(bytes, &mut off)?;
-        if schema_version != FEATURE_SCHEMA_VERSION {
+        if schema_version != wanted_schema {
             return Err(format!(
-                "incompatible feature_schema_version {schema_version} (binary supports {FEATURE_SCHEMA_VERSION})"
+                "incompatible feature_schema_version {schema_version} (format {format_version} goes with {wanted_schema})"
             ));
         }
         let build_id = read_u32(bytes, &mut off)?;
         let route_feat_cnt = read_u16(bytes, &mut off)? as usize;
         let full_feat_cnt = read_u16(bytes, &mut off)? as usize;
-        if route_feat_cnt != ROUTE_FEATURE_COUNT || full_feat_cnt != FULL_FEATURE_COUNT {
+        if route_feat_cnt != ROUTE_FEATURE_COUNT || full_feat_cnt != full_features {
             return Err(format!(
-                "feature count mismatch: model has ({route_feat_cnt}, {full_feat_cnt}), binary expects ({ROUTE_FEATURE_COUNT}, {FULL_FEATURE_COUNT})"
+                "feature count mismatch: model has ({route_feat_cnt}, {full_feat_cnt}), binary expects ({ROUTE_FEATURE_COUNT}, {full_features})"
             ));
         }
         let num_buckets = read_u32(bytes, &mut off)? as usize;
@@ -275,11 +286,32 @@ impl TriageModel {
         let route_ensemble = read_ensemble(bytes, &mut off, route_num_trees, route_num_nodes)?;
         let full_ensemble = read_ensemble(bytes, &mut off, full_num_trees, full_num_nodes)?;
         let descend_ensemble = read_ensemble(bytes, &mut off, descend_num_trees, descend_num_nodes)?;
+        let names = if format_version == 3 {
+            Some(NamesLayer::read(bytes, &mut off)?)
+        } else {
+            None
+        };
+        while format_version == 3 && off < bytes.len() {
+            let name = read_u32(bytes, &mut off)?.to_le_bytes();
+            let len = read_u32(bytes, &mut off)? as usize;
+            let body = bytes[off..]
+                .get(..len)
+                .ok_or("unexpected EOF reading a section of the model")?;
+            off += len;
+            // The rules are for Hoard's own walk; here they only have to be readable.
+            if &name == b"RULE" {
+                serde_json::from_slice::<serde_json::Map<String, serde_json::Value>>(body)
+                    .map_err(|e| format!("rules of the model: {e}"))?;
+            }
+        }
+        if off != bytes.len() {
+            return Err("unexpected bytes at the end of the model".into());
+        }
 
         // Validate every tree node feature index and child offset so a corrupt/tampered model can never panic.
         for (ens, max_f) in [
             (&route_ensemble, ROUTE_FEATURE_COUNT),
-            (&full_ensemble, FULL_FEATURE_COUNT),
+            (&full_ensemble, full_features),
             (&descend_ensemble, FULL_FEATURE_COUNT),
         ] {
             for (ti, &base_u32) in ens.tree_offsets.iter().enumerate() {
@@ -325,6 +357,7 @@ impl TriageModel {
             route_ensemble,
             full_ensemble,
             descend_ensemble,
+            names,
         })
     }
 
@@ -334,6 +367,7 @@ impl TriageModel {
             + self.route_ensemble.memory_bytes()
             + self.full_ensemble.memory_bytes()
             + self.descend_ensemble.memory_bytes()
+            + self.names.as_ref().map_or(0, |l| l.weights.len())
     }
 
     pub fn predict_text(&self, cp: &CanonicalPath) -> f32 {
@@ -353,6 +387,7 @@ impl TriageModel {
         cp: &CanonicalPath,
         ctx: &CatalogContext,
         disk_values: Option<&[f32; DISK_FEATURE_COUNT]>,
+        name_mark: f32,
     ) -> (f32, f32, Option<f32>, Option<f32>) {
         let p_text = self.predict_text(cp);
         let route_feats_with_cat = extract_route_tabular_features(cp, p_text, ctx);
@@ -365,11 +400,12 @@ impl TriageModel {
 
         let (p_full, p_descend) = match disk_values {
             Some(dv) => {
-                let mut full_feats = [0.0f32; FULL_FEATURE_COUNT];
+                let mut full_feats = [f32::NAN; FULL_FEATURE_COUNT + 1];
                 full_feats[0] = p_route;
                 full_feats[1..ROUTE_FEATURE_COUNT]
                     .copy_from_slice(&route_feats_with_cat[1..ROUTE_FEATURE_COUNT]);
                 full_feats[ROUTE_FEATURE_COUNT..FULL_FEATURE_COUNT].copy_from_slice(dv);
+                full_feats[FULL_FEATURE_COUNT] = name_mark;
                 let raw_f = self.full_ensemble.predict_raw(&full_feats);
                 let pf = sigmoid_f64(self.full_platt_a as f64 * raw_f + self.full_platt_b as f64) as f32;
                 let raw_d = self.descend_ensemble.predict_raw(&full_feats);
@@ -447,7 +483,11 @@ impl TriageModel {
         disk: Option<&DiskFeatures>,
     ) -> TriageOutput {
         let disk_vals = disk.map(|d| &d.values);
-        let (p_text, p_route, p_full, p_descend) = self.evaluate_raw_vectors(cp, ctx, disk_vals);
+        let name_mark = match (&self.names, disk) {
+            (Some(l), Some(d)) => l.mark(&d.names),
+            _ => f32::NAN,
+        };
+        let (p_text, p_route, p_full, p_descend) = self.evaluate_raw_vectors(cp, ctx, disk_vals, name_mark);
 
         let mut notes = Vec::new();
         if let Some(d) = disk {

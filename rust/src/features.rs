@@ -9,6 +9,8 @@ use std::time::{Duration, SystemTime};
 
 pub const NUM_HASH_BUCKETS: usize = 16384;
 pub const FEATURE_SCHEMA_VERSION: u32 = 4;
+/// The same features plus the mark of the file names (`names`), last in the full vector.
+pub const NAMES_SCHEMA_VERSION: u32 = 5;
 pub const ROUTE_FEATURE_COUNT: usize = 32;
 pub const DISK_FEATURE_COUNT: usize = 20;
 pub const FULL_FEATURE_COUNT: usize = ROUTE_FEATURE_COUNT + DISK_FEATURE_COUNT;
@@ -1380,6 +1382,8 @@ pub fn extract_route_tabular_features(cp: &CanonicalPath, p_text: f32, ctx: &Cat
 
 #[derive(Debug, Clone)]
 pub struct DiskFeatures {
+    /// Path below the folder and size of each file the scan passed, for the names layer.
+    pub names: Vec<(String, u64)>,
     pub values: [f32; DISK_FEATURE_COUNT],
     pub top_files: usize,
     pub files: usize,
@@ -1423,6 +1427,7 @@ pub fn scan_disk_features(dir: &Path, correlation_hits: u32) -> Option<DiskFeatu
     let mut images = 0usize;
     let mut payload = 0usize;
     let mut sizes: Vec<u64> = Vec::new();
+    let mut names: Vec<(String, u64)> = Vec::new();
     let mut newest: Option<SystemTime> = None;
     let mut unknown_recent: HashMap<String, usize> = HashMap::new();
     let mut child_dirs: HashSet<String> = HashSet::new();
@@ -1442,7 +1447,7 @@ pub fn scan_disk_features(dir: &Path, correlation_hits: u32) -> Option<DiskFeatu
         let name_low = name_os.to_string_lossy().to_lowercase();
         if ft.is_dir() {
             subdirs += 1;
-            child_dirs.insert(name_low);
+            child_dirs.insert(name_low.clone());
             let sub_path = entry.path();
             if child_dir_paths.len() < 16 {
                 child_dir_paths.push(sub_path.clone());
@@ -1473,6 +1478,7 @@ pub fn scan_disk_features(dir: &Path, correlation_hits: u32) -> Option<DiskFeatu
                                     let s2_low = s2.file_name().to_string_lossy().to_lowercase();
                                     if let Ok(meta) = s2.metadata() {
                                         sizes.push(meta.len());
+                                        names.push((format!("{name_low}/{}/{s2_low}", se.file_name().to_string_lossy()), meta.len()));
                                         if let Ok(mt) = meta.modified() {
                                             if newest.is_none_or(|cur| mt > cur) {
                                                 newest = Some(mt);
@@ -1514,6 +1520,7 @@ pub fn scan_disk_features(dir: &Path, correlation_hits: u32) -> Option<DiskFeatu
                             let sname_low = se.file_name().to_string_lossy().to_lowercase();
                             if let Ok(meta) = se.metadata() {
                                 sizes.push(meta.len());
+                                names.push((format!("{name_low}/{sname_low}"), meta.len()));
                                 if let Ok(mt) = meta.modified() {
                                     if newest.is_none_or(|cur| mt > cur) {
                                         newest = Some(mt);
@@ -1559,6 +1566,7 @@ pub fn scan_disk_features(dir: &Path, correlation_hits: u32) -> Option<DiskFeatu
             child_files.insert(name_low.clone());
             if let Ok(meta) = entry.metadata() {
                 sizes.push(meta.len());
+                names.push((name_low.clone(), meta.len()));
                 if let Ok(mt) = meta.modified() {
                     if newest.is_none_or(|cur| mt > cur) {
                         newest = Some(mt);
@@ -1839,6 +1847,7 @@ pub fn scan_disk_features(dir: &Path, correlation_hits: u32) -> Option<DiskFeatu
         || child_files.contains("cmakelists.txt");
 
     Some(DiskFeatures {
+        names,
         values,
         top_files: files,
         files: eff_files,

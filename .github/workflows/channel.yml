@@ -36,6 +36,11 @@ on:
         description: "Pin the models of this release (its channel-models.json); blank keeps them"
         required: false
         default: ""
+      back:
+        description: "The release is older than what the channel holds, and that is on purpose"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -64,6 +69,7 @@ jobs:
           PROCESS: ${{ inputs.process }}
           COMPRESS: ${{ inputs.compress }}
           MODELS_TAG: ${{ inputs.models_tag }}
+          BACK: ${{ inputs.back }}
         run: |
           args=()
           [ -n "$EVERY" ] && args+=(--every "$EVERY")
@@ -72,6 +78,7 @@ jobs:
           [ -n "$PROCESS" ] && args+=(--process "$PROCESS")
           [ -n "$COMPRESS" ] && args+=(--compress "$COMPRESS")
           [ -n "$MODELS_TAG" ] && args+=(--models /tmp/models/channel-models.json)
+          [ "$BACK" = "true" ] && args+=(--back)
           python3 -I scripts/channel.py set channel/channel.json "${args[@]}"
 
       - name: Sign

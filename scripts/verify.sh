@@ -2,7 +2,9 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-FIXTURES="$ROOT_DIR/models/parity_fixtures.json"
+# The model in models/ goes inside the tool. The ones in models/s<schema>/ are for Hoards
+# that cannot read its format, and have to pass everything just the same.
+OLDER=("$ROOT_DIR"/models/s[0-9]*/hoard_triage.bin)
 
 PYTHON="python3"
 if [ -x "$ROOT_DIR/.venv/bin/python" ]; then
@@ -20,7 +22,9 @@ export HOARD_TRIAGE_BIN="$BIN"
 
 echo ""
 echo "-- checking python/rust parity"
-"$BIN" parity "$FIXTURES"
+for model in "$ROOT_DIR/models/hoard_triage.bin" "${OLDER[@]}"; do
+  "$BIN" parity "$(dirname "$model")/parity_fixtures.json" --model "$model"
+done
 
 echo ""
 echo "-- running benchmark"
@@ -34,28 +38,39 @@ if [ -f "$ROOT_DIR/models/hoard_compress.bin" ] && [ -f "$ROOT_DIR/models/compre
 fi
 
 echo ""
-echo "-- running stress tests"
-"$PYTHON" "$ROOT_DIR/saves/stress_test.py"
+echo "-- running the publishing checks"
+"$PYTHON" "$ROOT_DIR/scripts/channel_test.py"
 
-echo ""
-echo "-- running parent-path safety tests"
-"$PYTHON" "$ROOT_DIR/saves/parent_torture_test.py"
+for model in "$ROOT_DIR/models/hoard_triage.bin" "${OLDER[@]}"; do
+  export HOARD_TRIAGE_MODEL="$model" HOARD_AI_MODEL_DIR="$(dirname "$model")"
+  echo ""
+  echo "== ${model#"$ROOT_DIR"/}"
 
-echo ""
-echo "-- running architectural and behavioral invariants"
-"$PYTHON" "$ROOT_DIR/saves/invariants_test.py"
+  echo ""
+  echo "-- running stress tests"
+  "$PYTHON" "$ROOT_DIR/saves/stress_test.py"
 
-echo ""
-echo "-- running train-serve alignment and budget audit"
-"$PYTHON" "$ROOT_DIR/saves/audit_train_serve.py"
+  echo ""
+  echo "-- running parent-path safety tests"
+  "$PYTHON" "$ROOT_DIR/saves/parent_torture_test.py"
 
-echo ""
-echo "-- running full synthetic PC end-to-end tests (Windows + Linux + macOS)"
-"$PYTHON" "$ROOT_DIR/saves/synthetic_pc_test.py"
+  echo ""
+  echo "-- running architectural and behavioral invariants"
+  "$PYTHON" "$ROOT_DIR/saves/invariants_test.py"
 
-echo ""
-echo "-- running cloud-to-local N-to-M route matcher tests"
-"$PYTHON" "$ROOT_DIR/saves/cloud_match_test.py"
+  echo ""
+  echo "-- running train-serve alignment and budget audit"
+  "$PYTHON" "$ROOT_DIR/saves/audit_train_serve.py"
+
+  echo ""
+  echo "-- running full synthetic PC end-to-end tests (Windows + Linux + macOS)"
+  "$PYTHON" "$ROOT_DIR/saves/synthetic_pc_test.py"
+
+  echo ""
+  echo "-- running cloud-to-local N-to-M route matcher tests"
+  "$PYTHON" "$ROOT_DIR/saves/cloud_match_test.py"
+done
+unset HOARD_TRIAGE_MODEL HOARD_AI_MODEL_DIR
 
 echo ""
 echo "-- running release health-check alarm gate"

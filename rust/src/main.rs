@@ -10,6 +10,7 @@ mod core;
 mod explore;
 mod features;
 mod model;
+mod names;
 #[cfg(feature = "space-lab")]
 mod space_lab;
 
@@ -93,6 +94,9 @@ struct ParityFixture {
     catalog_confidence: Option<f32>,
     is_catalog_exact: Option<f32>,
     disk: Vec<Option<f32>>,
+    /// Path below the folder and size, for a model that reads the names.
+    #[serde(default)]
+    files: Vec<(String, u64)>,
     expected_p_text: f32,
     expected_p_route: f32,
     expected_p_full: f32,
@@ -175,8 +179,10 @@ fn default_detection_paths() -> Vec<PathBuf> {
     out
 }
 
+/// `HOARD_TRIAGE_MODEL` runs the whole test suite with another model than the built-in one.
 fn load_model(override_path: Option<&str>) -> Result<TriageModel, String> {
-    if let Some(p) = override_path {
+    let from_env = env::var("HOARD_TRIAGE_MODEL").ok();
+    if let Some(p) = override_path.or(from_env.as_deref()) {
         let bytes = fs::read(p).map_err(|e| format!("failed to read model {p}: {e}"))?;
         TriageModel::from_bytes(&bytes)
     } else {
@@ -789,7 +795,8 @@ fn cmd_parity(args: &[String], model: &TriageModel) -> Result<(), String> {
                 disk[j] = *val;
             }
         }
-        let (pt, pr, pf, pd) = model.evaluate_raw_vectors(&cp, &ctx, Some(&disk));
+        let mark = model.names.as_ref().map_or(f32::NAN, |l| l.mark(&fx.files));
+        let (pt, pr, pf, pd) = model.evaluate_raw_vectors(&cp, &ctx, Some(&disk), mark);
         let pf = pf.unwrap();
         let pd = pd.unwrap();
         let dt = (pt - fx.expected_p_text).abs();
@@ -877,7 +884,7 @@ fn cmd_bench(model: &TriageModel) -> Result<(), String> {
         let mut ctx = CatalogContext::empty(OS_WINDOWS);
         ctx.slug = Some(slug.to_string());
         ctx.catalog_confidence = 0.5;
-        let (_, _, pf, pd) = model.evaluate_raw_vectors(&cp, &ctx, Some(&dummy_disk));
+        let (_, _, pf, pd) = model.evaluate_raw_vectors(&cp, &ctx, Some(&dummy_disk), f32::NAN);
         acc += pf.unwrap_or(0.0) as f64 + pd.unwrap_or(0.0) as f64;
     }
     let dt = t0.elapsed();

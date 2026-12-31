@@ -12,6 +12,8 @@ from typing import Dict, Iterable, List, Optional, Tuple
 
 NUM_HASH_BUCKETS = 16384
 FEATURE_SCHEMA_VERSION = 4
+# The same features plus the mark of the file names (`names.py`), last in the full vector.
+NAMES_SCHEMA_VERSION = 5
 MODEL_BUILD_ID = 202612301
 
 # ---- canonical root kinds (indices must match rust/src/features.rs)

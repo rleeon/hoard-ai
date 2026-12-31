@@ -101,6 +101,7 @@ def check_static_invariants() -> List[Tuple[str, bool, str]]:
 
     pairs = [
         ("FEATURE_SCHEMA_VERSION", r"FEATURE_SCHEMA_VERSION\s*=\s*(\d+)", r"FEATURE_SCHEMA_VERSION:\s*u32\s*=\s*(\d+)"),
+        ("NAMES_SCHEMA_VERSION", r"NAMES_SCHEMA_VERSION\s*=\s*(\d+)", r"NAMES_SCHEMA_VERSION:\s*u32\s*=\s*(\d+)"),
         ("NUM_HASH_BUCKETS", r"NUM_HASH_BUCKETS\s*=\s*(\d+)", r"NUM_HASH_BUCKETS:\s*usize\s*=\s*(\d+)"),
         ("ROUTE_FEATURE_COUNT", r"ROUTE_FEATURE_COUNT\s*=\s*(\d+)|len\(ROUTE_FEATURE_NAMES\)", r"ROUTE_FEATURE_COUNT:\s*usize\s*=\s*(\d+)"),
         ("DISK_FEATURE_COUNT", r"DISK_FEATURE_COUNT\s*=\s*(\d+)|len\(DISK_FEATURE_NAMES\)", r"DISK_FEATURE_COUNT:\s*usize\s*=\s*(\d+)"),
@@ -111,6 +112,7 @@ def check_static_invariants() -> List[Tuple[str, bool, str]]:
 
     py_vals = {
         "FEATURE_SCHEMA_VERSION": int(py_feat.FEATURE_SCHEMA_VERSION),
+        "NAMES_SCHEMA_VERSION": int(py_feat.NAMES_SCHEMA_VERSION),
         "NUM_HASH_BUCKETS": int(py_feat.NUM_HASH_BUCKETS),
         "ROUTE_FEATURE_COUNT": len(py_feat.ROUTE_FEATURE_NAMES),
         "DISK_FEATURE_COUNT": len(py_feat.DISK_FEATURE_NAMES),

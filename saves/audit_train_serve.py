@@ -59,11 +59,13 @@ def audit_model_artifacts() -> List[Tuple[str, bool, str]]:
 
         raw = triage_p.read_bytes()
         _, fmt_v, schema_v, build_id, r_cnt, f_cnt, buckets = struct.unpack_from("<4sIIIHHI", raw, 0)
+        # Format 3 adds the mark of the file names to the last head.
+        named = fmt_v == 3
         ok_hdr = (
-            fmt_v == 2
-            and schema_v == int(py_feat.FEATURE_SCHEMA_VERSION)
+            fmt_v in (2, 3)
+            and schema_v == int(py_feat.NAMES_SCHEMA_VERSION if named else py_feat.FEATURE_SCHEMA_VERSION)
             and r_cnt == len(py_feat.ROUTE_FEATURE_NAMES)
-            and f_cnt == len(py_feat.ROUTE_FEATURE_NAMES) + len(py_feat.DISK_FEATURE_NAMES)
+            and f_cnt == len(py_feat.ROUTE_FEATURE_NAMES) + len(py_feat.DISK_FEATURE_NAMES) + named
             and buckets == int(py_feat.NUM_HASH_BUCKETS)
         )
         res.append((
